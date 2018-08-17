@@ -1,4 +1,4 @@
-![Wellspring Church](https://github.com/WellspringChurchNC/prod-team/raw/master/images/logo-wellspring-text-white.png =350x100)
+![Wellspring Church](https://github.com/WellspringChurchNC/prod-team/raw/master/images/logo-wellspring-text-white.png =350x)
 # Welcome to the Worship Production Team wiki!
 
 Investigating whether using a wiki would help communicate / organize info ... thinking about ... organizing it like:
