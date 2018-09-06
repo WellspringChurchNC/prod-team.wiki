@@ -22,7 +22,7 @@ _KZ ZST IEMs are Jim's "best value" recommendation._
 | JVC HA-FX1X | $7 | Inexpensive<br>Great bass | Not ideal from an audio perspective | ebay for best prices |
 | MEE audio Sport-Fi M6 | $20 | Perfect for singers<br>Seal well<br>Have a “wire” | Not as much bass<br>Fixed cord | Amazon https://www.amazon.com/dp/B0038W0K2K |
 | MEE audio M6 PRO | $45 | Detachable cord |  | Amazon https://www.amazon.com/dp/B074THQXDR |
-| KZ ZST | $35 | Dual Driver<br>Detachable cord | Upgraded cable is not black | Amazon https://www.amazon.com/dp/B01N5CPXLU |
+| _KZ ZST_ | _$35_ | _Dual Driver<br>Detachable cord_ | _Upgraded cable is not black_ | _Amazon_ https://www.amazon.com/dp/B01N5CPXLU |
 | Westone UM Pro 10<br>Shure SE 215 | $99 | The “standard” for entry level IEM | Not worth it (IMO)<br>Single Driver | Sweetwater |
 | More expensive Westone and Shure | $200-$900 | Usually more drivers | Not worth it (IMO) | Sweetwater |
 | JLA Custom IEMs<br>Grace 8 | $400+ | Quad Driver | Not worth it (IMO) unless playing “often” | https://www.facebook.com/JLA-Custom-in-Ear-monitors-2206326206260955 |
