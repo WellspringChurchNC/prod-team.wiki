@@ -3,6 +3,7 @@
 
 Investigating whether using a wiki would help communicate / organize info ... thinking about ... organizing it like:
 * Team Roles
+* Equipment
 * pre-Sunday
 * Sunday
 * Routine
