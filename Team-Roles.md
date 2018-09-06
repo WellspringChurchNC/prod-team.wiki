@@ -32,10 +32,13 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 - Has to be on key, able to hear chords, harmonize & have breath control
 - Able to memorize lyrics
 
+***
+
+***
+
 ## All Production Team Members
 - Sunday 7AM arrival when scheduled - “everyone helps” with setup and pack up
 - Some midweek prep / work in advance of the Sunday service (depends on role)
-
 ### Service Producer / Production Lead
 - Solely focused on the ensuring a smooth setup and facilitating the order of service
 - Makes sure everyone is on the same page, that transitions happen smoothly, etc
