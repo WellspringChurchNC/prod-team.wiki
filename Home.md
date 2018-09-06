@@ -3,7 +3,7 @@
 
 Investigating whether using a wiki would help communicate / organize info ... thinking about ... organizing it like:
 * [Team Roles](https://github.com/WellspringChurchNC/prod-team/wiki/Team-Roles)
-* Equipment
+* [Equipment}(https://github.com/WellspringChurchNC/prod-team/wiki/Equipment)
 * pre-Sunday
 * Sunday
 * Routine
