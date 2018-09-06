@@ -67,14 +67,14 @@ A world class monitor mixer teaches this about mixing for musicians and singers.
 - **Pitch** - They need to stay on pitch so they will need the melody.
 _Everything else is just ear candy._
 
-#####Earphone Considerations (see above recommendations, the below is another person's opinion to consider)
+##### Earphone Considerations (see above recommendations, the below is another person's opinion to consider)
 You can have the best mixer and a well crafted mix but if you don’t have good monitors, it will all be for not. So lets talk earphones. I am going to split this up into three sections, and give you the pros and cons of each:
 - **Generic headphones (e.g. Shure SE 215, Westone UM 10, UE 900S)**; If you are on stage once a month, or on a tight budget, these are for you. Entry level pricing is around $100 per set and you can replace the earpiece with cleaning for multiple users. Although the more expensive generics may have duel or even triple drivers, the affordable ones are usually single driver units. They are usually a bit more fragile, but the lower cost make replacing them less painful. And they
 sound much better than iPod earphones or the drugstore brand that makes you look like a pirate.
 - **Custom molded earphones (e.g. Ultimate Ears, 1964, etc.)**; If you use earphones every week or more, you really need to invest in custom molded earphones. While it is a larger investment, the benefits far out way the sacrifice. They are also better for your hearing and your physical ears. There is no generic that can beat the sound of a good quality set of custom molded IEMs. Prices range from $400 to $1800 plus getting your ears molded at an Audiologist. You can save that money with Ultimate Ears as they have patented a digital ear scanner. You can find more info on this here.
 - **Cheap headphones**; DON’T USE THEM for this kind of monitoring. Just Say NO!
 
-#####Final thoughts
+##### Final thoughts
 - Not everyone should have a Personal Mixer.  You may want to think about mixing the BGV's from the sound console.
 - Training, Training, Training.  You will have to train and train often. Have a quarterly training.
 - Patience is key.  No matter how much you train, users will not remember everything. Be patient and know that is the norm
