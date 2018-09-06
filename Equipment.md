@@ -17,52 +17,14 @@ When we first started … many team members were on a budget and hesitant to spe
 | IEM | Cost | Pros | Cons | Where To Buy |
 | --- | ---- | ---- | ---- | ------------ |
 | JVC HA-FX1X | $7 | Inexpensive<br>Great bass | Not ideal from an audio perspective | ebay for best prices |
+| MEE audio Sport-Fi M6 | $20 | Perfect for singers<br>Seal well<br>Have a “wire” | Not as much bass<br>Fixed cord | Amazon https://www.amazon.com/dp/B0038W0K2K |
+| MEE audio M6 PRO | $45 | Detachable cord |  | Amazon https://www.amazon.com/dp/B074THQXDR |
+| KZ ZST | $35 | Dual Driver<br>Detachable cord | Upgraded cable is not black | Amazon https://www.amazon.com/dp/B01N5CPXLU |
+| Westone UM Pro 10<br>Shure SE 215 | $99 | The “standard” for entry level IEM | Not worth it (IMO)<br>Single Driver | Sweetwater |
+| More expensive Westone and Shure | $200-$900 | Usually more drivers | Not worth it (IMO) | Sweetwater |
+| JLA Custom IEMs<br>Grace 8 | $400+ | Quad Driver | Not worth it (IMO) unless playing “often” | https://www.facebook.com/JLA-Custom-in-Ear-monitors-2206326206260955 |
 
-MEE audio 
-Sport-Fi M6
-$20
-Perfect for singers
-Seal well
-Have a “wire”
-Not as much bass
-Fixed cord
-Amazon
-https://www.amazon.com/dp/B0038W0K2K
-MEE audio M6 PRO
-$45
-Detachable cord
-
-
-Amazon
-https://www.amazon.com/dp/B074THQXDR
-KZ ZST
-$35
-Dual Driver
-Detachable cord
-Upgraded cable is not black
-Amazon
-https://www.amazon.com/dp/B01N5CPXLU
-Westone UM Pro 10
-Shure SE 215
-$99
-The “standard” for entry level IEM
-Not worth it (IMO)
-Single Driver
-Sweetwater
-More expensive Westone and Shure
-$200-
-$900
-Usually more drivers
-Not worth it (IMO)
-Sweetwater
-JLA Custom IEMs
-Grace 8
-$400+
-Quad Driver
-Not worth it (IMO) unless playing “often”
-https://www.facebook.com/JLA-Custom-in-Ear-monitors-2206326206260955
-
-Where the research came from …
+#### Where the research came from …
 Latest IEM review on youtube:  https://www.youtube.com/watch?v=FcneZX1TW1U
 Another good / practical perspective on IEMs:  https://www.youtube.com/watch?v=KLL0ThE0EyY
 Original youtube review / video:  https://www.youtube.com/watch?v=14ri0WjE18U
