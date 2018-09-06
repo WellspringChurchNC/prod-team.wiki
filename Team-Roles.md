@@ -4,5 +4,56 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 * We also model that we are one worship team (Band and Production) ... everyone helps with setup and pack up (with the exception that band members need to take the time to insure their gear is ready for sound check by 8:30 am so are free to shift from production setup to their own personal gear setup as needed).
 <br><center><img alt="Org Chart" src="https://github.com/WellspringChurchNC/prod-team/raw/master/images/Worship%20Arts%20Org%20Chart.png"></center>
 
+# Summaries of Team Roles
+## All Worship Band Members
+- Must be able to play to a click track/metronome
+- Midweek rehearsal commitment
+- Sunday 7AM arrival when scheduled - “everyone helps” with setup and pack up
+### Drummer
+- Heartbeat of the band
+- Timing, dynamics and flow 
+### Keys
+- Primarily piano right now
+- Memorizing chords and song flow
+### Electric Guitar
+- Lead is melodic, specific parts in the songs need to be played like the recording
+- Rhythm is memorizing chords structures and keeping time with the song
+### Bass Guitar
+- The groove and rhythm
+- Following the pattern of the kick drum and keeping the low end moving
+### Acoustic guitar 
+- Keeping the flow of the song moving
+- Follows the drums and the song leader the most
+### Auxillary Percussion
+- Used during acoustic sets; typically cajon, shaker, tambourine, etc.
+- Similar role to a drummer
+### Vocalists (Lead or Backup)
+- Presence and body language must help to lead congregation
+- Has to be on key, able to hear chords, harmonize & have breath control
+- Able to memorize lyrics
 
+## All Production Team Members
+- Sunday 7AM arrival when scheduled - “everyone helps” with setup and pack up
+- Some midweek prep / work in advance of the Sunday service (depends on role)
+
+### Service Producer / Production Lead
+- Solely focused on the ensuring a smooth setup and facilitating the order of service
+- Makes sure everyone is on the same page, that transitions happen smoothly, etc
+### Audio
+- _Lead_ is the person in charge of all things “sound” in the theater and running the soundboard on Sunday
+- _Tech/Assistant_ helps the Lead troubleshoot issues, sets up all cables, and assists with any other audio needs while the Lead is at the sound board
+### Stage/LED Lights
+- Ensures all colored lighting is set-up properly and working prior to the service
+### House/Theater Lights
+- Sets up & controls faders for the house and spot lights (hard-wired in the theater)
+### CG (Computer Graphics)
+- Sets up all elements required to do on-screen projections (currently 3 screens) 
+- Runs the visual portion of the Sunday service
+### Backstage Crew
+- Support role needed to run cables, tape down cables for safety, load/unload gear in the trailers
+- Deals with overall setup and teardown of the stage (Production pipe and drape, audio setup, light setup, etc)
+### Stage Design Team
+- Deals with both design and construction of the stage
+- Create a warm atmosphere on stage that is interesting without being distracting 
+- Great for both creative people and those experienced using tools/power tools
 
