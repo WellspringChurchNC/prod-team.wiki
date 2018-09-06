@@ -13,7 +13,7 @@
 <a name="IEMoptions"></a>
 ### The “latest” on IEM options … as of April 2018 …
 #### Some “history” / chronology
-When we first started … many team members were on a budget and hesitant to spend $ on equipment … the reality is that singers and instrumentalists need “good” IEMs in order to block out “stage” noise and hear themselves effectively … to that end, we recommended an original set of IEM choices geared towards the best known info at that time (mid-2015).  Since then, tech continues to improve and there are more really good choices than ever before.  For the budget / cost constrained performer I still suggest the JVCs and regardless of the IEM selected **I always highly recommend custom fit molds** (either DIY or done by an audiologist/IEM provider).
+When we first started … many team members were on a budget and hesitant to spend $ on equipment.  The reality is that singers and instrumentalists need “good” IEMs in order to block out “stage” noise and hear themselves effectively.  To that end, we recommended an original set of IEM choices geared towards the best known info at that time (mid-2015).  Since then, tech continues to improve and there are more really good choices than ever before.  For the budget / cost constrained performer I still suggest the JVCs and regardless of the IEM selected **I always highly recommend custom fit molds** (either DIY or done by an audiologist/IEM provider).
 #### The “latest” recommendations ...
 **KZ ZST IEMs are Jim's "best value" recommendation.**
 
