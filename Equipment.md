@@ -45,19 +45,10 @@ Everyone has their own opinion on what constitutes "best" ... since we're not pr
 | --- | --- | --- | --- |
 | **Driver** | Single<br>10 mm | Single w/removable cable | Single<br>10.7 mm |
 | **Freq Response** | 5Hz - 23kHz | 20Hz - 16kHz | 20Hz - 20kHz |
+| **Impedance** | 16 Ohms | 25 Ohms | 20 Ohms |
+| **Sensitivity@1mW** | 104dB | 114dB | 115dB |
+| **Cost** | $12  - $30 | $149 | $45 |
 
-Impedance
-16 Ohms
-25 Ohms
-20 Ohms
-Sensitivity@1mW
-104dB
-114dB
-115dB
-Cost
-$12  - $30
-$149
-$45
 
 
 
