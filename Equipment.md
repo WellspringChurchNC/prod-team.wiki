@@ -15,6 +15,7 @@ When we first started … many team members were on a budget and hesitant to spe
 #### The “latest” recommendations ...
 
 | IEM | Cost | Pros | Cons | Where To Buy |
+| --- | ---- | ---- | ---- | ------------ |
 | JVC HA-FX1X | $7 | Inexpensive<br>Great bass | Not ideal from an audio perspective | ebay for best prices |
 
 MEE audio 
