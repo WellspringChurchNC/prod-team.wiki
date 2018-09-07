@@ -1,6 +1,7 @@
 ## Band considerations
 * <a href="#IEMoptions">IEM (headphone / earphone) Selection</a>
 * <a href="#IEMmixing">IEM Mixing Hints and Tips</a>
+* <a href="#BandGLs">General Guidelines</a>
 
 ## Production team considerations
 * Ear plugs
@@ -86,3 +87,16 @@ sound much better than iPod earphones or the drugstore brand that makes you look
 from now on.
 - Know the mixer better than them.  You are and forever will be the expert. Live it, learn it, love it.
 
+***
+***
+<a name="BandGLs"></a>
+### General Guidelines for optimal worship / production / band / tech teaming
+* It is understood that sometimes last minute decisions / changes have to be made, but these should be the exception and not the rule.  Set lists / service program contents, team members in worship or production should not change at the last minute whenever possible.  Changes are completely acceptable 2 weeks before the service, 1 week before the service is not ideal, with less than 1 week before the service a change should be rare.
+* If there are 3 or less musicians (not vocalists) on stage, it is desired that multi-track sources and multi-track output hardware is used.  If only a loop and click/cue signal is provided, the worship leader must be able to remove the audio for the extra instruments.  In general the loop should contain fewer instruments and avoid extra percussion and synth audio (as these types of tracks tend to add "distortion" and sometimes "mud" to the mix).
+* If production / tech is not consulted on the purchase of any gear by the church, we will do our best to support its use but are not responsible for the quality of the end result when it is used live.  Ultimately, we are volunteers and not professionals and need to balance many aspects of any technical decision and purchase (which may include, but is not limited to reliability, ease of use, quality, long term capabilities, and cost).
+* Similarly to above, any new gear that is asked to be put in production without an appropriate amount of time (typically 2 to 4 weeks) to learn, setup, configure, understand, etc. will be incorporated at the risk of having a major failure in the production main paths (audio, lighting, CG).
+* Any musician or vocalist that serves must have their own gear and capabilities to directly integrate with our environment.  We expect a single audio path per instrument or vocalist (except drums).  We expect musicians to come with spare equipment (such as guitars, strings, tuners, capos, picks, stands, cords/cables, drum sticks) and all musicians & vocalists to come with their own IEMs (ear buds).
+* From a wireless perspective we will attempt to use any musician's or vocalist's wireless equipment; however, if there is interference generated from that equipment and/or we are unable to easily connect and integrate it into our setup, then we will not spend any time in trying to make it work.  Ideally, the musician should consult with the production team before bringing in new wireless equipment to insure compatibility.
+* Our desire is to maintain a "silent stage" by using IEMs only (we will not provide wired or wireless stage monitors/amplified speakers as monitors).  Ideally, we would prefer to not have any instrument amplifier that is mic'ed.  If an amplifier is needed / required we can allow up to two and they must be reasonably small (not larger than 18" x 20" x 24").
+* The production / tech members are to be considered at all times as co-laborers in worship / worship "leaders" ... collectively the band & tech teams work seamlessly together to enable a successful contemporary worship experience.
+Musicians that are part of the Wellspring community are expected to arrive at the start of setup (currently 7am) in order to assist with stage setup, placement of major audio runs and cabling.  Drummers in particular must be able to completely set up the drum kit and shield.  The sound techs can assist with mic'ing the drum kit.  In general, all musicians must come early enough to insure that all personal gear is setup and ready for sound check at 8:30am.
