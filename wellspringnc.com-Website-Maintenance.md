@@ -12,6 +12,13 @@ Most of the main pages and content is done with a tool called **beaver builder**
 ***
 ***
 
+## Routine changes / updates
+* sermon series
+* events
+
+***
+***
+
 ## _Broken_ stuff:
 * Home & Visit page in Happening Now at Wellspring ... section
    * update sermon series
