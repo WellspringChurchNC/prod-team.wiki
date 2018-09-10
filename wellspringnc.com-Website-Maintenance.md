@@ -8,7 +8,6 @@ Most of the main pages and content is done with a tool called **beaver builder**
    * 3 column content (what's happening now) - TBD **Posts**
 * major pages - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over the `page name` and then click on **Beaver Builder**
    * `page name` is obvious for Home, Visit, About, Next Steps, kidSpring, LIFEgroups, Join The Team, Invite, & Podcast
-* About page - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over **About** and then click on **Beaver Builder**
 
 ***
 ***
