@@ -2,6 +2,7 @@ Most of the main pages and content is done with a tool called **beaver builder**
 
 ## Content overview:
 * Menu - go to [Appearance-->Menus](https://www.wellspringnc.com/wp-admin/nav-menus.php) on left navigator
+   * pretty basic ... every item goes to a `Page` (see below), except Give which points to a `Custom Link` (the churchteams giving page)
 * Home page - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over **Home** and then click on **Beaver Builder**
    * Slider (slide show ) - hover over the slider, click on the **wrench** icon, click on the **Slides** "tab" to add, edit, remove slides.
    * 3 column content (what's happening now) - TBD **Posts**
@@ -31,8 +32,11 @@ Most of the main pages and content is done with a tool called **beaver builder**
 `The form kidSpring Screening Application is no longer accepting responses.
 Try contacting the owner of the form if you think this is a mistake.`
 * LIFEgroups 
-
-
+   * update photos for groups ... consistency?
+* Join the Team
+   * update photos for teams ... consistency?
+* Invite
+   * `Download` buttons show graphics ... what's the intent?
 * All "forms" should be reviewed for content / completeness
 
 
