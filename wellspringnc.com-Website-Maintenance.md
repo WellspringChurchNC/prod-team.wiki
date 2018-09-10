@@ -14,7 +14,9 @@ Most of the main pages and content is done with a tool called **beaver builder**
 
 ## Routine changes / updates
 * sermon series ... need to change / update the following:
-   * 
+   * Home page slider
+   * first column on "What's Happening Now ..."
+   * Current Series page
 * events
 
 ### Notes / checklist / good practices when making changes 
@@ -32,9 +34,16 @@ Most of the main pages and content is done with a tool called **beaver builder**
    * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling)
 * About page
    * Learn More button for LIFEgroups (should link be updated / corrected?)
+   * Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation
+   * What we believe
+      * capitalize His in Jesus, Him in Eternity
+      * add the word `sin` to Human Beings
+      * fix `self- ruled` hyphenation in Salvation and don't capitalize Spiritual
    * Rework the meet the team page ... get real pics done
+   * Eric ... should married to Laura be since 199x or we have to update `18 years` every year
    * Family pic at bottom should be updated ... very old
 * Next Steps
+   * Discover Wellspring ... is it still an hour long class?
    * validate `sign up now` buttons for discover & baptism ... they have same links when mouse is hovered, but seem to show proper form when clicked
 * kidSpring page
    * use of bolding on word(s) is inconsistent throughout (ie see `kidSpring` on About page versus kidSpring page)
