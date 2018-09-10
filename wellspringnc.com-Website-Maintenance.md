@@ -18,6 +18,7 @@ Most of the main pages and content is done with a tool called **beaver builder**
 * events
 
 ### Notes / checklist / good practices when making changes 
+
 [] make a backup copy before performing the change ... have a plan to reverse the change / restore it back to the way it was
 [] test the change on multiple platforms (laptop, tablet, phone)
 [] have one or more peers also test the change (preferably on multiple platforms)
