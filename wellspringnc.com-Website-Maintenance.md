@@ -13,7 +13,7 @@ Most of the main pages and content is done with a tool called **beaver builder**
 * kidSpring page
    * volunteer pic should be updated (ie real pic w/volunteer t-shirts)
    * google doc link for *Volunteer Form* button is broke ... comes up w/page that says
-`kidSpring Screening Application`
+`kidSpring Screening Application`<br>
 `The form kidSpring Screening Application is no longer accepting responses.
 Try contacting the owner of the form if you think this is a mistake.`
    * tbd
