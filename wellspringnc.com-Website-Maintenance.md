@@ -4,7 +4,7 @@ questions for Jason ...
 * how does the 3 column "happening now" element get edited
    * looks like it is solely based on posts
    * have to enable the "excerpt field" using `Screen Options` on the upper right
-   * change the post title/name, the pic, the excerpt text and that should update the 3 column views
+   * change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views
 * how can I configure the notifications for forms ... says {admin_email} currently for email address (where is that defined) ... looks like it's the one in wordpress-->settings
 * site settings shows jason.pawloski@deluxe.com for the email address
 * lots of users listed ... seems like some should be cleaned up
@@ -22,7 +22,7 @@ questions for Jason ...
       * on the beaver builder Posts editor (for the page you want to change) you can change the **More Link Text** on the **Layout** tab
       * the wordpress Posts navigator has the content for the 3 columns - it is solely based on posts
          * have to enable the "excerpt field" using `Screen Options` on the upper right
-         * change the post title/name, the pic, the excerpt text and that should update the 3 column views
+         * change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views
 * Major pages - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over the `page name` and then click on **Beaver Builder**
    * `page name` is obvious for Home, Visit, About, Next Steps, kidSpring, LIFEgroups, Join The Team, Invite, & Podcast
 * Links?  Don't recognize any there ... but think we may want to have ability for custom links that point elsewhere (ie ... current series).
@@ -39,7 +39,7 @@ questions for Jason ...
    * first column on "Happening Now ..." - should update automatically when you:
       * [ ] change the 1st Post (for the sermon series) --> use beaver builder
       * [ ] change the slug field using wordpress (not beaver builder), note that it might make sense to permanently make it `current-series`
-      * [ ] change the text in the Excerpt (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
+      * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
    * Current Series page ... which is actually a Post (see above) ... this line is irrelevant now
 * Events
 
@@ -55,10 +55,10 @@ questions for Jason ...
 ## _Broken_ stuff:
 * Home & Visit page in Happening Now at Wellspring ... section
    * update sermon series
-   * Read More buttons don't line up (when 3 columns are displayed)
+   * **FIXED** Read More buttons don't line up (when 3 columns are displayed) 
    * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling) https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg
 * About page
-   * Learn More button for LIFEgroups (should link be updated / corrected?)
+   * Learn More button for LIFEgroups (should link be updated / corrected to `LIFEgroups` instead of `life-groups`?)
    * Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation
    * What we believe
       * capitalize His in Jesus, Him in Eternity
