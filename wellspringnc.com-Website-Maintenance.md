@@ -1,13 +1,25 @@
 Most of the main pages and content is done with a tool called **beaver builder** and can be edited easily / directly from there.
 
+questions for Jason ...
+* how does the 3 column "happening now" element get edited
+* how can I configure the notifications for forms ... says {admin_email} currently for email address (where is that defined) ... looks like it's the one in wordpress-->settings
+* site settings shows jason.pawloski@deluxe.com for the email address
+* lots of users listed ... seems like some should be cleaned up
+* is there any kind of global / comprehensive & regular site backup
+
+
 ## Content overview:
 * Menu - go to [Appearance-->Menus](https://www.wellspringnc.com/wp-admin/nav-menus.php) on left navigator
    * pretty basic ... every item goes to a `Page` (see below), except Give which points to a `Custom Link` (the churchteams giving page)
 * Home page - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over **Home** and then click on **Beaver Builder**
    * Slider (slide show) - hover over the slider, click on the **wrench** icon, click on the **Slides** "tab" to add, edit, remove slides.
    * 3 column content (what's happening now) - TBD **Posts**
-* major pages - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over the `page name` and then click on **Beaver Builder**
+* Major pages - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over the `page name` and then click on **Beaver Builder**
    * `page name` is obvious for Home, Visit, About, Next Steps, kidSpring, LIFEgroups, Join The Team, Invite, & Podcast
+* Links?  Don't recognize any there ... but think we may want to have ability for custom links that point elsewhere (ie ... current series).
+* Forms - these look like they are done with a combination of Forms (where the fields are defined) & Popups (how they are displayed) via the left wordpress navigator ... there are currently 3 defined (sign up for Discover Wellspring, general Contact Us, and a Get Baptized)
+* Media (Library) - where all the of the image / graphics "files" are stored
+* Podcast - generally this is not changed using the wordpress interface ... all of the content shown here (graphics & sermon audio) is udpated by the tech team
 
 ***
 ***
