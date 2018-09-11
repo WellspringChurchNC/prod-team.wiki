@@ -4,7 +4,12 @@
 * <a href="#BandGLs">General Guidelines</a>
 
 ## Production team considerations
-* Ear plugs
+* Ear plugs (contact the Production Director to get a set) ... this is what we've been using:    there are also foam plugs always available from the 1st Impressions team
+* tablet or smart phone for apps
+* key apps
+   * Air Fader for sound techs
+   * Slack for internal communications
+
 
 
 ***
