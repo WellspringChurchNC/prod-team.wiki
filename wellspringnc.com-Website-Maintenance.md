@@ -40,7 +40,8 @@ questions for Jason ...
       * [ ] change the 1st Post (for the sermon series) --> use beaver builder
       * [ ] change the slug field using wordpress (not beaver builder), note that it might make sense to permanently make it `current-series`
       * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
-   * Current Series page ... which is actually a Post (see above) ... this line is irrelevant now
+   * Current Series page ... which is actually a Post (see above) ... this line may be irrelevant now
+   * Invite page (to update graphics there) ... would like to discuss relevance of this content (or need to change it often)
 * Events
 
 ### Notes / checklist / good practices when making changes 
