@@ -71,6 +71,6 @@ Try contacting the owner of the form if you think this is a mistake.`
    * update photos for teams ... consistency?
 * Invite
    * `Download` buttons show graphics ... what's the intent?
-* All "forms" should be reviewed for content / completeness
+* All `contact us` or `sign up` "forms" should be reviewed for content / completeness
 
 
