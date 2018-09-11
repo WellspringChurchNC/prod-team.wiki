@@ -31,8 +31,7 @@ The 3 major elements used for our Sunday service are sound, CG, and lighting.  W
 ### Battery Use
 We generally use AAs only and stock them and 9Vs in the black bin kept by the sound board.  When the supply gets low, notify the Production Director to order more.  AAs are used for the wireless mics.  AAAs may be used for the occasional IR remote, but are not stocked.
 
-We have a very accurate battery meter in the black bin kept by the sound board. 
- refer to https://wellspringnc.slack.com/archives/G8XGPRNDV/p1526393706000949 for more information and a users guide.  This meter gives a voltage reading and if you keep holding the button you get a % reading.
+We have a very accurate battery meter in the black bin kept by the sound board.  Refer to https://wellspringnc.slack.com/archives/G8XGPRNDV/p1526393706000949 for more information and a users guide.  This meter gives a voltage reading and if you keep holding the button you get a % reading.
 
 **Always confirm battery condition and replace batteries if needed** (if in doubt, replace the batteries).  For the wireless mics ... the battery indicators are as follows:
 * Sennheiser bodypacks or handheld mics (battery life - up to 8 hours for alkaline)
