@@ -33,10 +33,12 @@ We generally use AAs only and stock them and 9Vs in the black bin kept by the so
 We have a very accurate battery meter in the black bin kept by the sound board. 
  refer to https://wellspringnc.slack.com/archives/G8XGPRNDV/p1526393706000949 for more information and a users guide.  This meter gives a voltage reading and if you keep holding the button you get a % reading.
 
-For the wireless mics ... the batter indicators are as follows:
-* Sennheiser bodypacks or handheld mics
-   * there is an indicator on the receiver (shows a batter w/up to 3 bars)
+**Always confirm battery condition and replace batteries if needed** (if in doubt, replace the batteries).  For the wireless mics ... the batter indicators are as follows:
+* Sennheiser bodypacks or handheld mics (battery life - up to 8 hours for alkaline)
+   * there is an indicator on the receiver or transmitter displays (shows a battery w/up to 3 bars)
       * 3 bars=~100%, 2 bars=~70%, 1 bar=~30%, no bars / flashing icon=critical battery level
+   * the top red LED on the transmitter bodypack (or bottom of handheld) shows
+      * solid on=ON, flashing=LOW BATTERY
 * Shure handheld mics (battery life - up to 14 hours for alkaline) 
    * there is an indicator on the front left side of the receiver 
       * Green=Runtime > 1 hour, Red=Runtime < 1 hour
