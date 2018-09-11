@@ -23,8 +23,22 @@ The 3 major elements used for our Sunday service are sound, CG, and lighting.  W
 * **LED Lighting** - DMX LED lights (bars & pars), DMX controller, splitter, cables, etc.
 
 
-re: your question about battery life (up to 14 hours for alkaline) on the shure handheld ... 
-• there is an indicator on the front left side of the receiver (Green=Runtime > 1 hour, Red=Runtime < 1 hour) seems like something I should put on a label
-• on the mic itself, it also has an indicator (Green=Ready, Rapidly Flashing Red=Controls locked, Solid Red=Runtime < 1 hour, Flashing Red and shuts
-off=Batteries dead)
-• we also have a very accurate battery meter in the black handheld carrier https://wellspringnc.slack.com/archives/G8XGPRNDV/p1526393706000949 (gives voltage and then if you keep holding the button you get a % reading)
+***
+***
+## Miscellaneous Information
+
+### Battery Use
+We generally use AAs only and stock them and 9Vs in the black bin kept by the sound board.  When the supply gets low, notify the Production Director to order more.  AAs are used for the wireless mics.  AAAs may be used for the occasional IR remote, but are not stocked.
+
+We have a very accurate battery meter in the black bin kept by the sound board. 
+ refer to https://wellspringnc.slack.com/archives/G8XGPRNDV/p1526393706000949 for more information and a users guide.  This meter gives a voltage reading and if you keep holding the button you get a % reading.
+
+For the wireless mics ... the batter indicators are as follows:
+* Sennheiser bodypacks or handheld mics
+   * there is an indicator on the receiver (shows a batter w/up to 3 bars)
+      * 3 bars=~100%, 2 bars=~70%, 1 bar=~30%, no bars / flashing icon=critical battery level
+* Shure handheld mics (battery life - up to 14 hours for alkaline) 
+   * there is an indicator on the front left side of the receiver 
+      * Green=Runtime > 1 hour, Red=Runtime < 1 hour
+   * on the mic itself, it also has an indicator (the LED)
+      * Green=Ready, Rapidly Flashing Red=Controls locked, Solid Red=Runtime < 1 hour, Flashing Red and shuts off=Batteries dead
