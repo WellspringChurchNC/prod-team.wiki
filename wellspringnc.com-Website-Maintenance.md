@@ -1,6 +1,7 @@
 Most of the main pages and content is done with a tool called **beaver builder** and can be edited easily / directly from there.
 
 questions for Jason ...
+* on home page slider any way to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" (where are those edited)?
 * how does the 3 column "happening now" element get edited
    * looks like it is solely based on posts
    * have to enable the "excerpt field" using `Screen Options` on the upper right
@@ -54,6 +55,7 @@ questions for Jason ...
 
 <a name="Fixes"></a>
 ## _Broken_ stuff:
+* Home page slider - want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words on slides
 * Home & Visit page in Happening Now at Wellspring ... section
    * update sermon series
    * **FIXED** Read More buttons don't line up (when 3 columns are displayed) 
