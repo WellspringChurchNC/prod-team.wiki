@@ -2,7 +2,7 @@ Most of the main pages and content is done with a tool called **beaver builder**
 
 questions for Jason ...
 * on home page slider any way to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" (where are those edited)?  am i missing something in my setup (ie should i install Gutenberg)
-* what should a slider graphic be sized as?  current sliders are:  1920x974 (2), 1024x768 (unchained), 1800x1189 (storm trooper), 1800x1200 (kidspring block party)
+* what should a slider graphic be sized as?  current sliders are:  1920x974 (2), 1024x768 (unchained), 1800x1189 (storm trooper), 1800x1200 (kidspring block party) ... any differences for mobile vs PC
 * how does the 3 column "happening now" element get edited 
    * looks like it is solely based on posts
    * have to enable the "excerpt field" using `Screen Options` on the upper right
@@ -44,7 +44,9 @@ questions for Jason ...
       * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
    * Current Series page ... which is actually a Post (see above) ... this line may be irrelevant now
    * Invite page (to update graphics there) ... would like to discuss relevance of this content (or need to change it often)
-* Events
+* Events ... 
+* Announcements (i.e. Church cancelled / no service)
+   * just add a slider ... need to confirm sizes and layout
 
 ### Notes / checklist / good practices when making changes 
 * [ ] make a backup copy before performing the change ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option)
