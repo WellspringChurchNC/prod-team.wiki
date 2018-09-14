@@ -1,8 +1,8 @@
 Most of the main pages and content is done with a tool called **beaver builder** and can be edited easily / directly from there.
 
 questions for Jason ...
-* on home page slider any way to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" (where are those edited)?
-* how does the 3 column "happening now" element get edited
+* on home page slider any way to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" (where are those edited)?  am i missing something in my setup (ie should i install Gutenberg)
+* how does the 3 column "happening now" element get edited 
    * looks like it is solely based on posts
    * have to enable the "excerpt field" using `Screen Options` on the upper right
    * change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views
