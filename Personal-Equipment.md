@@ -2,6 +2,7 @@
 * <a href="#IEMoptions">IEM (headphone / earphone) Selection</a>
 * <a href="#IEMmixing">IEM Mixing Hints and Tips</a>
 * <a href="#BandGLs">General Guidelines</a>
+* <a href="#PM50s">(Optional) Using Personal Montiors (ie headphone amps)</a>
 
 ## Production team considerations
 * Ear plugs (contact the Production Director to get a set) ... we've been using [Etymotic High Fidelity Earplugs, ER20 ETY-Plugs, Standard Fit Blue Tip](https://www.amazon.com/gp/product/B0044DEESS/); there are also foam plugs always available from the 1st Impressions team
@@ -105,3 +106,36 @@ from now on.
 * Our desire is to maintain a "silent stage" by using IEMs only (we will not provide wired or wireless stage monitors/amplified speakers as monitors).  Ideally, we would prefer to not have any instrument amplifier that is mic'ed.  If an amplifier is needed / required we can allow up to two and they must be reasonably small (not larger than 18" x 20" x 24").
 * The production / tech members are to be considered at all times as co-laborers in worship / worship "leaders" ... collectively the band & tech teams work seamlessly together to enable a successful contemporary worship experience.
 Musicians that are part of the Wellspring community are expected to arrive at the start of setup (currently 7am) in order to assist with stage setup, placement of major audio runs and cabling.  Drummers in particular must be able to completely set up the drum kit and shield.  The sound techs can assist with mic'ing the drum kit.  In general, all musicians must come early enough to insure that all personal gear is setup and ready for sound check at 8:30am.
+
+***
+***
+<a name="PM50s"></a>
+### (Optional) Using Personal Montiors (ie headphone amps)
+We currently only have 8 avioms (so only 8 people on stage).  At one point, we did an open air service, and used rented audio equipment (and sound engineers).  For monitors we used Rolls PM50s headphone amps.  It is possible to have more than 8 people using these amps and the following configuration:
+1. a mix bus is assigned to a band mem1. ber (currently 8 and 15 are "open") and connected to the snake
+2. ideally an XLR to TRS 1/4" cable to go from snake to the PM50s (theoretically you could use the mic input on the PM50s; **however, you would need to be careful about the line level coming from the mix bus**)
+3. a smartphone or tablet with the air fader loaded and configured and logged into the appropriate mix8 or mix15 id
+4. you could optionally hook up the band member's instrument or mic using the instructions below; however, it may be "easier" to just use the air fader interface to mix the entire setup (described in the `Best Use (best for you as musicians)` section below)
+When step 4 above is not done, see the description below in the `OK Use (will work, sound engineer may insist on this setup)` section.
+
+**NOTE** - this is another argument for reworking all of our channels so that they match the aviom channels ... then the user only has to deal with the first 16 channels on the board similarly to how the avioms are configured.
+
+#### This is the doc created for the open air service ... basic instructions how to connect and use the personal monitors (assumed they were utilizing the band member connection option as describe in 4 above).
+#### Precautions
+In an open-air venue, you want to control the stage volume level to protect your hearing.  If the sound engineer (or drummer) does not want to use the drum shield, if monitors are active, or simply because there should be a LOT more dBs than what is normally done in the high school theater; it may be harder for you to hear clearly.  You need to protect your ears / hearing.  If you have custom fit molds for your IEMs, that is best.  Isolation and protection from those molds will help you keep the IEM volume at a safe level.  These “amps” can be turned up very loud … please be careful in how loud you set your levels.  You may want to tape the device to a stand so that it’s at a good height for making quick adjustments.
+
+#### Best Use (best for you as musicians)
+You basically want to use this with 2 inputs (one from your personal input-->ie guitar or mic, and the other from the sound board-->the “monitor mix”).  You then would have control over your level (using the **MIC LEVEL** knob) and the “monitor mix” level (using the **MONITOR LEVEL** knob).  You will have to communicate to the sound engineer what things (besides your level) that you need higher & lower in the “monitor mix” (ie click, drums, loop, ...).  Typically, you each will have to communicate this individually (one person’s monitor mix should not affect another person’s monitor mix).
+
+Everyone:  **MIC THRU** to sound board, XLR “monitor mix” feed from the sound board into **MONITOR INPUT** (using XLR to ¼” adapter)
+Jack:  assuming your are playing Rhythm Electric - plug your Boss into DI, DI → XLR **MIC INPUT** 
+Ron:  assuming you are playing Acoustic, plug into DI, DI → XLR **MIC INPUT** 
+Duane:  don’t remember your gear … but think it’s plug into DI, DI → XLR **MIC INPUT** 
+Casey:  plug amp mic into XLR **MIC INPUT** 
+Noe:  since it’s a mic’d drum kit you will only have a monitor mix and will need to communicate with the sound engineer on what is needed for your IEMs … only the **MONITOR LEVEL** knob will be used
+Vocalists:  plug your mic XLR into **MIC INPUT** 
+
+#### OK Use (will work, sound engineer may insist on this setup)
+With this approach you will have ONLY the sound board “monitor mix;” therefore, you will ONLY have control over the “monitor mix” level (using the **MONITOR LEVEL** knob).  You will have to communicate to the sound engineer everything (including your level) that you need higher & lower in the “monitor mix” (ie your instrument / vocals, click, drums, loop) (ie click, drums, loop, ...).  Typically, you each will have to communicate this individually (one person’s monitor mix should not affect another person’s monitor mix).  Your only control is how loud that mix is in your ears.  Simply plug the XLR “monitor mix” feed from the sound board into **MONITOR INPUT** (using XLR to ¼” adapter).
+
+
