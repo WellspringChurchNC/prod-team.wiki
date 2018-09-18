@@ -111,14 +111,14 @@ Musicians that are part of the Wellspring community are expected to arrive at th
 ***
 <a name="PM50s"></a>
 ### (Optional) Using Personal Montiors (ie headphone amps)
-We currently only have 8 avioms (so only 8 people on stage).  At one point, we did an open air service, and used rented audio equipment (and sound engineers).  For monitors we used Rolls PM50s headphone amps.  It is possible to have more than 8 people using these amps and the following configuration:
-1. a mix bus is assigned to a band mem1. ber (currently 8 and 15 are "open") and connected to the snake
-2. ideally an XLR to TRS 1/4" cable to go from snake to the PM50s (theoretically you could use the mic input on the PM50s; **however, you would need to be careful about the line level coming from the mix bus**)
+We currently only have 8 avioms (so only 8 people on stage can use an aviom unless they "share").  In October 2017 we did an open air service, and used rented audio equipment (and sound engineers).  For monitors we used Rolls PM50s headphone amps.  It is possible to have more than 8 people on stage if the extra people utilize these amps and the following configuration:
+1. on the LS9 a mix bus is assigned to a band member (currently 8 and 15 are "open") and connected to the snake
+2. ideally an XLR to TRS ¼” cable to go from snake to the PM50s (theoretically you could use the mic input on the PM50s; **however, you would need to be careful about the line level coming from the mix bus**).  A regular XLR cable can be used as each personal monitor "kit" contains an AC adapter, PM50s, and an XLR to ¼” adapter.
 3. a smartphone or tablet with the air fader loaded and configured and logged into the appropriate mix8 or mix15 id
 4. you could optionally hook up the band member's instrument or mic using the instructions below; however, it may be "easier" to just use the air fader interface to mix the entire setup (described in the `Best Use (best for you as musicians)` section below)
 When step 4 above is not done, see the description below in the `OK Use (will work, sound engineer may insist on this setup)` section.
 
-**NOTE** - this is another argument for reworking all of our channels so that they match the aviom channels ... then the user only has to deal with the first 16 channels on the board similarly to how the avioms are configured.
+**NOTE to sound team** - this is another argument for reworking all of our channels so that they match the aviom channels ... then the user only has to deal with the first 16 channels on the board similarly to how the avioms are configured.
 
 #### This is the doc created for the open air service ... basic instructions how to connect and use the personal monitors (assumed they were utilizing the band member connection option as describe in 4 above).
 #### Precautions
@@ -127,13 +127,12 @@ In an open-air venue, you want to control the stage volume level to protect your
 #### Best Use (best for you as musicians)
 You basically want to use this with 2 inputs (one from your personal input-->ie guitar or mic, and the other from the sound board-->the “monitor mix”).  You then would have control over your level (using the **MIC LEVEL** knob) and the “monitor mix” level (using the **MONITOR LEVEL** knob).  You will have to communicate to the sound engineer what things (besides your level) that you need higher & lower in the “monitor mix” (ie click, drums, loop, ...).  Typically, you each will have to communicate this individually (one person’s monitor mix should not affect another person’s monitor mix).
 
-Everyone:  **MIC THRU** to sound board, XLR “monitor mix” feed from the sound board into **MONITOR INPUT** (using XLR to ¼” adapter)
-Jack:  assuming your are playing Rhythm Electric - plug your Boss into DI, DI → XLR **MIC INPUT** 
-Ron:  assuming you are playing Acoustic, plug into DI, DI → XLR **MIC INPUT** 
-Duane:  don’t remember your gear … but think it’s plug into DI, DI → XLR **MIC INPUT** 
-Casey:  plug amp mic into XLR **MIC INPUT** 
-Noe:  since it’s a mic’d drum kit you will only have a monitor mix and will need to communicate with the sound engineer on what is needed for your IEMs … only the **MONITOR LEVEL** knob will be used
-Vocalists:  plug your mic XLR into **MIC INPUT** 
+### Band Member Connections
+* Everyone:  **MIC THRU** to sound board, XLR “monitor mix” feed from the sound board into **MONITOR INPUT** (using XLR to ¼” adapter)
+* Guitars (Acoustic, Electric, Bass), without amps - plug ¼” cable into DI, DI → XLR **MIC INPUT** 
+* Guitars with amps - plug amp mic into XLR **MIC INPUT** 
+* Drums - since it’s a mic’d drum kit you will only have a monitor mix and will need to communicate with the sound engineer on what is needed for your IEMs … only the **MONITOR LEVEL** knob will be used
+* Vocalists:  plug your mic XLR into **MIC INPUT** 
 
 #### OK Use (will work, sound engineer may insist on this setup)
 With this approach you will have ONLY the sound board “monitor mix;” therefore, you will ONLY have control over the “monitor mix” level (using the **MONITOR LEVEL** knob).  You will have to communicate to the sound engineer everything (including your level) that you need higher & lower in the “monitor mix” (ie your instrument / vocals, click, drums, loop) (ie click, drums, loop, ...).  Typically, you each will have to communicate this individually (one person’s monitor mix should not affect another person’s monitor mix).  Your only control is how loud that mix is in your ears.  Simply plug the XLR “monitor mix” feed from the sound board into **MONITOR INPUT** (using XLR to ¼” adapter).
