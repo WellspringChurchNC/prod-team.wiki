@@ -120,14 +120,14 @@ When step 4 above is not done, see the description below in the `OK Use (will wo
 
 **NOTE to sound team** - this is another argument for reworking all of our channels so that they match the aviom channels ... then the user only has to deal with the first 16 channels on the board similarly to how the avioms are configured.
 
-#### This is the doc created for the open air service ... basic instructions how to connect and use the personal monitors (assumed they were utilizing the band member connection option as describe in 4 above).
+#### This is the doc created for the open air service ... basic instructions how to connect and use the personal monitors (assumed they were utilizing the band member connection option as described in 4 above).
 #### Precautions
 In an open-air venue, you want to control the stage volume level to protect your hearing.  If the sound engineer (or drummer) does not want to use the drum shield, if monitors are active, or simply because there should be a LOT more dBs than what is normally done in the high school theater; it may be harder for you to hear clearly.  You need to protect your ears / hearing.  If you have custom fit molds for your IEMs, that is best.  Isolation and protection from those molds will help you keep the IEM volume at a safe level.  These “amps” can be turned up very loud … please be careful in how loud you set your levels.  You may want to tape the device to a stand so that it’s at a good height for making quick adjustments.
 
 #### Best Use (best for you as musicians)
 You basically want to use this with 2 inputs (one from your personal input-->ie guitar or mic, and the other from the sound board-->the “monitor mix”).  You then would have control over your level (using the **MIC LEVEL** knob) and the “monitor mix” level (using the **MONITOR LEVEL** knob).  You will have to communicate to the sound engineer what things (besides your level) that you need higher & lower in the “monitor mix” (ie click, drums, loop, ...).  Typically, you each will have to communicate this individually (one person’s monitor mix should not affect another person’s monitor mix).
 
-### Band Member Connections
+#### Band Member Connections
 * Everyone:  **MIC THRU** to sound board, XLR “monitor mix” feed from the sound board into **MONITOR INPUT** (using XLR to ¼” adapter)
 * Guitars (Acoustic, Electric, Bass), without amps - plug ¼” cable into DI, DI → XLR **MIC INPUT** 
 * Guitars with amps - plug amp mic into XLR **MIC INPUT** 
