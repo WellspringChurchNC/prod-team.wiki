@@ -60,7 +60,9 @@ questions for Jason ...
 
 <a name="Fixes"></a>
 ## _Broken_ stuff:
-* Home page slider - want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words on slides
+* Home page slider
+   * want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides
+   * there are different size graphics used no sliders ... causes strange sizing behavior on home page
 * Home & Visit page in Happening Now at Wellspring ... section
    * update sermon series
    * **FIXED** Read More buttons don't line up (when 3 columns are displayed) 
