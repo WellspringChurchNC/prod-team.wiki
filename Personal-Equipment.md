@@ -6,7 +6,7 @@
 
 ## Production team considerations
 * Ear plugs (contact the Production Director to get a set) ... we've been using [Etymotic High Fidelity Earplugs, ER20 ETY-Plugs, Standard Fit Blue Tip](https://www.amazon.com/gp/product/B0044DEESS/); there are also foam plugs always available from the 1st Impressions team
-* tablet or smart phone for apps
+* tablet or smartphone for apps
 * key apps
    * Air Fader for sound techs
    * Slack for internal communications
