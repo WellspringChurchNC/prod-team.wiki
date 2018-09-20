@@ -11,8 +11,8 @@
 ## download, edit, and update the podcast site
 * our mixer (LS9) records the FOH direct to a USB stick as an mp3 (as a backup, we use the tascam recorder to just record the message in case something happens with the USB stick)
 * after service the sound lead uploads it to the cloud (we use box, but any service should do)
-* another volunteer uses audacity to edit the mp3
-* we snip out just the message (which is typically captured at a much lower level than the music)
-* we normalize the audio level
-* we usually add a fade in/out at the ends
-* we publish using thechurchapp / subsplash
+* using audacity, edit the mp3
+   * snip out just the message (which is typically captured at a much lower level than the music)
+   * normalize the audio level
+   * add a fade in/out at the ends
+* publish using thechurchapp / subsplash
