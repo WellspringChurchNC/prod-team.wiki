@@ -6,7 +6,7 @@ Investigating whether using a wiki would help communicate / organize info ... th
 * [Personal Equipment](https://github.com/WellspringChurchNC/prod-team/wiki/Personal-Equipment)
 * pre-Sunday
 * [Sunday Operations](https://github.com/WellspringChurchNC/prod-team/wiki/Sunday-Operations)
-* post-Sunday
+* [post-Sunday](https://github.com/WellspringChurchNC/prod-team/wiki/post-Sunday)
 * Routine
 * Background
 * Archive / Legacy
