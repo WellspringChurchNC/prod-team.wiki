@@ -50,7 +50,7 @@ questions for Jason ...
 * Events ... 
 * Announcements (i.e. Church cancelled / no service)
    * just add a slider ... need to confirm sizes and layout
-   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together' text and `plan a visit` button
+   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button
 
 ### Notes / checklist / good practices when making changes 
 * [ ] make a backup copy before performing the change ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option)
