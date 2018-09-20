@@ -14,7 +14,8 @@ questions for Jason ...
 * lots of users listed ... seems like some should be cleaned up
 * is there any kind of global / comprehensive & regular site backup
    * major elements in wordpress have a revisions review and you can restore revisions that way
-* is there any way to see unpublished changes (every time I open a page in beaver builder it says `Edited` in the upper right (or is that "normal" behavior)
+   * looking for a way to backup the entire site and be able to restore it to one or more point-in-time backups
+* is there any way to see unpublished changes (every time I open a page in beaver builder it says `Edited` in the upper right (or is that "normal" behavior) ... ie can i see the "Edits"
 
 
 ## Content overview:
