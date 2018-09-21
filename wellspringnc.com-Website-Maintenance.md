@@ -70,7 +70,7 @@ questions for Jason ...
       * i happened to watch trello for it (but what if i didn't have access or watch it ... ie lost power, had a storm issue to deal with)
       * i added a trello-notifications channel to slack and now get notified every time a card is moved (ie from in progress to complete)
 * Home page slider
-   * want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.jpg)
+   * want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png)
    * there are different size graphics used no sliders ... causes strange sizing behavior on home page
 * Home & Visit page in Happening Now at Wellspring ... section
    * update sermon series
