@@ -76,6 +76,7 @@ questions for Jason ...
    * update sermon series
    * **FIXED** Read More buttons don't line up (when 3 columns are displayed) 
    * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling) https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg ![GroupLink Announcement](https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg)         
+   * this would be a good example for us to start having "templates" of graphics so we could make minor changes instead of having to go to Gabe for every update/change
 * About page
    * Learn More button for LIFEgroups (should link be updated / corrected to `LIFEgroups` instead of `life-groups`?)
    * Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation
