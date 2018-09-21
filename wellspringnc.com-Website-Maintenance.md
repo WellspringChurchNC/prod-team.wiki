@@ -62,6 +62,13 @@ questions for Jason ...
 
 <a name="Fixes"></a>
 ## _Broken_ stuff:
+* Communications & Timing
+   * what is the expectation on how soon changes need to me made ... think this should be written down
+   * How does the "webmaster" get notified of new things that need to be posted 
+   * example, no service graphic ... 
+      * dave slacked me that he was waiting for a graphic, but no follow up
+      * i happened to watch trello for it (but what if i didn't have access or watch it)
+      * i added a trello-notifications channel to slack and now get notified every time a card is moved (ie from in progress to complete)
 * Home page slider
    * want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides
    * there are different size graphics used no sliders ... causes strange sizing behavior on home page
