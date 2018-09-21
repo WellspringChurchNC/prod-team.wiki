@@ -75,7 +75,8 @@ questions for Jason ...
 * Home & Visit page in Happening Now at Wellspring ... section
    * update sermon series
    * **FIXED** Read More buttons don't line up (when 3 columns are displayed) 
-   * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling) https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg
+   * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling) https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg [GroupLink_AnnouncementSlide.jpg](https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg)
+   
 * About page
    * Learn More button for LIFEgroups (should link be updated / corrected to `LIFEgroups` instead of `life-groups`?)
    * Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation
