@@ -80,10 +80,10 @@ questions for Jason ...
 * About page
    * Learn More button for LIFEgroups (should link be updated / corrected to `LIFEgroups` instead of `life-groups`?)
    * ~~Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation~~
-   * ~~What we believe
-      * capitalize His in Jesus, Him in Eternity
-      * add the word `sin` to Human Beings
-      * fix `self- ruled` hyphenation in Salvation and don't capitalize Spiritual~~
+   * ~~What we believe~~
+      * ~~capitalize His in Jesus, Him in Eternity~~
+      * ~~add the word `sin` to Human Beings~~
+      * ~~fix `self- ruled` hyphenation in Salvation and don't capitalize Spiritual~~
    * Rework the meet the team page ... get real pics done
    * ~~Eric ... should married to Laura be since 199x or we have to update `18 years` every year~~
    * Family pic at bottom should be updated ... very old
