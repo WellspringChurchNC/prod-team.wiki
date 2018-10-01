@@ -5,10 +5,10 @@ questions for Jason ...
 * what should a slider graphic be sized as?  current sliders are:  1920x974 (2), 1024x768 (unchained), 1800x1189 (storm trooper), 1800x1200 (kidspring block party) ... 
    * any differences for mobile vs PC?
    * any other graphic (size) standards that should be observed?
-* (**think i've figured this out now**) how does the 3 column "happening now" element get edited 
+* ~~(**think i've figured this out now**) how does the 3 column "happening now" element get edited 
    * looks like it is solely based on posts
    * have to enable the "excerpt field" using `Screen Options` on the upper right
-   * change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views
+   * change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views~~
 * how can I configure the notifications for forms ... says {admin_email} currently for email address (where is that defined) ... looks like it's the one in wordpress-->settings
    * site settings shows jason.pawloski@deluxe.com for the email address
 * lots of users listed ... seems like some should be cleaned up - current list:  dlxteam (elizabeth.bochner@deluxe.com), fiyzv9 (admin@wellspringnc.com) - **where does this go?**, jason (dwd1997@gmail.com), jmpollard3 (me), John (jonhenry), newkrik (eric)
@@ -74,18 +74,18 @@ questions for Jason ...
    * there are different size graphics used no sliders ... causes strange sizing behavior on home page
 * Home & Visit page in Happening Now at Wellspring ... section
    * update sermon series
-   * **FIXED** Read More buttons don't line up (when 3 columns are displayed) 
+   * ~~**FIXED** Read More buttons don't line up (when 3 columns are displayed)~~
    * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling) https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg ![GroupLink Announcement](https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg)         
    * this would be a good example for us to start having "templates" of graphics so we could make minor changes instead of having to go to Gabe for every update/change
 * About page
    * Learn More button for LIFEgroups (should link be updated / corrected to `LIFEgroups` instead of `life-groups`?)
-   * Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation
-   * What we believe
+   * ~~Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation~~
+   * ~~What we believe
       * capitalize His in Jesus, Him in Eternity
       * add the word `sin` to Human Beings
-      * fix `self- ruled` hyphenation in Salvation and don't capitalize Spiritual
+      * fix `self- ruled` hyphenation in Salvation and don't capitalize Spiritual~~
    * Rework the meet the team page ... get real pics done
-   * Eric ... should married to Laura be since 199x or we have to update `18 years` every year
+   * ~~Eric ... should married to Laura be since 199x or we have to update `18 years` every year~~
    * Family pic at bottom should be updated ... very old
 * Next Steps
    * Discover Wellspring ... is it still an hour long class?
