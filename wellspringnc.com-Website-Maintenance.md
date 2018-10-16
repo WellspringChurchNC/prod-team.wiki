@@ -9,6 +9,7 @@ questions for Jason ...
    * ~~looks like it is solely based on posts~~
    * ~~have to enable the "excerpt field" using `Screen Options` on the upper right~~
    * ~~change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views~~
+* was able to edit the "current series" post but the links no longer work ... goes to wrong page/section
 * how can I configure the notifications for forms ... says {admin_email} currently for email address (where is that defined) ... looks like it's the one in wordpress-->settings
    * site settings shows jason.pawloski@deluxe.com for the email address
 * lots of users listed ... seems like some should be cleaned up - current list:  dlxteam (elizabeth.bochner@deluxe.com), fiyzv9 (admin@wellspringnc.com) - **where does this go?**, jason (dwd1997@gmail.com), jmpollard3 (me), John (jonhenry), newkrik (eric)
