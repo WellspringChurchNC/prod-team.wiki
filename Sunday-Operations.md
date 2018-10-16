@@ -25,6 +25,15 @@ The 3 major elements used for our Sunday service are sound, CG, and lighting.  W
 
 
 ***
+### Sound Details
+
+#### Rarely used information
+* **Air Fader** remote control software / server / phone & tablet app for LS9 mixer
+   * server operates on ThinkPad next to LS9 mixer
+   * ThinkPad and LS9 should be hard wired to router in tech bench rack using static IPs
+   * all other phones/tablets (remote control devices) connect wirelessly
+   * details of wireless network, connections are show in a doc in the following folder file://localhost/D:/3 Wellspring Worship Box Sync/Box Sync/Setup Diagrams (worshipatwellspring@gmail.com)/Slide4.JPG
+
 ***
 ## Miscellaneous Information
 
