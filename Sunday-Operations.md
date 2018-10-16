@@ -32,7 +32,8 @@ The 3 major elements used for our Sunday service are sound, CG, and lighting.  W
    * server operates on ThinkPad next to LS9 mixer
    * ThinkPad and LS9 should be hard wired to router in tech bench rack using static IPs
    * all other phones/tablets (remote control devices) connect wirelessly
-   * details of wireless network, connections, etc. are found in a jpeg named Slide4.JPG at file:///D:/3%20Wellspring%20Worship%20Box%20Sync/Box%20Sync/Setup%20Diagrams%20%28worshipatwellspring%40gmail.com%29/Slide4.JPG
+   * details of wireless network, connections, etc. are found in a jpeg named [Slide4.JPG](https://app.box.com/s/njrh9hb8i7eakf4bvj9bhavgu1dda1nx) 
+   * users also should be created for each person (as it's possible for multiple people to access the same server at the same time)
 
 ***
 ## Miscellaneous Information
