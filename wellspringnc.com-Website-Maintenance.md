@@ -19,7 +19,7 @@ questions for Jason ...
 * is there any way to see unpublished changes (every time I open a page in beaver builder it says `Edited` in the upper right (or is that "normal" behavior) ... ie can i see the "Edits"
 
 using wordpress admin ... use slider on revisions link, select revision you want ... then go to beaver builder and publish
-
+at some point may want to move site to convesio.com for web serving (Tom can migrate)
 
 ## Content overview:
 * Menu - go to [Appearance-->Menus](https://www.wellspringnc.com/wp-admin/nav-menus.php) on left navigator
