@@ -3,7 +3,7 @@ Most of the main pages and content is done using wordpress with a tool called **
 questions for Jason ...
 * on home page slider - any way to selectively turn on / off `LIFE IS ...` and `PLAN A VISIT` (where are those edited)?  am i missing something in my setup (ie should i install Gutenberg)
 * what should a slider graphic be sized as?  current sliders are:  1920x974 (2), 1024x768 (unchained), 1800x1189 (storm trooper), 1800x1200 (kidspring block party) ... 
-   * any differences for mobile vs PC?
+   * any differences for mobile vs PC?  designed around wc3 standard
    * any other graphic (size) standards that should be observed?  **probably 1920x974**
 * ~~(**think i've figured this out now**) how does the 3 column "happening now" element get edited~~
    * ~~looks like it is solely based on posts~~
