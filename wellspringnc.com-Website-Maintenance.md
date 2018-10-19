@@ -1,28 +1,32 @@
 Most of the main pages and content is done using wordpress with a tool called **beaver builder** and can be edited easily / directly from there.
 
 questions for Jason ...
-* on home page slider - any way to selectively turn on / off `LIFE IS ...` and `PLAN A VISIT` (where are those edited)?  am i missing something in my setup (ie should i install Gutenberg)
+* on home page slider - any way to selectively turn on / off `LIFE IS ...` and `PLAN A VISIT`
    * without some coding, can't be turned off dynamically (by content), but I can turn it off (hide it) when needed
       * edit home page with beaver builder, scroll down between slider and `Happening Now ...`, you'll see an "empty" box with a wrench ... click on that to bring up the properties dialog
       * click on the advanced tab, turn it off, set `Visibility` to `Never`, then click `Done` and `Publish`
 * what should a slider graphic be sized as?  current sliders are:  1920x974 (2), 1024x768 (unchained), 1800x1189 (storm trooper), 1800x1200 (kidspring block party) ... 
-   * any differences for mobile vs PC?  designed around wc3 standard
+   * any differences for mobile vs PC?  **designed around wc3 standard**
    * any other graphic (size) standards that should be observed?  **probably 1920x974**
 * ~~(**think i've figured this out now**) how does the 3 column "happening now" element get edited~~
    * ~~looks like it is solely based on posts~~
    * ~~have to enable the "excerpt field" using `Screen Options` on the upper right~~
    * ~~change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views~~
 * was able to edit the "current series" post but the links no longer work ... goes to wrong page/section
+   * turned out to be an artifact left over from previous / first site design ... changed page to current-series1
 * how can I configure the notifications for forms ... says {admin_email} currently for email address (where is that defined) ... looks like it's the one in wordpress-->settings
-   * site settings shows jason.pawloski@deluxe.com for the email address
-* lots of users listed ... seems like some should be cleaned up - current list:  dlxteam (elizabeth.bochner@deluxe.com), fiyzv9 (admin@wellspringnc.com) - **where does this go?**, jason (dwd1997@gmail.com), jmpollard3 (me), John (jonhenry), newkrik (eric)
+   * site settings shows jason.pawloski@deluxe.com for the email address **changed to worshipatwellspring@gmail.com**
+* lots of users listed ... seems like some should be cleaned up - current list:  dlxteam (elizabeth.bochner@deluxe.com), ~fiyzv9 (admin@wellspringnc.com)~ - **where does this go?**, ~jason (dwd1997@gmail.com)~, jmpollard3 (me), ~John (jonhenry), newkrik (eric)~
 * is there any kind of global / comprehensive & regular site backup
    * major elements in wordpress have a revisions review and you can restore revisions that way
+      * click `Edit` on the page (or other element) in wordpress admin (not beaver builder)
+      * select `Browse` link next to Revisions on the right side
+      * select the revision you want to restore and then the `Restore This Revision` button
+      * re-open the page in beaver builder and then click `Done` and `Publish` 
    * looking for a way to backup the entire site and be able to restore it to one or more point-in-time backups
-* is there any way to see unpublished changes (every time I open a page in beaver builder it says `Edited` in the upper right (or is that "normal" behavior) ... ie can i see the "Edits"
-
-using wordpress admin ... use slider on revisions link, select revision you want ... then go to beaver builder and publish
-at some point may want to move site to convesio.com for web serving (Tom can migrate)
+      * we have an account for flywheel.com ... need to get account from Eric
+* is there any way to see unpublished changes (every time I open a page in beaver builder it says `Edited` in the upper right (or is that "normal" behavior) ... ie can i see the "Edits"  **think this is just misleading ... nothing to worry about if ever concerned then click `Done` and `Discard`**
+* Long term suggestion ... at some point may want to move site to convesio.com for web serving (Tom can migrate)
 
 ## Content overview:
 * Menu - go to [Appearance-->Menus](https://www.wellspringnc.com/wp-admin/nav-menus.php) on left navigator
