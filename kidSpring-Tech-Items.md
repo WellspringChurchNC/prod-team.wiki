@@ -14,7 +14,7 @@
 ## Changes made to churchteams check-in
 
 ### To remove the extra ("diaper bag") label
-churchteams calls it a nametag (but it's not the parent label) ... there is a stylesheet section **B** for the label ... we need to change the code from 
+churchteams calls it a nametag (but it's not the parent label) ... there is a stylesheet section **B6 - Label Stylesheet: ** for the label ... we need to change the code from 
 >>> /* Name tag formatting */
 div.nametag {
 text-align:center;
@@ -42,11 +42,11 @@ display:block;
 font-weight:bold;
 font-size:1.0em;
 font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
-}`
+}
 ... to ...
-`/* Hide parent labels so they don't print */
-div.nametag { display:none; }
-/* hiding name tag security codes and captions */
+> /* Hide parent labels so they don't print */
+> div.nametag { display:none; }
+>>> /* hiding name tag security codes and captions */
 span.nametagfirstname { display:none; }
 span.nametaglastname { display:none; }
-span.nametaggroupname { display:none; }`
+span.nametaggroupname { display:none; }
