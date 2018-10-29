@@ -43,6 +43,7 @@ churchteams calls it a nametag (but it's not the parent label) ... there is a st
 > font-size:1.0em;
 > font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
 > }
+
 ... to ...
 > /* Hide parent labels so they don't print */
 > div.nametag { display:none; }
