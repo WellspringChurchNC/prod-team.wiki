@@ -15,7 +15,7 @@
 
 ### To remove the extra ("diaper bag") label
 churchteams calls it a nametag (but it's not the parent label) ... there is a stylesheet section **B** for the label ... we need to change the code from 
-`/* Name tag formatting */
+>>> /* Name tag formatting */
 div.nametag {
 text-align:center;
 height:100%;
