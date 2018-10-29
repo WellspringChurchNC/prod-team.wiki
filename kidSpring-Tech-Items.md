@@ -18,24 +18,24 @@ churchteams calls it a nametag (but it's not the parent label) ... there is a st
 > /* Name tag formatting */
 > div.nametag {
 > text-align:center;
-> height:100%;
+> height:100%;<br>
 > /* Name tag label logo / image. Replace image reference between the single quotes with your uploaded image reference */
 > background-image:url('/oimg/12220_CTlogo.png');
 > background-position:right bottom;
 > background-repeat:no-repeat;
-> }
+> }<br>
 > span.nametagfirstname {
 > padding-top:1.2em; 
 > font-weight:bold;
 > font-size:1.4em;
 > font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
-> }
+> }<br>
 > span.nametaglastname { 
 > display:inline;
 > font-weight:bold;
 > font-size:1.4em;
 > font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
-> }
+> }<br>
 > span.nametaggroupname { 
 > padding-top:1.2em; 
 > display:block;
