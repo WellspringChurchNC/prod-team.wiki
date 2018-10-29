@@ -45,9 +45,9 @@ churchteams calls it a nametag (but it's not the parent label) ... there is a st
 > }
 
 ... to ...
-> /* Hide parent labels so they don't print */
-> div.nametag { display:none; }
-> /* hiding name tag security codes and captions */
-> span.nametagfirstname { display:none; }
-> span.nametaglastname { display:none; }
-> span.nametaggroupname { display:none; }
+> /* Hide parent labels so they don't print */<br>
+> div.nametag { display:none; }<br>
+> /* hiding name tag security codes and captions */<br>
+> span.nametagfirstname { display:none; }<br>
+> span.nametaglastname { display:none; }<br>
+> span.nametaggroupname { display:none; }<br>
