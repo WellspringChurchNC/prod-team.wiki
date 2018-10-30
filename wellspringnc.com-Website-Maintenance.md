@@ -24,7 +24,7 @@ questions for Jason ...
       * select the revision you want to restore and then the `Restore This Revision` button
       * re-open the page in beaver builder and then click `Done` and `Publish` 
    * looking for a way to backup the entire site and be able to restore it to one or more point-in-time backups
-      * we have an account for flywheel.com ... need to get account from Eric
+      * we have an account for getflywheel.com ... need to get account from Eric
 * is there any way to see unpublished changes (every time I open a page in beaver builder it says `Edited` in the upper right (or is that "normal" behavior) ... ie can i see the "Edits"  **think this is just misleading ... nothing to worry about if ever concerned then click `Done` and `Discard`**
 * Long term suggestion ... at some point may want to move site to convesio.com for web serving (Tom can migrate)
 
