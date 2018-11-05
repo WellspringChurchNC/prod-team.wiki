@@ -51,3 +51,6 @@ churchteams calls it a nametag (but it's not the parent label) ... there is a st
 > span.nametagfirstname { display:none; }<br>
 > span.nametaglastname { display:none; }<br>
 > span.nametaggroupname { display:none; }<br>
+
+> /* Hide parent labels so they don't print */<br>
+> div.parentlabel { display:none; }<br>
