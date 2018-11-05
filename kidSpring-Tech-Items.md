@@ -14,37 +14,7 @@
 ## Changes made to churchteams check-in
 
 ### To remove the extra ("diaper bag") label
-churchteams calls it a nametag (but it's not the parent label) ... there is a stylesheet section **B6 - Label Stylesheet** for the label ... we need to change the code (use care, some asterisks are not rendered properly) from ...
-> /* Name tag formatting */
-> div.nametag {
-> text-align:center;
-> height:100%;<br>
-> /* Name tag label logo / image. Replace image reference between the single quotes with your uploaded image reference */
-> background-image:url('/oimg/12220_CTlogo.png');
-> background-position:right bottom;
-> background-repeat:no-repeat;
-> }<br>
-> span.nametagfirstname {
-> padding-top:1.2em; 
-> font-weight:bold;
-> font-size:1.4em;
-> font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
-> }<br>
-> span.nametaglastname { 
-> display:inline;
-> font-weight:bold;
-> font-size:1.4em;
-> font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
-> }<br>
-> span.nametaggroupname { 
-> padding-top:1.2em; 
-> display:block;
-> font-weight:bold;
-> font-size:1.0em;
-> font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
-> }
-
-... to ...
+because of how we use check-in, it's actually the parent label) ... there is a stylesheet section **B6 - Label Stylesheet** for the label ... we just needed to add a couple of lines at the end of the code (use care, some asterisks are not rendered properly) 
 > /* Hide parent labels so they don't print */<br>
 > div.nametag { display:none; }<br>
 > /* hiding name tag security codes and captions */<br>
@@ -54,3 +24,82 @@ churchteams calls it a nametag (but it's not the parent label) ... there is a st
 
 > /* Hide parent labels so they don't print */<br>
 > div.parentlabel { display:none; }<br>
+
+### Original stylesheet section **B6 - Label Stylesheet** code 
+** DO NOT USE** - churchteams has indicated that it may have some syntax problems that are keeping the check-in labels from working properly.
+
+> /* Child label formatting */
+> div.childlabel {
+padding-left: 0em; 
+height:100%;
+/* Child label logo / image. Replace image reference between the single quotes with your uploaded image reference */
+background-image:url('/oimg/12220_CTlogo.png');
+background-position:right top;
+background-repeat:no-repeat;
+}
+
+/* Child label first name on separate line from last name and larger font.  Change display:block to display:inline to have first and last name on the same line */
+span.childfirstname {
+font-weight:bold;
+font-size:1.4em;
+font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+span.childlastname { display:inline;
+padding: 0em;
+font-weight:bold;
+font-size:1.4em;
+font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+/* other child information format */
+TD { 
+font-weight:normal;
+font-size:1.0em;
+font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+/* Child security code size */
+span.childsecuritycode {
+font-weight:bold;
+font-size:1.4em;
+font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+/* Child label left justified */
+div.childlabel table { float:left; }
+
+/* Parent label formatting */
+div.parentlabel {
+height:100%;
+/* Parent label logo / image. Replace image reference between the single quotes with your uploaded image reference */
+:url('/oimg/12220_CTlogo.png');
+background-position:right bottom;
+background-repeat:no-repeat;
+}
+
+TD.parentlabel {
+font-weight:bold;
+font-size:1.0em;
+font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+/* Parent security code size */
+span.parentsecuritycode {
+font-weight:bold;
+font-size:1.4em;
+font-family:Helvetica Neue,Helvetica,Arial,sans-serif;
+}
+
+DIV.pagebreak {
+page-break-after:always;
+}
+
+#### Other code, that may be missing (allergens)
+/* Child label custom attribute (such as Allergy/Child Notes) font size and formatting control.  #cad123456 where 123456 is the Custom Attribute ID which must be found on the Settings / Members / Custom Attributes page by hovering over the name and seeing the AttributeID */
+#cad123456 { 
+font-weight:bold;
+font-size:1.2em;
+background-color: black;
+color: white;
+}
