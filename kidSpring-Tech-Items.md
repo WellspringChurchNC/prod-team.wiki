@@ -16,13 +16,6 @@
 ### To remove the extra ("diaper bag") label
 because of how we use check-in, it's actually the parent label) ... there is a stylesheet section **B6 - Label Stylesheet** for the label ... we just needed to add a couple of lines at the end of the code (use care, some asterisks are not rendered properly) 
 > /* Hide parent labels so they don't print */<br>
-> div.nametag { display:none; }<br>
-> /* hiding name tag security codes and captions */<br>
-> span.nametagfirstname { display:none; }<br>
-> span.nametaglastname { display:none; }<br>
-> span.nametaggroupname { display:none; }<br>
-
-> /* Hide parent labels so they don't print */<br>
 > div.parentlabel { display:none; }<br>
 
 ### Original stylesheet section **B6 - Label Stylesheet** code 
@@ -103,3 +96,6 @@ font-size:1.2em;
 background-color: black;
 color: white;
 }
+
+#### other label fun
+you can do name tags (they don't print the child security code) ...  you just have to change ministry team selections from `security` to `name tags` in the `groups` link in check-in setup.
