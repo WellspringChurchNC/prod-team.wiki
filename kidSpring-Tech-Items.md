@@ -1,7 +1,7 @@
 # Overview
-* Two windows 10 laptops with Pro Presenter
-* Projector for Elementary large group
-* 32" TV for Preschool large group
+* Two windows 10 laptops with Pro Presenter (one for Preschool, one for Elementary)
+* 32" (720p) "HD" TV for Preschool large group
+* non-HD Projector for Elementary large group
 * Fender Passport portable PA for Elementary large group
 * Two HP all-in-one's for check-in, with Dymo LabelWriter 450 printers
 * Use churchteams check-in capability
@@ -98,4 +98,4 @@ color: white;
 }
 
 #### other label fun
-you can do name tags (they don't print the child security code) ...  you just have to change ministry team selections from `security` to `name tags` in the `groups` link in check-in setup.
+There is also an option to have name tags (they don't print the child security code) ...  you just have to change ministry team selections from `security` to `name tags` in the `groups` link in check-in setup.  If we go this route, we would need to tweak some of the label setup / formatting options and code in the B6 field.
