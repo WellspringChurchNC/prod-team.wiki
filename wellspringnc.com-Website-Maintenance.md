@@ -17,6 +17,7 @@ questions for Jason ...
 * how can I configure the notifications for forms ... says {admin_email} currently for email address (where is that defined) ... looks like it's the one in wordpress-->settings
    * site settings shows jason.pawloski@deluxe.com for the email address **changed to worshipatwellspring@gmail.com**
 * lots of users listed ... seems like some should be cleaned up - current list:  dlxteam (elizabeth.bochner@deluxe.com), ~fiyzv9 (admin@wellspringnc.com)~ - **where does this go?**, ~jason (dwd1997@gmail.com)~, jmpollard3 (me), ~John (jonhenry), newkrik (eric)~
+   * deleted above users that are struck through, added user for Gabe Reyes at Eric's request for SEO work
 * is there any kind of global / comprehensive & regular site backup
    * major elements in wordpress have a revisions review and you can restore revisions that way
       * click `Edit` on the page (or other element) in wordpress admin (not beaver builder)
@@ -24,7 +25,8 @@ questions for Jason ...
       * select the revision you want to restore and then the `Restore This Revision` button
       * re-open the page in beaver builder and then click `Done` and `Publish` 
    * looking for a way to backup the entire site and be able to restore it to one or more point-in-time backups
-      * we have an account for getflywheel.com ... need to get account from Eric
+      * we have an account for getflywheel.com ... Eric & Jason both have accounts ... created an account for worshipatwellspring@gmail.com (username wellspring)
+      * i tested that you could restore a backup (i first turned off the `LIFE IS ...` and `PLAN A VISIT` elements and verified that the changes made it/stored) ... restored Nov 13th 2018 backup (and the elements came back).
 * is there any way to see unpublished changes (every time I open a page in beaver builder it says `Edited` in the upper right (or is that "normal" behavior) ... ie can i see the "Edits"  **think this is just misleading ... nothing to worry about if ever concerned then click `Done` and `Discard`**
 * Long term suggestion ... at some point may want to move site to convesio.com for web serving (Tom can migrate)
 
