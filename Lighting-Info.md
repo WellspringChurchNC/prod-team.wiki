@@ -13,7 +13,7 @@ Basic order of service settings relative to taped/pre-set lower and upper limits
 | communion | up for safety, visibility | ON | | 
 | 3rd song | off | ON | |
 | message | up for visibility | ON | |
-| *ANY VIDEOS* | off | off | |
+| **ANY VIDEOS** | off | off | |
 | prayer at end of message | off | ON | |
 | 4th song | off | ON | |
 | announcements | up for visibility | ON | |
