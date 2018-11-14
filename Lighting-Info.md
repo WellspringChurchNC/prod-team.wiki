@@ -20,6 +20,10 @@ Basic order of service settings relative to taped/pre-set lower and upper limits
 | 5th song | off | ON | |
 | dismissal | up for safety, visibility | ON | | 
 
+***
+
+***
+
 ## LED Lighting - Wellspring Tech Team - LED (DMX) Lighting Overview
 Last updated:  November 14, 2018
 ### Intended Audience
