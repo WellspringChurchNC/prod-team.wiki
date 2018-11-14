@@ -1,11 +1,28 @@
 ## Stage or House Lights
+If you are assigned to serve in the `(House) Stage Lights & Stage Hand` role in planning center, then this section is for you.  
+* Pre-set the lower and upper limits of each fader back stage with gaffers tape
+* Typically use the first 3 faders, many times they are labeled `house` and `spots`
 
-
+Basic order of service settings relative to taped/pre-set lower and upper limits (ie, "off" really means lowest pre-set limit).
+| Service Element | House | Spots | Comments |
+| --------------- | ----- | ----- | -------- |
+| pre-service, countdown | up for safety, visibility | off | |
+| 1st song | up for safety, visibility | ON | |
+| 2nd song | off | ON | |
+| communion | up for safety, visibility | ON | | 
+| 3rd song | off | ON | |
+| message | up for visibility | ON | |
+| *ANY VIDEOS* | off | off | |
+| prayer at end of message | off | ON | |
+| 4th song | off | ON | |
+| announcements | up for visibility | ON | |
+| 5th song | off | ON | |
+| dismissal | up for safety, visibility | ON | | 
 
 ## LED Lighting - Wellspring Tech Team - LED (DMX) Lighting Overview
 Last updated:  November 14, 2018
 ### Intended Audience
-This guide is to be used by anyone working with LED stage lighting for Sunday worship services.  Since this document is continually being revised; please insure you have the latest version as procedures, equipment, etc. are always changing.  The guide is in two major parts:  
+This guide is to be used by anyone working with LED stage lighting for Sunday worship services (usually assigned the `(LED) Lighting Tech` role in planning center).  Since this document is continually being revised; please insure you have the latest version as procedures, equipment, etc. are always changing.  The guide is in two major parts:  
 * operational (which is intended for the Lighting Tech to use during or in preparation for Sunday services) 
 * programming (which is intended for the person who would design the "light scenes" that go with various motion backgrounds, stills, videos, etc. throughout the service).
 
