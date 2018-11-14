@@ -1,0 +1,24 @@
+
+## Typical Reference Documents
+* Projector Stand Setup
+* CG Setup
+* LED Lighting "Scene" and MIDI chart
+
+
+## Connections / cabling
+### Types
+* HDMI - the primary one we use ... currently we use 1080p (1920x1080) resolution.  These cables transmit audio and video.
+* DisplayPort - comes in multiple flavors ... refer to https://en.wikipedia.org/wiki/DisplayPort for more info
+   * original - video only, fairly large connector, can be somewhat difficult to disconnect.  Our production ThinkPad has this type of connector
+   * "plus" - like the original but includes audio
+   * "mini" - smaller connector, easy to connect / disconnect (can be confused with lightning 2 on macs)
+* Lightning 2 - looks like a mini DisplayPort connection
+* DVI - a "d-shell" type of connector ... basically HDMI without audio
+* "VGA" - a smaller "d-shell" connector, the standard for projectors and monitors before HDMI became popular
+All of the types above (except VGA) can be interconnected using an "adapter."  VGA connections generally only work with other VGA connections.  In order to do HDMI-to-VGA or VGA-to-HDMI, a special converter would be required.
+
+## How to configure a new Mac / MacBook for use as a CG system
+* Make OS changes
+* Install and configure Pro Presenter
+* Install and configure Box Sync
+
