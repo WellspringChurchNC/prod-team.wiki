@@ -4,6 +4,7 @@ If you are assigned to serve in the `(House) Stage Lights & Stage Hand` role in 
 * Typically use the first 3 faders, many times they are labeled `house` and `spots`
 
 Basic order of service settings relative to taped/pre-set lower and upper limits (ie, "off" really means lowest pre-set limit).
+
 | Service Element | House | Spots | Comments |
 | --------------- | ----- | ----- | -------- |
 | pre-service, countdown | up for safety, visibility | off | |
