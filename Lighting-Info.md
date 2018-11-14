@@ -63,5 +63,5 @@ https://drive.google.com/open?id=1uhcqGbNZmN-eeqHqWJvO_gCtC3KiKuzMO1N4Bkaurl0
 5) Then press one of the 8 `SCENES` buttons to select the desired scene you want to record these light settings to.  Once you press a `SCENES` button, the display should blink / flash to confirm that the scene was saved.
 6) Repeat steps 1 through 5 until all desired scenes are copied and/or edited into the desired `SCENES` buttons. 
 7) To exit program mode, press and hold the `Program` button a few seconds. The `PROG` indicator on the display will stop flashing and the `Blackout` indicator on the display will illuminate / flash indicating the board has entered Blackout mode (all connected lights / fixtures should be off).
-8) Press the Blackout button to exit `Blackout` mode.  Verify your programming, buy selecting the bank you stored your scenes in and by selecting each `SCENES` button that you programmed.
+8) Press the `Blackout` button to exit Blackout mode.  Verify your programming, buy selecting the bank you stored your scenes in and by selecting each `SCENES` button that you programmed.
 
