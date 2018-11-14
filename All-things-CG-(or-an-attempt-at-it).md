@@ -3,6 +3,7 @@
 * Projector Stand Setup
 * CG Setup
 * LED Lighting "Scene" and MIDI chart
+* Diagram of CG Setup https://app.box.com/s/911x8qwsocd06d2twn5jkijklau751kj
 
 
 ## Connections / cabling
