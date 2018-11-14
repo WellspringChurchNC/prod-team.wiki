@@ -15,6 +15,7 @@
 * Lightning 2 - looks like a mini DisplayPort connection (typically found on Macs and high-end laptops).  Can be used for many types of peripherals (monitors, projectors, audio devices, hard drives). 
 * DVI - a "d-shell" type of connector ... basically HDMI without audio.
 * "VGA" - a smaller "d-shell" connector, the standard for projectors and monitors before HDMI became popular.
+
 All of the types above (except VGA) can be interconnected using an "adapter."  VGA connections generally only work with other VGA connections.  In order to do HDMI-to-VGA or VGA-to-HDMI, a special converter would be required.
 
 ## How to configure a new Mac / MacBook for use as a CG system
