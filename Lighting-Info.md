@@ -31,9 +31,8 @@ As lighting tech, you are responsible for:
 3) Make sure the slider for fade time (on the Eliminator light control board) is set to approximately 0.5 sec or a bit slower if desired.  
  
 ### Using the Eliminator control board (only necessary if computer control fails)
-see https://drive.google.com/open?id=12fFzKomAS9hhJIHnxCnz9oJnRAINqttf
-A detailed user's guide for the controller can be found in this pdf:
-https://onedrive.live.com/redir?resid=2453BC13B55ACD32!10254&authkey=!AFkWJQWXWLPmu34&ithint=file%2cpdf
+A operational diagram is found at https://drive.google.com/open?id=12fFzKomAS9hhJIHnxCnz9oJnRAINqttf
+<br>A detailed user's guide for the controller can be found at https://onedrive.live.com/redir?resid=2453BC13B55ACD32!10254&authkey=!AFkWJQWXWLPmu34&ithint=file%2cpdf
 
 `End of operation section based on today's setup`
 
@@ -51,18 +50,18 @@ https://onedrive.live.com/redir?resid=2453BC13B55ACD32!10254&authkey=!AFkWJQWXWL
 
 ### SIMPLE Light Scene Library
 To allow for quick and "easy" setup on Sunday and possible last minute lighting scene changes ... this may be the "simplest" lighting setup using COLORrails and "PARs."
-Set rails to D004 and pars to A005 ... this should allow them both to use the same data for RGB with channel 4 being used for the rail brightness and channel 8 being used for the par brightness.  The default brightness for all scenes in the "library" is full on=255; however, this can be adjusted by copying a scene and ONLY moving sliders 4 and 8 (insuring that SCANNERS 1 is ON when moving the sliders) and then saving the edited scene IN A NEW BANK/SCENE.
-The library is continually being updated as new scenes are created.  The latest version of the library should be at: 
-https://onedrive.live.com/redir?resid=2453BC13B55ACD32!12327&authkey=!AKU7F9SlJaMJymg&ithint=file%2cpdf
-You can audition any scene simply by going to the bank and pressing the corresponding scene number.  Use the information in the table in the pdf file linked above to find out what colors are in a bank/scene.
+<br>Set rails to D004 and pars to A005 ... this should allow them both to use the same data for RGB with channel 4 being used for the rail brightness and channel 8 being used for the par brightness.  The default brightness for all scenes in the "library" is full on=255; however, this can be adjusted by copying a scene and ONLY moving sliders 4 and 8 (insuring that SCANNERS 1 is ON when moving the sliders) and then saving the edited scene IN A NEW BANK/SCENE.
+<br>The library is continually being updated as new scenes are created.  The latest version of the library should be at: 
+https://drive.google.com/open?id=1uhcqGbNZmN-eeqHqWJvO_gCtC3KiKuzMO1N4Bkaurl0
+<br>You can audition any scene simply by going to the bank and pressing the corresponding scene number.  Use the information in the table in the pdf file linked above to find out what colors are in a bank/scene.
 
 ### Quick scene editing / copying
-1) Press and hold the Program button - put controller in program mode
-2) Press the BANK up or down buttons to select the desired scene bank.  Then press one of the 8 SCENES buttons to select the desired scene you want to copy or edit.
+1) Press and hold the `Program` button - put controller in program mode
+2) Press the `BANK` up or down buttons to select the desired scene bank.  Then press one of the 8 `SCENES` buttons to select the desired scene you want to copy or edit.
 3) (optional) make changes to the scene using the sliders (usually 4 to 8)
-4) Once all the lights are set as desired, press the Midi/Rec button, then press the BANK up or down buttons to select the desired scene bank you want to save it to.  
-5) Then press one of the 8 SCENES buttons to select the desired scene you want to record these light settings to.  Once you press a SCENES button, the display should blink / flash to confirm that the scene was saved.
-6) Repeat steps 1 through 5 until all desired scenes are copied and/or edited into the desired SCENES buttons. 
-7) To exit program mode, press and hold the Program button a few seconds. The PROG indicator on the display will stop flashing and the Blackout indicator on the display will illuminate / flash indicating the board has entered Blackout mode (all connected lights / fixtures should be off).
-8) Press the Blackout button to exit Blackout mode.  Verify your programming, buy selecting the bank you stored your scenes in and by selecting each SCENES button that you programmed.
+4) Once all the lights are set as desired, press the `Midi/Rec` button, then press the `BANK` up or down buttons to select the desired scene bank you want to save it to.  
+5) Then press one of the 8 `SCENES` buttons to select the desired scene you want to record these light settings to.  Once you press a `SCENES` button, the display should blink / flash to confirm that the scene was saved.
+6) Repeat steps 1 through 5 until all desired scenes are copied and/or edited into the desired `SCENES` buttons. 
+7) To exit program mode, press and hold the `Program` button a few seconds. The `PROG` indicator on the display will stop flashing and the `Blackout` indicator on the display will illuminate / flash indicating the board has entered Blackout mode (all connected lights / fixtures should be off).
+8) Press the Blackout button to exit `Blackout` mode.  Verify your programming, buy selecting the bank you stored your scenes in and by selecting each `SCENES` button that you programmed.
 
