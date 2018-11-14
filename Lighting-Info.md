@@ -50,10 +50,10 @@ A operational diagram is found at https://drive.google.com/open?id=12fFzKomAS9hh
 
 ### SIMPLE Light Scene Library
 To allow for quick and "easy" setup on Sunday and possible last minute lighting scene changes ... this may be the "simplest" lighting setup using COLORrails and "PARs."
-<br>Set rails to D004 and pars to A005 ... this should allow them both to use the same data for RGB with channel 4 being used for the rail brightness and channel 8 being used for the par brightness.  The default brightness for all scenes in the "library" is full on=255; however, this can be adjusted by copying a scene and ONLY moving sliders 4 and 8 (insuring that SCANNERS 1 is ON when moving the sliders) and then saving the edited scene IN A NEW BANK/SCENE.
-<br>The library is continually being updated as new scenes are created.  The latest version of the library should be at: 
+* Set rails to D004 and pars to A005 ... this should allow them both to use the same data for RGB with channel 4 being used for the rail brightness and channel 8 being used for the par brightness.  The default brightness for all scenes in the "library" is full on=255; however, this can be adjusted by copying a scene and ONLY moving sliders 4 and 8 (insuring that SCANNERS 1 is ON when moving the sliders) and then saving the edited scene IN A NEW BANK/SCENE.
+* The library is continually being updated as new scenes are created.  The latest version of the library should be at: 
 https://drive.google.com/open?id=1uhcqGbNZmN-eeqHqWJvO_gCtC3KiKuzMO1N4Bkaurl0
-<br>You can audition any scene simply by going to the bank and pressing the corresponding scene number.  Use the information in the table in the pdf file linked above to find out what colors are in a bank/scene.
+* You can audition any scene simply by going to the bank and pressing the corresponding scene number.  Use the information in the table in the pdf file linked above to find out what colors are in a bank/scene.
 
 ### Quick scene editing / copying
 1) Press and hold the `Program` button - put controller in program mode
