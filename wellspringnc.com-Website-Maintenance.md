@@ -22,11 +22,11 @@ Most of the main pages and content is done using wordpress with a tool called **
 
 ## Routine changes / updates
 Before making any change ... it's a good idea to review these prereqs / notes / checklist / good practices:
-[ ] familiarize yourself with the general layout, menu structure, re-used components of the actual published site
-[ ] review from above where the changes may need to be made (page, post, form) within wordpress
-[ ] make a backup copy before performing the change ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option).  if there is no immediately / easily recognizable way to back out the changes then make sure you have a way to restore using getflywheel.com (we have a n account)
-[ ] test the change on multiple platforms (laptop, tablet, phone)
-[ ] have one or more peers also test the change (preferably on multiple platforms)
+* [ ] familiarize yourself with the general layout, menu structure, re-used components of the actual published site
+* [ ] review from above where the changes may need to be made (page, post, form) within wordpress
+* [ ] make a backup copy before performing the change ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option).  if there is no immediately / easily recognizable way to back out the changes then make sure you have a way to restore using getflywheel.com (we have a n account)
+* [ ] test the change on multiple platforms (laptop, tablet, phone)
+* [ ] have one or more peers also test the change (preferably on multiple platforms)
 
 * Sermon series ... need to change / update the following:
    * Home page slider
