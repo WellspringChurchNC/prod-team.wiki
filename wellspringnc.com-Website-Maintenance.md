@@ -28,18 +28,23 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 * [ ] test the change on multiple platforms (laptop, tablet, phone)
 * [ ] have one or more peers also test the change (preferably on multiple platforms)
 
-* Sermon series ... need to change / update the following:
-   * Home page slider
+### Sermon series ... need to change / update the following:
+   * Home page slider (add a graphic / slide in the slider)
    * first column on "Happening Now ..." - should update automatically when you:
       * [ ] change the 1st Post (for the sermon series) --> use beaver builder
       * [ ] change the slug field using wordpress (not beaver builder), note that it might make sense to permanently make it `current-series`
       * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
-   * Current Series page ... which is actually a Post (see above) ... this line may be irrelevant now
+   * Current Series page ... which is actually a Post (see above) but linked to from https://www.wellspringnc.com/current-series1/
+      * update the graphic and all the text
    * Invite page (to update graphics there) ... would like to discuss relevance of this content (or need to change it often)
-* Events ... 
-* Announcements (i.e. Church cancelled / no service)
+### Events ... 
+   * waiting for next one before putting anything here ... stay tuned
+### Announcements (i.e. Church cancelled / no service)
    * just add a slider ... need to confirm sizes and layout
-   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button
+   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button ... turn them off temporarily by doing the following
+      * edit home page with beaver builder, scroll down between slider and `Happening Now ...`, you'll see an "empty" box with a wrench ... click on that to bring up the properties dialog
+      * click on the advanced tab, turn it off, set `Visibility` to `Never`, then click `Done` and `Publish`
+      * when the slide is removed (announcement is over, etc), easy way is to reverse / revert the revision in the wordpress admin edit page view
 
 ***
 ***
