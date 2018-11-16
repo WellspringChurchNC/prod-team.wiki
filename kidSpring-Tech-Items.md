@@ -99,3 +99,10 @@ color: white;
 
 #### other label fun
 There is also an option to have name tags (they don't print the child security code) ...  you just have to change ministry team selections from `security` to `name tags` in the `groups` link in check-in setup.  If we go this route, we would need to tweak some of the label setup / formatting options and code in the B6 field.
+
+## Windows customization (check-in kiosks, laptops)
+* Desktop background (in settings-->personalization) - defaults are at C:\Windows\Web. There, you’ll find separate folders labeled Wallpaper and Screen. The Screen folder contains images for the lock screens.  Current one may be at:
+   * Path 1 - %AppData%\Microsoft\Windows\Themes\CachedFiles
+   * or Path 2 - %AppData%\Microsoft\Windows\Themes\TranscodedWallpaper
+* Lock screen (in settings-->personalization)
+* Login screen 
