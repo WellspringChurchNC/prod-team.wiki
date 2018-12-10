@@ -18,6 +18,19 @@
 
 All of the types above (except VGA) can be interconnected using an "adapter."  VGA connections generally only work with other VGA connections.  In order to do HDMI-to-VGA or VGA-to-HDMI, a special converter would be required.
 
+## bluetooth mouse (also can be used as USB wireless)
+bought from amazon here--> https://www.amazon.com/gp/product/B07CH1ZZFP/
+* mouse uses one AA battery 
+* Note: In Bluetooth mode, the indicator light is blue; In the 2.4G wireless mode, it is red, press the DPI button for three seconds to switch modes.
+   * Bluetooth mode:
+      1) the default  mode is Bluetooth and the indicator light is Blue. If the indicator light is not blue, long press (about 3 seconds) the DPI button for several seconds until the light turns to blue put it in Bluetooth mode.
+      2) press the Bluetooth (small light blue) button on the bottom of the mouse. The pairing time is about 3 seconds.
+      3) open the Bluetooth settings of your computer, Find"PC120A", then pair it. 
+   * USB Wireless mode:
+      1) plug in the usb receiver (stored in the mouse battery compartment) into your computer. 
+      2) press DPI Button for several seconds until the power indicator turns red (indicating the mouse is in USB wireless mode).
+      3) wait for computer to automatically install the wireless mouse driver ... when it’s done, the mouse can be used.
+
 ## How to configure a new Mac / MacBook for use as a CG system
 * Make OS changes
 * Install and configure Pro Presenter
