@@ -2,11 +2,12 @@
 Most of the main pages and content is done using wordpress with a tool called **beaver builder** and can be edited easily / directly from there.
 
 * Menu - go to [Appearance-->Menus](https://www.wellspringnc.com/wp-admin/nav-menus.php) on left navigator
-   * pretty basic ... every item goes to a `Page` (see below), except Give which points to a `Custom Link` (the churchteams giving page)
+   * pretty basic ... every item goes to a `Page` (see below), except Give which points to a `Custom Link` (the churchteams giving page) --> https://www.churchteams.com/m/Give.asp?oID=12220&aID=QnEyMHFBTFJDc3Bpc254azg4dENxQS9JeDNpUXdqdXQ%3D
 * Home page - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over **Home** and then click on **Beaver Builder**
-   * Slider (slide show) - hover over the slider, click on the **wrench** icon, click on the **Slides** "tab" to add, edit, remove slides.
-   * 3 column content (_Happening Now_ ... section) - looks like it's content comes from **Posts**
-      * on the beaver builder Posts editor (for the page you want to change) you can change the **More Link Text** on the **Layout** tab
+   * Slider (slide show) - hover over the slider, click on the **wrench** icon, click on the **Slides** "tab" to add, edit, remove, and/or reorder slides.
+      * TBD **define standards for slider graphics**
+   * 3 column content (_Happening Now_ ... section) - it's content comes from **Posts**
+      * I had this comment, but I can't find the more link text or layout tab, so not sure what it means, if it's valid or relevant anymore `on the beaver builder Posts editor (for the page you want to change) you can change the **More Link Text** on the **Layout** tab`
       * the wordpress Posts navigator has the content for the 3 columns - it is solely based on posts
          * have to enable the "excerpt field" using `Screen Options` on the upper right
          * change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views
