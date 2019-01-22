@@ -1,16 +1,29 @@
 ## Background / Content overview:
 Most of the main pages and content is done using wordpress with a tool called **beaver builder** and can be edited easily / directly from there.
 
+### add SEO requirements
+
 * Menu - go to [Appearance-->Menus](https://www.wellspringnc.com/wp-admin/nav-menus.php) on left navigator
    * pretty basic ... every item goes to a `Page` (see below), except Give which points to a `Custom Link` (the churchteams giving page) --> https://www.churchteams.com/m/Give.asp?oID=12220&aID=QnEyMHFBTFJDc3Bpc254azg4dENxQS9JeDNpUXdqdXQ%3D
 * Home page - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over **Home** and then click on **Beaver Builder**
    * Slider (slide show) - hover over the slider, click on the **wrench** icon, click on the **Slides** "tab" to add, edit, remove, and/or reorder slides.
       * TBD **define standards for slider graphics**
    * 3 column content (_Happening Now_ ... section) - it's content comes from **Posts**
-      * I had this comment, but I can't find the more link text or layout tab, so not sure what it means, if it's valid or relevant anymore `on the beaver builder Posts editor (for the page you want to change) you can change the **More Link Text** on the **Layout** tab`
-      * the wordpress Posts navigator has the content for the 3 columns - it is solely based on posts
-         * have to enable the "excerpt field" using `Screen Options` on the upper right
-         * change the post title/name, the pic, the excerpt text, and maybe the slug field; and that should update the 3 column views
+      * the design for the 3 column section **might be** under Beaver Builder-->Saved Modules and is titled `Posting Module From Homepage`
+      * this element is displayed on the `home` and the `visit` pages
+      * If you need to change the button text from `Read More` to something else, you need to open the module in beaver builder and then select one of the buttons, then the wrench to open the `posts` window.  At the bottom of the `layout` tab there is a `More Link Text` field ... **note that this change applies to all 3 buttons**
+      * the wordpress Posts navigator has the content that is displayed for the 3 columns - published posts are displayed in one of the 3 columns 
+         *(i think most recent first, but this needs to be verified)
+         * you can remove a post from being displayed by changing the `Visibility` field to Private (right side of wordpress editor for the individual post)
+         * make sure the `Excerpt` box is checked under `Screen Options` on the top right (under your name)
+      * easiest way is to make a new post by clicking the `New Draft` link on an existing post (makes a copy)
+         * using the wordpress editor change:
+            * post title/name (field between `Edit Post` and `Permalink` ... looks like `word1 <span class="bold-text"> word2</span>`
+            * Permalink (or verify it)
+            * Snippet for Yoast SEO content & possibly `Focus keyword`
+            * Excerpt --> 3 very short lines, see other posts for examples
+            * Slug --> basically your post or page title ... hyphenated word(s) should match what's in Permalink
+            * `Featured Image` on the lower right side, upload appropriate image (ideally w/o text on the bottom half of the graphic) and is sized at 353x239.  Add it to the media library with standard caption & description, make alt text meaningful 
 * Major pages - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over the `page name` and then click on **Beaver Builder**
    * `page name` is obvious for Home, Visit, About, Next Steps, kidSpring, LIFEgroups, Join The Team, Invite, & Podcast
 * Links?  Don't recognize any there ... but think we may want to have ability for custom links that point elsewhere (ie ... current series).
