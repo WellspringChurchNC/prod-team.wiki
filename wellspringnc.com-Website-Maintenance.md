@@ -13,7 +13,7 @@ Most of the main pages and content is done using wordpress with a tool called **
       * this element is displayed on the `home` and the `visit` pages
       * If you need to change the button text from `Read More` to something else, you need to open the module in beaver builder and then select one of the buttons, then the wrench to open the `posts` window.  At the bottom of the `layout` tab there is a `More Link Text` field ... **note that this change applies to all 3 buttons**
       * the wordpress Posts navigator has the content that is displayed for the 3 columns - published posts are displayed in one of the 3 columns 
-         *(i think most recent first, but this needs to be verified)
+         * posts were displayed by date created (most recent first) ... **changed it to last modified date** (most recent first)
          * you can remove a post from being displayed by changing the `Visibility` field to Private (right side of wordpress editor for the individual post)
          * make sure the `Excerpt` box is checked under `Screen Options` on the top right (under your name)
       * easiest way is to make a new post by clicking the `New Draft` link on an existing post (makes a copy)
@@ -56,10 +56,10 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
    * waiting for next one before putting anything here ... stay tuned
 ### Announcements (i.e. Church cancelled / no service)
    * just add a slider ... need to confirm sizes and layout
-   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button ... turn them off temporarily by doing the following
+   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button ... turned them off temporarily by doing the following
       * edit home page with beaver builder, scroll down between slider and `Happening Now ...`, you'll see an "empty" box with a wrench ... click on that to bring up the properties dialog
       * click on the advanced tab, turn it off, set `Visibility` to `Never`, then click `Done` and `Publish`
-      * when the slide is removed (announcement is over, etc), easy way is to reverse / revert the revision in the wordpress admin edit page view
+      * when the slide is removed (announcement is over, etc), easy way is to reverse / revert the revision in the wordpress admin edit page view ... **while this may be "easy" probably not the best way to do it
 
 ***
 ***
@@ -68,13 +68,13 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 ## _Broken_ stuff:
 * Communications & Timing
    * what is the expectation on how soon changes need to me made ... think this should be written down
-   * How does the "webmaster" get notified of new things that need to be posted 
+   * How does the "webmaster" get notified of new things that need to be posted ... currently Eric emails & texts
    * example, no service graphic ... 
       * dave slacked me that he was waiting for a graphic, but no follow up
       * i happened to watch trello for it (but what if i didn't have access or watch it ... ie lost power, no internet access, had a storm issue to deal with)
       * i added a trello-notifications channel to slack and now get notified every time a card is moved (ie from in progress to complete)
 * Home page slider
-   * want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png)
+   * ~~want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png) ~~ **NOTE THIS IS NOW TURNED OFF**
    * there are different size graphics used no sliders ... causes strange sizing behavior on home page
 * Home & Visit page in Happening Now at Wellspring ... section
    * update sermon series
