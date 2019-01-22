@@ -39,18 +39,19 @@ Most of the main pages and content is done using wordpress with a tool called **
 Before making any change ... it's a good idea to review these prereqs / notes / checklist / good practices:
 * [ ] familiarize yourself with the general layout, menu structure, re-used components of the actual published site
 * [ ] review from above where the changes may need to be made (page, post, form) within wordpress
-* [ ] make a backup copy before performing the change ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option).  if there is no immediately / easily recognizable way to back out the changes then make sure you have a way to restore using getflywheel.com (we have an account)
+* [ ] make a backup copy before performing the change (this can be done using the new draft option) ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option).  if there is no immediately / easily recognizable way to back out the changes then make sure you have a way to restore using getflywheel.com (we have an account)
 * [ ] test the change on multiple platforms (laptop, tablet, phone)
 * [ ] have one or more peers also test the change (preferably on multiple platforms)
 
 ### Sermon series ... need to change / update the following:
-   * Home page slider (add a graphic / slide in the slider)
-   * first column on "Happening Now ..." - should update automatically when you:
-      * [ ] change the 1st Post (for the sermon series) --> use beaver builder
+   * Home page slider (add a graphic / slide in the slider) ... pay attention to slide order & size of graphic
+   * column(s) on "Happening Now ..." - should update automatically when you add / edit the posts:
+      * [ ] in general, keep `Current Series` `group link` and `join the team` posts ... only the current series post should be edited / updated / kept current
+         * pay attention to the details in the instructions starting at `3 column content (_Happening Now_ ... section)` above for adding / creating new posts ... change the visibility of the post you don't want show up when adding a new one.
       * [ ] change the slug field using wordpress (not beaver builder), note that it might make sense to permanently make it `current-series`
       * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
    * Current Series page ... which is actually a Post (see above) but linked to from https://www.wellspringnc.com/current-series1/
-      * update the graphic and all the text
+      * update the small graphic (in the wordpress view) and the large graphic & text (in the beaver builder view)
    * Invite page (to update graphics there) ... would like to discuss relevance of this content (or need to change it often)
 ### Events ... 
    * waiting for next one before putting anything here ... stay tuned
