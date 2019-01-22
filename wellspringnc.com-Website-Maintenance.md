@@ -24,6 +24,7 @@ Most of the main pages and content is done using wordpress with a tool called **
             * Excerpt --> 3 very short lines, see other posts for examples
             * Slug --> basically your post or page title ... hyphenated word(s) should match what's in Permalink
             * `Featured Image` on the lower right side, upload appropriate image (ideally w/o text on the bottom half of the graphic) and is sized at 353x239.  Add it to the media library with standard caption & description, make alt text meaningful 
+            * click `Update` button to insure changes are saved, then launch beaver builder and add/edit top graphic (**size TBD**) - Row Settings / Background Photo, and the text - Text Editor (bold "title", then some italics, then some normal body text)
 * Major pages - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over the `page name` and then click on **Beaver Builder**
    * `page name` is obvious for Home, Visit, About, Next Steps, kidSpring, LIFEgroups, Join The Team, Invite, & Podcast
 * Links?  Don't recognize any there ... but think we may want to have ability for custom links that point elsewhere (ie ... current series).
