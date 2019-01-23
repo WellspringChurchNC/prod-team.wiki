@@ -1,4 +1,10 @@
-## Background / Content overview:
+## Sections in this doc ...
+[Background / Content Overview](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#background--content-overview)
+How To Make [Routine Changes / Updates](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#routine-changes--updates)
+[Broken Stuff](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#broken-stuff)
+[Historical Info](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#historical-toi--background--questions-for-jason-)
+
+## Background / Content Overview:
 Most of the main pages and content is done using wordpress with a tool called **beaver builder** and can be edited easily / directly from there.
 
 ### add SEO requirements
@@ -36,7 +42,7 @@ Most of the main pages and content is done using wordpress with a tool called **
 ***
 ***
 
-## Routine changes / updates
+## Routine Changes / Updates
 Before making any change ... it's a good idea to review these prereqs / notes / checklist / good practices:
 * [ ] familiarize yourself with the general layout, menu structure, re-used components of the actual published site
 * [ ] review from above where the changes may need to be made (page, post, form) within wordpress
@@ -72,7 +78,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 ***
 
 <a name="Fixes"></a>
-## _Broken_ stuff:
+## _Broken_ Stuff:
 * Communications & Timing
    * what is the expectation on how soon changes need to me made ... think this should be written down
       * ie for new sermon series / when events complete ... Jim can currently update the Sunday evening after the series or event ends
