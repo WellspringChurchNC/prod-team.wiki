@@ -75,21 +75,22 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 ## _Broken_ stuff:
 * Communications & Timing
    * what is the expectation on how soon changes need to me made ... think this should be written down
+      * ie for new sermon series / when events complete ... Jim can currently update the Sunday evening after the series or event ends
    * How does the "webmaster" get notified of new things that need to be posted ... currently Eric emails & texts
-   * example, no service graphic ... 
-      * dave slacked me that he was waiting for a graphic, but no follow up
-      * i happened to watch trello for it (but what if i didn't have access or watch it ... ie lost power, no internet access, had a storm issue to deal with)
-      * i added a trello-notifications channel to slack and now get notified every time a card is moved (ie from in progress to complete)
+      * an example of how this did NOT work well, no service graphic ... 
+         *dave slacked me that he was waiting for a graphic, but no follow up
+         * i happened to watch trello for it (but what if i didn't have access or watch it ... ie lost power, no internet access, had a storm issue to deal with, not available / on vacation) ... probably need a backup / plan b as this could be a real problem
+         * i added a trello-notifications channel to slack and now get notified every time a card is moved (ie from in progress to complete)
 * Home page slider
    * ~~want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png) ~~ **NOTE THIS IS NOW TURNED OFF**
-   * there are different size graphics used no sliders ... causes strange sizing behavior on home page
+   * there are different size graphics used on sliders ... causes strange sizing behavior on home page (especially on "portrait" screens) ... set standard as 1920x974
 * Home & Visit page in Happening Now at Wellspring ... section
-   * update sermon series
+   * ~~update sermon series ... now **FIXED** there is a single post for the current series and it should be updated each time there is a new series~~
    * ~~**FIXED** Read More buttons don't line up (when 3 columns are displayed)~~
    * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling) https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg ![GroupLink Announcement](https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg)         
    * this would be a good example for us to start having "templates" of graphics so we could make minor changes instead of having to go to Gabe for every update/change
 * About page
-   * Learn More button for LIFEgroups (should link be updated / corrected to `LIFEgroups` instead of `life-groups`?)
+   * ~~Learn More button for LIFEgroups (should link be updated / corrected to `LIFEgroups` instead of `life-groups`?) - **DON'T FIX** - a minor issue that ultimately doesn't matter and may be a hard requirement of wordpress~~
    * ~~Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation~~
    * ~~What we believe~~
       * ~~capitalize His in Jesus, Him in Eternity~~
@@ -100,7 +101,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
    * Family pic at bottom should be updated ... very old
 * Next Steps
    * Discover Wellspring ... is it still an hour long class?
-   * validate `sign up now` buttons for discover & baptism ... they have same links when mouse is hovered, but seem to show proper form when clicked
+   * validate `sign up now` buttons for discover & baptism ... they have same links when mouse is hovered, but seem to show proper form when clicked ... think the real change is to see if the link can be changed from `serve` to `sign-up`
 * kidSpring page
    * use of bolding on word(s) is inconsistent throughout (ie see `kidSpring` on About page versus kidSpring page)
    * volunteer pic at bottom of page should be updated (ie real pic w/volunteer t-shirts)
@@ -108,11 +109,13 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 `kidSpring Screening Application`<br>
 `The form kidSpring Screening Application is no longer accepting responses.
 Try contacting the owner of the form if you think this is a mistake.`
+   * not sure the age categories are up to date ... but maybe it doesn't matter that much
 * LIFEgroups 
    * update photos for groups ... consistency?
 * Join the Team
    * update photos for teams ... consistency?
 * Invite
+   * `Use these tools to ...` - what **tools**?
    * `Download` buttons show graphics ... what's the intent?
 * All `contact us` or `sign up` "forms" should be reviewed for content / completeness
 
