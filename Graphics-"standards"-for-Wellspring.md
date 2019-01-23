@@ -13,7 +13,7 @@ The intent of this page is to do the following:
    * `invite` page - 1920x1080 _downloadable image_ ... should be something that an individual can post, share, print, email
 * CG for Sunday worship (including podcast posting)
    * 1920x720 main title graphic
-   * 1920x720 message / content graphic (essentially similar color scheme, but ideally allowing for maximum contrast / readability ... ie to allow for black or white text to be displayed "on top" of this graphic ... black text is our preference)
+   * 1920x720 message / content graphic (essentially similar color scheme, but ideally allowing for maximum contrast / readability ... ie to allow for black or white text to be displayed "on top" of this graphic ... white text is our preference)
    * 1024x1024 `square` for podcast, 10 MB file size max
    * 1920x1080 `wide` for podcast, 10 MB file size max
    * 1920x692 `banner` for podcast, 10 MB file size max
