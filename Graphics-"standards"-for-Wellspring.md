@@ -9,7 +9,7 @@ The intent of this page is to do the following:
 **for each sermon series** we need the following (items in _italics_ are desirable, but not required):
 * for the web site ...
    * `slides` on home page - 1920x974, _minimize "text", avoid putting key elements on top 10-20% of graphic_
-   * `happening now`post - 353x239, _minimize "text", avoid putting key elements on bottom 30% of graphic_
+   * `happening now` post - 353x239, _minimize "text", avoid putting key elements on bottom 30% of graphic_
    * `invite` page - 1920x1080 _downloadable image_ ... should be something that an individual can post, share, print, email
 * CG for Sunday worship (including podcast posting)
    * 1920x720 main title graphic
