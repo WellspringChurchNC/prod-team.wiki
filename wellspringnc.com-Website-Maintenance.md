@@ -9,12 +9,13 @@ Most of the main pages and content is done using wordpress with a tool called **
    * Slider (slide show) - hover over the slider, click on the **wrench** icon, click on the **Slides** "tab" to add, edit, remove, and/or reorder slides.
       * TBD **define standards for slider graphics**
    * 3 column content (_Happening Now_ ... section) - it's content comes from **Posts**
-      * the design for the 3 column section ~~**might be** under Beaver Builder-->Saved Modules and is titled `Posting Module From Homepage`~~  **it appears that it actually is it's own posts module within the home & visit pages ... you have to edit it on each page to make changes to it ... so the changes have to be reproduced on both the home & visit pages**
+      * the design for the 3 column section ~~**might be** under Beaver Builder-->Saved Modules and is titled `Posting Module From Homepage`~~  **it appears that it actually is it's own posts module within the home & visit pages ... you have to edit it on each page to make changes to it ... so the changes (on the 3 column settings, not the individual "cell" contents) have to be reproduced on both the home & visit pages**
       * this element is edited on the `home` and the `visit` pages
       * If you need to change the button text from `Read More` to something else, you need to open the module in beaver builder and then select one of the buttons, then the wrench to open the `posts` window.  At the bottom of the `layout` tab there is a `More Link Text` field ... **note that this change applies to all 3 buttons**
       * the wordpress Posts navigator has the content that is displayed for the 3 columns - published posts are displayed in one of the 3 columns 
-         * posts were displayed by date created (most recent first) ... **changed it to last modified date** (most recent first) ... this can be a bit tricky to get the desired result
-         * you can remove a post from being displayed by changing the `Visibility` field to Private (right side of wordpress editor for the individual post)
+         * you can have more than 3 posts saved / available (recommended)
+         * ~~posts were displayed by date created (most recent first) ...~~ **it is now displayed by last modified date** (most recent first) ... this can be a bit tricky to get the desired result
+         * you can remove a post from being displayed by changing the `Visibility` field to Private (right side of wordpress editor for the individual post) OR make sure that there are at least 3 other posts that have been modified more recently
          * make sure the `Excerpt` box is checked under `Screen Options` on the top right (under your name)
       * easiest way is to make a new post by clicking the `New Draft` link on an existing post (makes a copy)
          * using the wordpress editor change:
@@ -46,10 +47,11 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 ### Sermon series ... need to change / update the following:
    * Home page slider (add a graphic / slide in the slider) ... pay attention to slide order & size of graphic
    * column(s) on "Happening Now ..." - should update automatically when you add / edit the posts:
-      * [ ] in general, keep `Current Series` `group link` and `join the team` posts ... only the current series post should be edited / updated / kept current
-         * pay attention to the details in the instructions starting at `3 column content (_Happening Now_ ... section)` above for adding / creating new posts ... change the visibility of the post you don't want show up when adding a new one.
+      * [ ] in general, keep `Current Series` `group link` and `join the team` posts (**ie, don't delete them**) ... only the current series post should be edited / updated / kept current; the other 2 may only need minor modifications over time
+         * pay attention to the details above starting at the overview bullet above that begins with `3 column content (_Happening Now_ ... section)` for adding / creating new posts ~~... change the visibility of the post you don't want show up when adding a new one.~~
       * [ ] change the slug field using wordpress (not beaver builder), note that it might make sense to permanently make it `current-series`
       * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
+      * [ ] to make sure the post show up in the correct order in beaver builder; edit/modify/publish the one you want on the right first, the one in the middle second, and the one on the left last
    * Current Series page ... which is actually a Post (see above) but linked to from https://www.wellspringnc.com/current-series1/
       * update the small graphic (in the wordpress view) and the large graphic & text (in the beaver builder view)
    * Invite page (to update graphics there) ... would like to discuss relevance of this content (or need to change it often)
