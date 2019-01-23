@@ -22,6 +22,10 @@ The intent of this page is to do the following:
 **other web page elements**
 * pics for about, visit, 628x419 and 355x237, next steps (625x420), kidspring (600x400) ... **630x420 will be the standard size**
 
+From this [online reference](https://www.socialmediaexaminer.com/social-media-image-sizes-marketers/) on social media image standards:
+* for **instagram** the current "standard" is 1080x1080
+* for **facebook** `posts` the current "standard" is 940x788
+* for **twitter** tweet images the current "standard" is 1024x512
 
 ## Some standards
 * colors and fonts [view](https://github.com/WellspringChurchNC/prod-team/blob/master/files/WellspringChurch-BrandingGuidelines.pdf) or [download](https://github.com/WellspringChurchNC/prod-team/raw/master/files/WellspringChurch-BrandingGuidelines.pdf)
