@@ -89,6 +89,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
    * ~~**FIXED** Read More buttons don't line up (when 3 columns are displayed)~~
    * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling) https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg ![GroupLink Announcement](https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg)         
    * this would be a good example for us to start having "templates" of graphics so we could make minor changes instead of having to go to Gabe for every update/change
+   * ~~**FIXED 1/23/19** somehow a 2nd visit page was cloned/copied in Dec or Jan ... it was moved to trash~~
 * About page
    * ~~Learn More button for LIFEgroups (should link be updated / corrected to `LIFEgroups` instead of `life-groups`?) - **DON'T FIX** - a minor issue that ultimately doesn't matter and may be a hard requirement of wordpress~~
    * ~~Wellspring Story ... extra ! in `26 kids!` is incorrect punctuation~~
@@ -118,6 +119,7 @@ Try contacting the owner of the form if you think this is a mistake.`
    * `Use these tools to ...` - what **tools**?
    * `Download` buttons show graphics ... what's the intent?
 * All `contact us` or `sign up` "forms" should be reviewed for content / completeness
+* All `buttons` need to be verified that they link / work as expected
 
 ***
 ***
