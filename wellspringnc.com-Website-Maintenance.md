@@ -49,20 +49,24 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
    * column(s) on "Happening Now ..." - should update automatically when you add / edit the posts:
       * [ ] in general, keep `Current Series` `group link` and `join the team` posts (**ie, don't delete them**) ... only the current series post should be edited / updated / kept current; the other 2 may only need minor modifications over time
          * pay attention to the details above starting at the overview bullet above that begins with `3 column content (_Happening Now_ ... section)` for adding / creating new posts ~~... change the visibility of the post you don't want show up when adding a new one.~~
-      * [ ] change the slug field using wordpress (not beaver builder), note that it might make sense to permanently make it `current-series`
+      * [ ] review the entry in the slug field using wordpress (not beaver builder), it shouldn't need to be changed for the current series post
       * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
-      * [ ] to make sure the post show up in the correct order in beaver builder; edit/modify/publish the one you want on the right first, the one in the middle second, and the one on the left last
-   * Current Series page ... which is actually a Post (see above) but linked to from https://www.wellspringnc.com/current-series1/
-      * update the small graphic (in the wordpress view) and the large graphic & text (in the beaver builder view)
+      * [ ] to insure that the posts shows up in the correct order in beaver builder; edit/modify/publish the one you want on the right first, the one in the middle second, and the one on the left last 
+      * [ ] update the small graphic (in the wordpress view) and the large graphic & text (in the beaver builder view)
+      * [ ] the Current Series page is the major content in its post (see above) with its link set to www.wellspringnc.com/current-series1/ ... **review that the link and content looks as expected**
    * Invite page (to update graphics there) ... would like to discuss relevance of this content (or need to change it often)
 ### Events ... 
-   * waiting for next one before putting anything here ... stay tuned
+   * basically, these would get published with one ore more of the following elements:
+      * slides for home page
+      * posts for `happening now` 3 column section
+         * [ ] to insure that the posts shows up in the correct order in beaver builder; edit/modify/publish the one you want 
+      * downloadable media for the invite page
 ### Announcements (i.e. Church cancelled / no service)
-   * just add a slider ... need to confirm sizes and layout
-   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button ... turned them off temporarily by doing the following
+   * typically, we just add a slider ... need to confirm sizes and layout
+   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button ... these are currently "turned off" and was accomplished by doing the following:
       * edit home page with beaver builder, scroll down between slider and `Happening Now ...`, you'll see an "empty" box with a wrench ... click on that to bring up the properties dialog
       * click on the advanced tab, turn it off, set `Visibility` to `Never`, then click `Done` and `Publish`
-      * when the slide is removed (announcement is over, etc), easy way is to reverse / revert the revision in the wordpress admin edit page view ... **while this may be "easy" probably not the best way to do it
+      * ~~when the slide is removed (announcement is over, etc), easy way is to reverse / revert the revision in the wordpress admin edit page view ... while this may be "easy" probably not the best way to do it~~ **we are leaving it off for now, too many graphics have text and other features that get blocked by the text & button**
 
 ***
 ***
