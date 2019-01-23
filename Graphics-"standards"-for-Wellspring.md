@@ -19,6 +19,6 @@ The intent of this page is to do the following:
    * 1920x692 `banner` for podcast, 10 MB file size max
 
 ## Some standards
-* colors and fonts [view](https://1drv.ms/b/s!AjLNWrUTvFMkyQQpM7KZK3Dvu5po) or [download](https://github.com/WellspringChurchNC/prod-team/raw/master/files/WellspringChurch-BrandingGuidelines.pdf)
+* colors and fonts [view](https://github.com/WellspringChurchNC/prod-team/blob/master/files/WellspringChurch-BrandingGuidelines.pdf) or [download](https://github.com/WellspringChurchNC/prod-team/raw/master/files/WellspringChurch-BrandingGuidelines.pdf)
 * main logos collection [download](https://github.com/WellspringChurchNC/prod-team/raw/master/files/fwdlogohelp.zip)
 * need kidSpring logo / graphics collection
