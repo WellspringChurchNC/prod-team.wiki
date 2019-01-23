@@ -18,6 +18,11 @@ The intent of this page is to do the following:
    * 1920x1080 `wide` for podcast, 10 MB file size max
    * 1920x692 `banner` for podcast, 10 MB file size max
 
+
+**other web page elements**
+* pics for about, visit, 628x419 and 355x237, next steps (625x420), kidspring (600x400) ... **630x420 will be the standard size**
+
+
 ## Some standards
 * colors and fonts [view](https://github.com/WellspringChurchNC/prod-team/blob/master/files/WellspringChurch-BrandingGuidelines.pdf) or [download](https://github.com/WellspringChurchNC/prod-team/raw/master/files/WellspringChurch-BrandingGuidelines.pdf)
 * main logos collection [download](https://github.com/WellspringChurchNC/prod-team/raw/master/files/fwdlogohelp.zip)
