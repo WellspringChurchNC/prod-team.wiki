@@ -6,7 +6,7 @@ The intent of this page is to do the following:
 ## Graphics sizing / resolution standards
 "images" may be needed for one or more of the following categories / applications:  web site, facebook, instagram, print media (posters, mailings, brochures, ...), signage, CG for Sunday worship (including podcast posting)
 
-**for each sermon series** we need the following (items in _italics_ are desirable, but not required):
+**for each sermon series** we need the following (image / file attributes in _italics_ are desirable, but not required):
 * for the web site ...
    * `slides` on home page - 1920x974, _minimize "text", avoid putting key elements on top 10-20% of graphic_
    * `happening now` post - 353x239, _minimize "text", avoid putting key elements on bottom 30% of graphic_
