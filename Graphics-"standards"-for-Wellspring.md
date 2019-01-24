@@ -10,7 +10,7 @@ The intent of this page is to do the following:
 * for the web site ...
    * `slides` on home page - 1920x974, _minimize "text", avoid putting key elements on top 10-20% of graphic_
    * `happening now` post - 353x239, _minimize "text", avoid putting key elements on bottom 30% of graphic_
-   * `invite` page - 1920x1080 _downloadable image_ ... should be something that an individual can post, share, print, email  **Eric, this needs some review / discussion ... I'm not sure what the intent is ... when I look at what Piedmont Chapel had done it looks like they did 1200x1200 instagram-like, very simple graphics**
+   * `invite` page - 1920x1080 _downloadable image_ ... should be something that an individual can post, share, print, email   (**Eric, this needs some review / discussion ... I'm not sure what the intent is ... when I look at what Piedmont Chapel had done it looks like they did 1200x1200 instagram-like, very simple graphics**)
 * CG for Sunday worship (including podcast posting)
    * 1920x720 main title graphic
    * 1920x720 message / content graphic (essentially similar color scheme, but ideally allowing for maximum contrast / readability ... ie to allow for black or white text to be displayed "on top" of this graphic ... white text is our preference)
