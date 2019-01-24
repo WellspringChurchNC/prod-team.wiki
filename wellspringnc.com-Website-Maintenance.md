@@ -15,13 +15,13 @@ Most of the main pages and content is done using wordpress with a tool called **
    * Slider (slide show) - hover over the slider, click on the **wrench** icon, click on the **Slides** "tab" to add, edit, remove, and/or reorder slides.
       * TBD **define standards for slider graphics**
    * 3 column content (_Happening Now_ ... section) - it's content comes from **Posts**
-      * the design for the 3 column section ~~**might be** under Beaver Builder-->Saved Modules and is titled `Posting Module From Homepage`~~  **it appears that it actually is it's own posts module within the home & visit pages ... you have to edit it on each page to make changes to it ... so the changes (on the 3 column settings, not the individual "cell" contents) have to be reproduced on both the home & visit pages**
+      * the design for the 3 column section ~~**might be** under Beaver Builder-->Saved Modules and is titled `Posting Module From Homepage`~~  **it appears that it actually is it's own posts module within the home & visit pages ... you have to edit it on each page to make changes to it ... so the changes (on the 3 column settings, not the individual "cell" contents) have to be reproduced on both the home & visit pages (ie the post display order)**
       * this element is edited on the `home` and the `visit` pages
       * If you need to change the button text from `Read More` to something else, you need to open the module in beaver builder and then select one of the buttons, then the wrench to open the `posts` window.  At the bottom of the `layout` tab there is a `More Link Text` field ... **note that this change applies to all 3 buttons**
       * the wordpress Posts navigator has the content that is displayed for the 3 columns - published posts are displayed in one of the 3 columns 
          * you can have more than 3 posts saved / available (recommended)
-         * ~~posts were displayed by date created (most recent first) ...~~ **it is now displayed by last modified date** (most recent first) ... this can be a bit tricky to get the desired result
-         * you can remove a post from being displayed by changing the `Visibility` field to Private (right side of wordpress editor for the individual post) OR make sure that there are at least 3 other posts that have been modified more recently
+         * ~~posts were displayed by date created (most recent first) ...~~ ~~it is now displayed by last modified date`` (most recent first) ... this can be a bit tricky to get the desired result ... **you can use the quick edit option in wordpress to set the "published" date to any month (ie display order 1=Jan, display order 2=Feb, etc) ... make sure the year is the same year for all posts to get the desired result**
+         * you can remove a post from being displayed by changing the `Visibility` field to Private (right side of wordpress editor for the individual post) OR make sure that there are at least 3 other posts ~~that have been modified more recently~~ that have earlier months set (since we're now using the published date to define/control display order)
          * make sure the `Excerpt` box is checked under `Screen Options` on the top right (under your name)
       * easiest way is to make a new post by clicking the `New Draft` link on an existing post (makes a copy)
          * using the wordpress editor change:
@@ -57,7 +57,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
          * pay attention to the details above starting at the overview bullet above that begins with `3 column content (_Happening Now_ ... section)` for adding / creating new posts ~~... change the visibility of the post you don't want show up when adding a new one.~~
       * [ ] review the entry in the slug field using wordpress (not beaver builder), it shouldn't need to be changed for the current series post
       * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
-      * [ ] to insure that the posts shows up in the correct order in beaver builder; edit/modify/publish the one you want on the right first, the one in the middle second, and the one on the left last 
+      * [ ] to insure that the posts shows up in the correct order in beaver builder; do a quick edit/modify/publish for the one you want on the right and set the month to Mar (03), the one in the middle set the month to Feb (02), and the one on the left set the month to Mar (03)
       * [ ] update the small graphic (in the wordpress view) and the large graphic & text (in the beaver builder view)
       * [ ] the Current Series page is the major content in its post (see above) with its link set to www.wellspringnc.com/current-series1/ ... **review that the link and content looks as expected**
    * Invite page (to update graphics there) ... would like to discuss relevance of this content (or need to change it often)
