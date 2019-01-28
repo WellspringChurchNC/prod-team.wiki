@@ -22,6 +22,7 @@ The intent of this page is to do the following:
 
 **other web page elements**
 * pics for about, visit, 628x419 and 355x237, next steps (625x420), kidspring (600x400) ... **630x420 will be the standard size**
+* pics for staff on about page 381x381
 
 From this [online reference](https://www.socialmediaexaminer.com/social-media-image-sizes-marketers/) on social media image standards:
 * for **instagram** the current "standard" is 1080x1080
