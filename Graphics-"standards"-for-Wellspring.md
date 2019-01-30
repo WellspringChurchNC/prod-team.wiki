@@ -6,7 +6,7 @@ The intent of this page is to do the following:
 ## Graphics sizing / resolution standards
 "images" may be needed for one or more of the following categories / applications:  web site, facebook, instagram, print media (posters, mailings, brochures, ...), signage, CG for Sunday worship (including podcast posting)
 
-### **for each sermon series** 
+### **For each sermon series** 
 we need the following (image / file attributes in _italics_ are desirable, but not required):
 * for the web site ...
    * `slides` on home page - 1920x974, _minimize "text", avoid putting key elements on top 10-20% of graphic_
@@ -21,7 +21,7 @@ we need the following (image / file attributes in _italics_ are desirable, but n
    * 1920x692 `banner` for podcast, 10 MB file size max
 
 
-###**other web page elements**
+### **Other web page elements**
 * pics for about, visit, 628x419 and 355x237, next steps (625x420), kidspring (600x400) ... **630x420 will be the standard size**
 * pics for staff on about page 381x381
 
