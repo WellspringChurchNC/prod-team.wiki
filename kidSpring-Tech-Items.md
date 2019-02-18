@@ -15,7 +15,7 @@
 * After loading OS, load Firefox browser, Adobe Acrobat reader, Dymo Connect software (drivers)
 * Install Dymo LabelWriter and confirm operation (by printing a test label)
 * Verify [Internet Explorer settings](https://www.churchteams.com/m/CheckinDocs.asp) and [Firefox settings](https://www.churchteams.com/m/CheckInDocsMac.asp) from the churchteams help pages / instructions.
-* Modify background, login, lock, etc. images per `Changes made to churchteams check-in` section below 
+* Modify background, login, lock, etc. images per [Windows customization (check-in kiosks, laptops)](https://github.com/WellspringChurchNC/prod-team/wiki/kidSpring-Tech-Items#windows-customization-check-in-kiosks-laptops) section below 
 
 ---
 
