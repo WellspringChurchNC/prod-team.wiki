@@ -11,6 +11,14 @@
 * [kidSpring Remote Printer Setup](https://drive.google.com/open?id=1-L46V5b3_EWux8Ugfjth07i3XBrqF1Y9gYzGq2bHCDk)
 * [Preschool large group laptop / TV Setup](https://drive.google.com/open?id=15pjWiyotr3KOfhIPZsQmggZOqeH6YJvuLQYcgP4BUcQ)
 
+### Setting up computers as check-in stations
+* After loading OS, load Firefox browser, Adobe Acrobat reader, Dymo Connect software (drivers)
+* Install Dymo LabelWriter and confirm operation (by printing a test label)
+* Verify [Internet Explorer settings](https://www.churchteams.com/m/CheckinDocs.asp) and [Firefox settings](https://www.churchteams.com/m/CheckInDocsMac.asp) from the churchteams help pages / instructions.
+* Modify background, login, lock, etc. images per `Changes made to churchteams check-in` section below 
+
+---
+
 ## Changes made to churchteams check-in
 
 ### To remove the extra ("diaper bag") label
