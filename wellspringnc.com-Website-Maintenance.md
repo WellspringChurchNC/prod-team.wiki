@@ -136,7 +136,7 @@ Try contacting the owner of the form if you think this is a mistake.`
 
 * 2019 Feb - obtained access to godaddy account (provide our domain name registration)
 * 2019 Jan - drafted graphics "standards" doc for common "web" graphics
-* 2018 Dec - contracted Erica Switzer to make updates to improve SEO
+* 2018 Dec - contracted Erica Switzer to make updates to [improve SEO](https://github.com/WellspringChurchNC/prod-team/blob/master/files/20181231%20Wellspring%20SEO%20(email%20from%20Erica%20Switzer).pdf)
 * 2018 Nov - obtained access to goflywheel.com and was able to do a backup / restore
 * 2018 Oct - learning the site ... how it works, things that need to be changed routinely, how to do it safely
 * 2018 Sep - started documenting website:  status, questions, issues, things that have to be routinely changed
