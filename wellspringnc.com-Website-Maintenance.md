@@ -2,7 +2,7 @@
 * [Background / Content Overview](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#background--content-overview)
 * How To Make [Routine Changes / Updates](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#routine-changes--updates)
 * [Broken Stuff](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#broken-stuff)
-* [Historical Info](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#historical-toi--background--questions-for-jason-)
+* [Historical Info](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#toi--background--questions-for-jason-)
 
 ## Background / Content Overview:
 Most of the main pages and content is done using wordpress with a tool called **beaver builder** and can be edited easily / directly from there.
