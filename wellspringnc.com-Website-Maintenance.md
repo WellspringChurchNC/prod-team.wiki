@@ -2,7 +2,7 @@
 * [Background / Content Overview](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#background--content-overview)
 * How To Make [Routine Changes / Updates](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#routine-changes--updates)
 * [Broken Stuff](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#broken-stuff)
-* High Level [Change Log]()
+* High Level [Change Log](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#some-overall-change-log-type-of-stuff)
 * [Historical Info](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#toi--background--questions-for-jason--when-site-was-first-turned-over-for-routine-maintenance-oct-2018)
 
 ## Background / Content Overview:
