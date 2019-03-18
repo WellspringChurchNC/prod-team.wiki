@@ -130,7 +130,22 @@ Try contacting the owner of the form if you think this is a mistake.`
 ***
 ***
 
-### Historical ToI / background / questions for Jason ...
+### Some overall change log type of stuff
+
+
+* 2019 Feb - obtained access to godaddy account (provide our domain name registration)
+* 2019 Jan - drafted graphics "standards" doc for common "web" graphics
+* 2018 Dec - contracted Erica Switzer to make updates to improve SEO
+* 2018 Nov - obtained access to goflywheel.com and was able to do a backup / restore
+* 2018 Oct - learning the site ... how it works, things that need to be changed routinely, how to do it safely
+* 2018 Sep - started documenting website:  status, questions, issues, things that have to be routinely changed
+
+
+
+***
+***
+
+### ToI / background / questions for Jason ... when site was first turned over for routine maintenance (Oct 2018)
 * on home page slider - any way to selectively turn on / off `LIFE IS ...` and `PLAN A VISIT`
    * without some coding, can't be turned off dynamically (by content), but I can turn it off (hide it) when needed
       * edit home page with beaver builder, scroll down between slider and `Happening Now ...`, you'll see an "empty" box with a wrench ... click on that to bring up the properties dialog
