@@ -14,13 +14,13 @@ Most of the main pages and content is done using wordpress with a tool called **
    * pretty basic ... every item goes to a `Page` (see below), except Give which points to a `Custom Link` (the churchteams giving page) --> https://www.churchteams.com/m/Give.asp?oID=12220&aID=QnEyMHFBTFJDc3Bpc254azg4dENxQS9JeDNpUXdqdXQ%3D
 * Home page - go to [Pages](https://www.wellspringnc.com/wp-admin/edit.php?post_type=page) on left navigator, then hover over **Home** and then click on **Beaver Builder**
    * Slider (slide show) - hover over the slider, click on the **wrench** icon, click on the **Slides** "tab" to add, edit, remove, and/or reorder slides.
-      * TBD **define standards for slider graphics**
+      * DONE **define standards for slider graphics** ... 1920x974
    * 3 column content (_Happening Now_ ... section) - it's content comes from **Posts**
       * the design for the 3 column section ~~**might be** under Beaver Builder-->Saved Modules and is titled `Posting Module From Homepage`~~  **it appears that it actually is it's own posts module within the home & visit pages ... you have to edit it on each page to make changes to it ... so the changes (on the 3 column settings, not the individual "cell" contents) have to be reproduced on both the home & visit pages (ie the post display order)**
       * this element is edited on the `home` and the `visit` pages
       * If you need to change the button text from `Read More` to something else, you need to open the module in beaver builder and then select one of the buttons, then the wrench to open the `posts` window.  At the bottom of the `layout` tab there is a `More Link Text` field ... **note that this change applies to all 3 buttons**
       * the wordpress Posts navigator has the content that is displayed for the 3 columns - published posts are displayed in one of the 3 columns 
-         * you can have more than 3 posts saved / available (recommended)
+         * you can have more than 3 posts saved / available (recommended) ... ideally set non-displayed posts to `Draft`
          * ~~posts were displayed by date created (most recent first) ...~~ ~~it is now displayed by last modified date`` (most recent first) ... this can be a bit tricky to get the desired result ... **you can use the quick edit option in wordpress to set the "published" date to any month (ie display order 1=Jan, display order 2=Feb, etc) ... make sure the year is the same year for all posts to get the desired result**
          * you can remove a post from being displayed by changing the `Visibility` field to Private (right side of wordpress editor for the individual post) OR make sure that there are at least 3 other posts ~~that have been modified more recently~~ that have earlier months set (since we're now using the published date to define/control display order)
          * make sure the `Excerpt` box is checked under `Screen Options` on the top right (under your name)
@@ -89,7 +89,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
          * i happened to watch trello for it (but what if i didn't have access or watch it ... ie lost power, no internet access, had a storm issue to deal with, not available / on vacation) ... probably need a backup / plan b as this could be a real problem
          * i added a trello-notifications channel to slack and now get notified every time a card is moved (ie from in progress to complete)
 * Home page slider
-   * ~~want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png) ~~ **NOTE THIS IS NOW TURNED OFF**
+   * ~~want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png) ~~ **NOTE THIS IS NOW TURNED OFF** ... (see info below)[https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#home-page-slider--turning-off-life-is--and-plan-a-visit]
    * there are different size graphics used on sliders ... causes strange sizing behavior on home page (especially on "portrait" screens) ... set standard as 1920x974
 * Home & Visit page in Happening Now at Wellspring ... section
    * ~~update sermon series ... now **FIXED** there is a single post for the current series and it should be updated each time there is a new series~~
