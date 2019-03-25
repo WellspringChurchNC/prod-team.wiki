@@ -89,7 +89,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
          * i happened to watch trello for it (but what if i didn't have access or watch it ... ie lost power, no internet access, had a storm issue to deal with, not available / on vacation) ... probably need a backup / plan b as this could be a real problem
          * i added a trello-notifications channel to slack and now get notified every time a card is moved (ie from in progress to complete)
 * Home page slider
-   * ~~want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png) ~~ **NOTE THIS IS NOW TURNED OFF** ... (see info below)[https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#home-page-slider--turning-off-life-is--and-plan-a-visit]
+   * ~~want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png) ~~ **NOTE THIS IS NOW TURNED OFF** ... [see info below](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#home-page-slider--turning-off-life-is--and-plan-a-visit)
    * there are different size graphics used on sliders ... causes strange sizing behavior on home page (especially on "portrait" screens) ... set standard as 1920x974
 * Home & Visit page in Happening Now at Wellspring ... section
    * ~~update sermon series ... now **FIXED** there is a single post for the current series and it should be updated each time there is a new series~~
