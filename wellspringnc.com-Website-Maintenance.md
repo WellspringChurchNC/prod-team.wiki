@@ -147,10 +147,11 @@ Try contacting the owner of the form if you think this is a mistake.`
 ***
 
 ### ToI / background / questions for Jason ... when site was first turned over for routine maintenance (Oct 2018)
-* on home page slider - any way to selectively turn on / off `LIFE IS ...` and `PLAN A VISIT`
+#### home page slider / turning off `LIFE IS ...` and `PLAN A VISIT`
    * without some coding, can't be turned off dynamically (by content), but I can turn it off (hide it) when needed
       * edit home page with beaver builder, scroll down between slider and `Happening Now ...`, you'll see an "empty" box with a wrench ... click on that to bring up the properties dialog
       * click on the advanced tab, turn it off, set `Visibility` to `Never`, then click `Done` and `Publish`
+
 * what should a slider graphic be sized as?  current sliders are:  1920x974 (2), 1024x768 (unchained), 1800x1189 (storm trooper), 1800x1200 (kidspring block party) ... 
    * any differences for mobile vs PC?  **designed around wc3 standard**
    * any other graphic (size) standards that should be observed?  **probably 1920x974**
