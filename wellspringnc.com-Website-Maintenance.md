@@ -94,7 +94,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 * Home & Visit page in Happening Now at Wellspring ... section
    * ~~update sermon series ... now **FIXED** there is a single post for the current series and it should be updated each time there is a new series~~
    * ~~**FIXED** Read More buttons don't line up (when 3 columns are displayed)~~
-   * GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling) https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg ![GroupLink Announcement](https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg)         
+   * ~~**FIXED** GroupLink graphics & text should be consistent ... graphics has incorrect grammar (or spelling)~~ https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg ![GroupLink Announcement](https://www.wellspringnc.com/wp-content/uploads/2017/09/GroupLink_AnnouncementSlide.jpg)         
    * this would be a good example for us to start having "templates" of graphics so we could make minor changes instead of having to go to Gabe for every update/change
    * ~~**FIXED 1/23/19** somehow a 2nd visit page was cloned/copied in Dec or Jan ... it was moved to trash~~
 * About page
@@ -104,7 +104,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
       * ~~capitalize His in Jesus, Him in Eternity~~
       * ~~add the word `sin` to Human Beings~~
       * ~~fix `self- ruled` hyphenation in Salvation and don't capitalize Spiritual~~
-   * Rework the meet the team page ... get real pics done
+   * ~~Rework the meet the team page ... get real pics done~~
    * ~~Eric ... should married to Laura be since 199x or we have to update `18 years` every year~~
    * Family pic at bottom should be updated ... very old
 * Next Steps
