@@ -133,7 +133,8 @@ Try contacting the owner of the form if you think this is a mistake.`
 
 ### Some overall change log type of stuff
 
-
+* 2019 Mar - "onboarded" Dave Leonard / Dave@nomadcreative.cc to help primarily with ads (facebook and/or google); he has access to:
+   * wordpress admin, godaddy, goflywheel, search console, analytics, my business, (non profits)
 * 2019 Feb - obtained access to godaddy account (provide our domain name registration)
 * 2019 Jan - drafted graphics "standards" doc for common "web" graphics
 * 2018 Dec - contracted Erica Switzer to make updates to [improve SEO](https://github.com/WellspringChurchNC/prod-team/blob/master/files/20181231%20Wellspring%20SEO%20(email%20from%20Erica%20Switzer).pdf)
