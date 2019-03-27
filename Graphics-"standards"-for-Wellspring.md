@@ -10,7 +10,7 @@ The intent of this page is to do the following:
 we need the following (image / file attributes in _italics_ are desirable, but not required):
 * for the web site ...
    * `slides` on home page - 1920x974, _minimize "text", avoid putting key elements on top 10-20% of graphic_
-   * `happening now` post - 353x239, _minimize "text", avoid putting key elements on bottom 30% of graphic_
+   * `happening now` post - 353x239, _minimize "text", avoid putting key elements on bottom 30% of graphic_ (going to assume that we'll reuse the slide as the post header image)
    * `invite` page - 1920x1080 _downloadable image_ ... should be something that an individual can post, share, print, email   (**Eric, this needs some review / discussion ... I'm not sure what the intent is ... when I look at what Piedmont Chapel had done it looks like they did 1200x1200 instagram-like, very simple graphics**)
    * if any video is to be embedded, it can't be any larger than 300MB, in MP4 format (and WebM), and should have a 1920x1080 still to accompany it.
 * CG for Sunday worship (including podcast posting)
