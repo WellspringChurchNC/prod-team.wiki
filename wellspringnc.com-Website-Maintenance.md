@@ -50,6 +50,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 * [ ] make a backup copy before performing the change (this can be done using the new draft option) ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option).  if there is no immediately / easily recognizable way to back out the changes then make sure you have a way to restore using getflywheel.com (we have an account)
 * [ ] test the change on multiple platforms (laptop, tablet, phone)
 * [ ] have one or more peers also test the change (preferably on multiple platforms)
+* [ ] watch out for (page) 301 redirects (they can be found, created, edited by going to the plugins / redirect plugin / settings navigator options within the wordpress admin console)
 
 ### Sermon series ... need to change / update the following:
    * Home page slider (add a graphic / slide in the slider) ... pay attention to slide order & size of graphic
