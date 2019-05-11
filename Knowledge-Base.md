@@ -32,3 +32,16 @@ To mic the drums, use the Shure Drum Microphone Kit located in the Drum bin/cart
 
 **Additional Resources**
 * [Documentation](https://pubs.shure.com/guide/SM57/en-US)
+
+
+# Sound Equipment & Tools
+
+## CT100 Cable Tester
+
+**Overview**
+The CT100 tests cables for continuity, intermittent connections, and can emit a test tone to verify proper signal flow.
+
+**Additional Resources**
+* [CT100 Documentation](https://github.com/WellspringChurchNC/prod-team/blob/master/files/wiki/knowledge-base/CT100-Manual.pdf)
+* [Overview Video [YouTube]](https://www.youtube.com/watch?v=6CsBp9nGFQA)
+* [Overview and Review Video - Some How-to [YouTube]](https://www.youtube.com/watch?v=VSePBDHV7NM)
