@@ -3,6 +3,8 @@
 
 **Overview**
 
+![SM57](https://github.com/WellspringChurchNC/prod-team/blob/master/files/wiki/knowledge-base/sm57-side.jpg)
+
 The SM57 is used mainly for Tom-Toms, Guitar and Bass Amplifiers.
 
 To mic the drums, use the Shure Drum Microphone Kit located in the Drum bin/cart. This kit contains:
