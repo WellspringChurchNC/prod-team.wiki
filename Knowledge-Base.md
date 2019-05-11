@@ -21,9 +21,14 @@ To mic the drums, use the Shure Drum Microphone Kit located in the Drum bin/cart
 
 **Troubleshooting & Repair**
 
-* Issue: When unplugging an XLR cable the XLR pins pull out from the base of the mic. 
+* Issue: When unplugging an XLR cable the XLR pins pull out from the base of the mic.
+  * <img src="https://github.com/WellspringChurchNC/prod-team/blob/master/files/wiki/knowledge-base/sm57-pins-pulled-out.jpg" width="200">
   * Cause: There is small screw in the base of the mic tightening over time and no longer protruding out of the port hole.
-  * Resolution: Lining up the notches on the XLR pin board and the groove in the base of the mic, gently push the pins back into the base of the mic until the small flat screw is visible through the port hole. Next, turn the screw CLOCKWISE until it's protruding enough to hold the pins in place when unplugging an XLR cable.
+  * Resolution: 
+    * 1. Lining up the notches on the XLR pin board and the groove in the base of the mic, gently push the pins back into the base of the mic until the small flat screw is visible through the port hole.  
+      * <img src="https://github.com/WellspringChurchNC/prod-team/blob/master/files/wiki/knowledge-base/sm57-pins-aligned-notch-groove.jpg" width="300">
+    * 2. Next, turn the screw CLOCKWISE until it's protruding enough to hold the pins in place when unplugging an XLR cable.
+      * <img src="https://github.com/WellspringChurchNC/prod-team/blob/master/files/wiki/knowledge-base/sm57-screw-aligned-port.jpg" width="300">
 
 **Additional Resources**
 * [Documentation](https://pubs.shure.com/guide/SM57/en-US)
