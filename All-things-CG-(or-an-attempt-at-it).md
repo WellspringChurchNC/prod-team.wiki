@@ -1,7 +1,7 @@
 
 ## Typical Reference Documents
 * Projector Stand Setup https://drive.google.com/open?id=1XjMHsD-fEzucij4TahaP81_D_3KEEQjV
-* CG Setup
+* CG Setup https://app.box.com/s/tf3zhwmppajisbvbu3rf4g6fyav2aaon
 * LED Lighting "Scene" and MIDI chart https://drive.google.com/open?id=1uhcqGbNZmN-eeqHqWJvO_gCtC3KiKuzMO1N4Bkaurl0
 * Diagram of CG Setup https://app.box.com/s/911x8qwsocd06d2twn5jkijklau751kj
 
