@@ -1,9 +1,9 @@
 # Microphones
+
 ## Shure SM57
+![SM57](https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/knowledge-base/sm57-side.jpg)
 
 **Overview**
-
-![SM57](https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/knowledge-base/sm57-side.jpg)
 
 The SM57 is used mainly for Tom-Toms, Guitar and Bass Amplifiers.
 
@@ -33,12 +33,25 @@ To mic the drums, use the Shure Drum Microphone Kit located in the Drum bin/cart
 **Additional Resources**
 * [Documentation](https://pubs.shure.com/guide/SM57/en-US)
 
+## Shure BLX4R Wireless Receiver 
+<img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/knowledge-base/shure-blx4r-h9-512.png" width="300">
+
+
+**Overview**
+
+
+**Additional Resources**
+
+* [BLX4R Users Guide](https://pubs.shure.com/guide/BLX4R/en-US)
 
 # Sound Equipment & Tools
 
 ## CT100 Cable Tester
+<img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/knowledge-base/ct100-cable-tester-top.PNG" width="200" height="250">
+
 
 **Overview**
+
 The CT100 tests cables for continuity, intermittent connections, and can emit a test tone to verify proper signal flow.
 
 **Additional Resources**
