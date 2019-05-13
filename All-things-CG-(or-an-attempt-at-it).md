@@ -5,6 +5,12 @@
 * LED Lighting "Scene" and MIDI chart https://drive.google.com/open?id=1uhcqGbNZmN-eeqHqWJvO_gCtC3KiKuzMO1N4Bkaurl0
 * Diagram of CG Setup https://app.box.com/s/911x8qwsocd06d2twn5jkijklau751kj
 
+### Missing stuff
+* MIDI control / LED color scene selection
+* Lobby TV
+* What to do if CG goes belly up
+* Backup plans (ie chromecast)
+* spare gear
 
 ## Connections / cabling
 ### Types
