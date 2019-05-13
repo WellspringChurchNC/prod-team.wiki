@@ -43,6 +43,7 @@ To mic the drums, use the Shure Drum Microphone Kit located in the Drum bin/cart
 **Additional Resources**
 
 * [BLX4R Users Guide](https://pubs.shure.com/guide/BLX4R/en-US)
+* [HD Image Of BLX4R Setup Behind Stage](https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/knowledge-base/shure-blx4r-behind-stage-hq.jpg)
 
 # Sound Equipment & Tools
 
