@@ -12,11 +12,5 @@ Investigating whether using a wiki would help communicate / organize info ... th
 * Archive / Legacy
 * [wellspringnc.com Website Maintenance](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance)
 
-<details>
-
-<iframe src="https://onedrive.live.com/embed?cid=2453BC13B55ACD32&resid=2453BC13B55ACD32%213493&authkey=AA4uMqUV_0yUss4" width="165" height="128" frameborder="0" scrolling="no"></iframe>
-
-</details>
-
 
 Open to other ideas / thoughts?
