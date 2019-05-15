@@ -13,6 +13,7 @@
 ### reminders
 To create a daily 9am reminder from slack you can type this as a "message" ...
 > /remind daily to _whatever you want to be reminded of_
+
 if you want it to remind you at another time of day add `at noon` (or whatever time you prefer) between the words `daily` and `to`
 of course you can always use your preferred calendar / day planner tool  :wink:
 
@@ -24,6 +25,12 @@ of course you can always use your preferred calendar / day planner tool  :wink:
 
 ## Advanced stuff
 ### set up a forwarding email address to slack
-You can create an email address that just about anyone / anything can use to send emails that show up in your personal slackbot channel.  You may need the slack app installed on your computer to do this (I couldn't find this on the apps or on the web browser version)
+You can create an email address that just about anyone / anything can use to send emails that show up in your personal slackbot channel.  You may need the slack app installed on your computer to do this (I couldn't find this on the apps or on the web browser version).
+1. From your desktop, click your workspace name in the top left.
+2. Select Preferences from the menu.
+3. Click Messages & Media.
+4. Scroll down to Bring Emails into Slack and click Get a Forwarding Address. Then, click Copy.
+5. Add your Slack-generated address as a new forwarding address in your email application.
+6. Check your direct message with Slackbot to make sure you received a forwarding confirmation.
 
 [slack help center reference article](https://get.slack.help/hc/en-us/articles/206819278-Send-emails-to-Slack)
