@@ -1,0 +1,29 @@
+# Using Slack at Wellspring
+
+## Basics
+* intent is to replace email "conversations" and mass one-way communications that are repetitive in nature
+* interface is very similar to just about any kind of text messaging type of platform
+* communications can be direct messages (typically 1-1, or 1-few) or channels (typically many-many, ie teams, projects, discussion topics)
+   * any 1-few/many direct message conversation can be can be converted to a channel
+   * a channel can be private (join by invitation) or public (anyone can join)
+      * once a channel has been created, members can be invited or removed as needed
+   * individuals show in the `Direct Messages` section or Channels can be `starred` (basically creating a favorites list in the navigator)
+   * individual messages can starred or pinned, messages can also be searched for
+
+### reminders
+To create a daily 9am reminder from slack you can type this as a "message" ...
+> /remind daily to _whatever you want to be reminded of_
+if you want it to remind you at another time of day add `at noon` (or whatever time you prefer) between the words `daily` and `to`
+of course you can always use your preferred calendar / day planner tool  :wink:
+
+
+
+
+
+---
+
+## Advanced stuff
+### set up a forwarding email address to slack
+You can create an email address that just about anyone / anything can use to send emails that show up in your personal slackbot channel.  You may need the slack app installed on your computer to do this (I couldn't find this on the apps or on the web browser version)
+
+[slack help center reference article](https://get.slack.help/hc/en-us/articles/206819278-Send-emails-to-Slack)
