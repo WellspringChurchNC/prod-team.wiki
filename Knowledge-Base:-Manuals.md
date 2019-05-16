@@ -6,5 +6,5 @@
 Mixer | Yamaha LS9 | 
 Mains | QSC KW | 
 Subs | QSC KW181 | 
- **`Lighting`** |  | 
+ **`Lighting`** 
 Controller | ADJ Eliminator | 
