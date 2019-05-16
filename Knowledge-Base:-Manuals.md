@@ -1,6 +1,6 @@
 # Sunday Production Equipment
 
-Equipment | Make / Model | Link
+| Equipment | Make / Model | Link |
 ——- | —-— | ——-
  **`Sound`** |  x  | x  
 Mixer | Yamaha LS9 | ....
