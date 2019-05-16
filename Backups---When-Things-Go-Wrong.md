@@ -6,7 +6,9 @@
 ---
 
 ## Reference Articles
+<details
 ### What to Do When Disaster Strikes - Behind The Mixer - Chris Huff - Behindthemixer.com - Copyright 2018
+>
 In the beginning, I learned how to operate the equipment and how to create a good mix but I was NEVER taught what to do when disaster strikes. Oh, and let me promise you it does.
 For example, here are a few things I’ve experienced:
 * Blown mixer
@@ -115,3 +117,4 @@ Your success as a church audio artist directly relates to how much time is spent
 Chris Huff
 #### P.S.
 If you’ve got gear purchases to make for your church, but aren’t sure which gear is right, then check out my guide, Equipping Your Church for Audio. While I hate to generalize, there is some truth to the statement, “don’t trust the guy at thelocal music store.” This guide guarantees you’ll get the equipment that meets your needs and budget while lasting a good long time.
+</details>
