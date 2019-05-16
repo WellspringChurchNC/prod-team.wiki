@@ -87,3 +87,11 @@ https://drive.google.com/open?id=1uhcqGbNZmN-eeqHqWJvO_gCtC3KiKuzMO1N4Bkaurl0
 7) To exit program mode, press and hold the `Program` button a few seconds. The `PROG` indicator on the display will stop flashing and the `Blackout` indicator on the display will illuminate / flash indicating the board has entered Blackout mode (all connected lights / fixtures should be off).
 8) Press the `Blackout` button to exit Blackout mode.  Verify your programming, buy selecting the bank you stored your scenes in and by selecting each `SCENES` button that you programmed.
 
+---
+
+## Additional Info
+### Fixtures (types of lights)
+* ADJ mega par profile (six) - set to 4 channel operation (but could be 3)
+* Chauvet COLORrail IRC (two)- set to 4 channel operation (but could be 3)
+* ADJ (or Elation) DP415 "dimmer pack" - not used, a 4 channel (outlet) DMX controlled AC switch or dimmer
+* Cheap DMX LED pars (10) - used for special occasions typically as accent lighting (currently not controlled by DMX)
