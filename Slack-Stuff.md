@@ -14,7 +14,9 @@
 To create a daily 9am reminder from slack you can type this as a "message" ...
 > /remind daily to _whatever you want to be reminded of_
 
-If you want it to remind you at another time of day add `at noon` (or whatever time you prefer) between the words `daily` and `to`
+* If you want it to remind you at another time of day add `at noon` (or whatever time you prefer) between the words `daily` and `to`
+* If you want a reminder at a specific day and time, remove `daily` and replace with the day and time you want to be reminded
+* you can right click on any message and use some default reminders available within slack to be reminded about that message
 <br>Of course you can always use your preferred calendar / day planner tool  :wink:
 
 
