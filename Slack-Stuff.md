@@ -10,6 +10,18 @@
    * individuals show in the `Direct Messages` section or Channels can be `starred` (basically creating a favorites list in the navigator)
    * individual messages can starred or pinned, messages can also be searched for
 
+### Typical things to learn how to do
+* direct message one or more people ... use the Direct Message `+` in the left navigator to message 1 or more people.
+* update your profile picture (& other info ... ie timezone, display name) ... click on the plaid icon next to your name in any discussion / message thread and view / edit profile (this may not work universally in all devices / apps).
+* review your notification settings ( https://wellspringnc.slack.com/account/notifications )
+* install the app on your mobile device/pc/laptop
+  * **(android)** https://slack.com/downloads/android
+  * **(iphone)** https://slack.com/downloads/ios
+  * **(win pc)** https://slack.com/downloads/windows
+* add a reaction (emoji) or "+1" any message 
+* to quickly message anyone ... use this format in **ANY** message or channel to save yourself a bunch of time `/dm PersonOrChannel messagetext` or `/msg PersonOrChannel messagetext` (just remember to use `@` for a person and `#` for a channel) 
+
+
 ### reminders
 To create a daily 9am reminder from slack you can type this as a "message" ...
 > /remind daily to _whatever you want to be reminded of_
