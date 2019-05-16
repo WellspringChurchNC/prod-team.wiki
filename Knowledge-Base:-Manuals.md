@@ -1,10 +1,10 @@
 # Sunday Production Equipment
 
 Equipment | Make / Model | Link
-——- | —— | ——
- **Sound** |    |   
+——- | —-— | ——-
+ **Sound** |  x  | x  
 Mixer | Yamaha LS9 | ....
 Mains | QSC KW | ...
 Subs | QSC KW181 | ....
- **Lighting** |  |   
+ **Lighting** | x | x  
 Controller | ADJ Eliminator | ...
