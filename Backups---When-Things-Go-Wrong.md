@@ -7,7 +7,7 @@
 
 ## Reference Articles
 <details><summary>
-### What to Do When Disaster Strikes - Behind The Mixer - Chris Huff - Behindthemixer.com - Copyright 2018
+**What to Do When Disaster Strikes - Behind The Mixer - Chris Huff - Behindthemixer.com - Copyright 2018**
 </summary>
 In the beginning, I learned how to operate the equipment and how to create a good mix but I was NEVER taught what to do when disaster strikes. Oh, and let me promise you it does.
 For example, here are a few things I’ve experienced:
