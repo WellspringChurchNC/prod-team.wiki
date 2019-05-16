@@ -10,6 +10,7 @@
 Six Essential Backup Plans – You Do Have These, Don’t You? | CHRIS HUFF | JULY 4, 2015
 </b></summary>
 When I was the father of a newborn, I had two backup plans; keep a spare set of diapers in the upstairs closet and keep an extra can of baby formula beside it. When it comes to church audio, techs need audio production backup plans. “It will never happen” always turns into, “I can’t believe it happened.” They also need two other things which I cover at the end.
+
 ### The Six Backup Plans You Need:
 #### 1. When the pastor’s mic dies.
 I’ve had wireless mikes die and I’ve had cable connections crackle through the airwaves. Guess who
