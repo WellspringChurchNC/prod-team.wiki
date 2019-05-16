@@ -1,0 +1,95 @@
+
+
+
+
+
+---
+
+## Reference Articles
+### What to Do When Disaster Strikes - Behind The Mixer - Chris Huff - Behindthemixer.com - Copyright 2018
+In the beginning, I learned how to operate the equipment and how to create a good mix but I was NEVER taught what to do when disaster strikes. Oh, and let me promise you it does.
+For example, here are a few things I’ve experienced:
+* Blown mixer
+* Dead speakers
+* Unforeseen feedback
+* Media that refused to play
+* Media that was tested days earlier but suddenly sounded terrible
+* Loss of power before the service started
+* Loss of power to the audio system during the service
+* Dead pastor’s mic halfway through the sermon
+* And one I don’t even want to talk about.
+
+Ok, maybe that’s more than a few. On the upside, I’ve been doing this for a long time so the ratio of disasters to events I’ve run isn’t that bad. On the downside, THESE THINGS HAPPENED!
+In the early days, I panicked. I did what most rookies did, I looked at that equipment and then looked for someone to help me. While it’s rumored that I once dropped to the floor to avoid public embarrassment, that’s not true. What I did do was freeze out of fear.
+<br>My problem with disasters, the one I want you to avoid, was two-fold:
+1. I didn’t know the gear. I knew how to use it but if something went wrong with it, I didn’t know where to even start.
+2. I didn’t have a plan. This is where I want to spend most of the time here.
+#### Know the Gear
+As I said, I didn’t know the gear well. So, I made changes and this is where you need to do some work as well. I suggest the following:
+1. **Locate the manuals for all the equipment.** Microphones, amps, mixer, everything that needs a manual...find it. If it was thrown away, look online. Manufacturers usually have these handy on their websites.
+2. **Keep an online document with links to the online manuals and keep all the physical manuals in the sound booth.**
+3. **Start reading.** Ok, maybe that’s a bit unfair. Read the FAQ’s and the troubleshooting sections of the manuals. Read about how to set up the equipment. And read about every control on the equipment. There might be a knob or switch that you never use but, as I learned, sometimes when that switch gets flipped, disastrous results occur.
+4. **Document the common settings.** No matter the equipment, it likely has inputs and outputs and switches and knobs and it’s helpful to have a document that notes the default settings you use at the church. This is especially helpful with rack equipment.
+5. **For digital mixer users, keep a backup of the mixer settings.** This is usually done on a flash drive. In case something gets messed up, you’re covered. Also, save a standard scene in the scene list that’s used to build all new scenes. This way, if a scene is messed up, a good one can be pulled.
+
+These five things will go a long way to aiding you when problems occur. But, before going on, there is another step to do - one I do wherever I’ve mixed.
+#### Create a Signal Flow Diagram
+This might take a few hours to do but the results are worth every...single...minute. I’m also not talking about an overly technical diagram - this will be something that’s easy to scan.
+Break it down into two diagrams.
+**Diagram #1** would be for everything in the sound booth. This means every audio cable that runs between components. Draw simple boxes for rack components and the mixer. Then draw lines between the components as the audio flows and note the cable type.
+For example, draw a line out of the mixer into a CD recorder. Draw the little arrow at the end of the line going into the recorder to indicate which direction audio is flowing. Then, write the cable type on the line, such as RCA, XLR, TRS, or TS. When this diagram is completed, you can see how the audio flows within the booth.
+**Diagram #2** is a larger diagram for the “major” components, such as floor monitors, personal monitoring systems, house speakers, and even amplifiers (if the amps aren’t in the sound booth). Also, draw a box for the sound booth and mark everything going in or out.
+For example, draw a line coming out of the sound booth going to the main house speakers. Draw a line from the stage to the sound booth for all inputs. Don’t draw lines for every stage input but draw a line for every type, such as XLR and network cables.
+As a result, the diagrams show how the audio flows through the whole system. I’ve performed this process and discovered that equipment was improperly set up so I re-cabled the whole system - but that’s another story.
+Refer to these diagrams often to refresh yourself with the signal flow. Then, during a disaster, you know where the signals flow. If there is a problem you can’t quickly figure out, grab the diagram and follow the signal. 99% of audio problems can be found by reviewing the signal flow. Maybe 90%, heck, I don’t know the exact percentage but it’s high...and four out of five dentists agree. But I digress.
+Now, in the words of my second-grade teacher, “it’s time to put on your thinking cap.”
+
+#### Plan for Disasters
+How can you have a plan for something you don’t know could happen? Simple, start a list. Write down all of the possible disasters that could happen during the service. Record things like power outages, dead batteries, fire alarms, and broken equipment. Take some time and come up with a list long enough that you feel comfortable that, “if it’s not on the list, no one would expect it.”
+Next, write up a plan of execution for each item in the list no matter how simple or complex. For example, if the mixer dies during the service, have a plan to pause the service and swap in the mixer that’s in the youth room. Or, if a wireless mic dies, have a standby mic stand on stage with a second wireless mic or a wired mic.
+The more details put into these execution plans, the more ready you’ll be when (not IF) these things happen.
+Simple, right? Wrong.
+What hasn’t been discussed is the true emotional moment when disaster strikes. You know, your “FREAK OUT” moment. And that’s where this last part of this guide comes into play, so you don’t freak out but instead respond appropriately.
+There are four steps and they are easy to remember.
+#### The Four Steps
+Relax, Look, Plan, and Execute.
+##### 1. Relax
+HOW CAN I RELAX WHEN EVERYONE IS LOOKING AT ME?
+Mental clarity is the number one weapon in problem-solving during tense situations. And it doesn’t come from freaking out or trying to direct blame. It comes when allowing yourself that moment to take a breath and remember you’re a skilled audio tech and there is a logical solution to the problem.
+Some situations, like feedback, can be dealt with so quickly that you jump from Relax to Execute because you recognize the source of the problem immediately and there’s already a plan in place. It could be a gain problem or an EQ problem or, worst-case scenario, the musician is holding the microphone directly in front of a monitor – like when they drop their arms to their side. The more contingency plans in place, the easier it is to relax and the faster the time to execute.
+
+So, start by taking a deep breath. That’s long enough to get some air in your lungs and skip the fight-or-flight stage.
+##### 2. Look
+What’s changed? Is a wireless transmitter no longer showing a connection to the microphone? Or, did you accidentally mute a channel? (Been there, done that.) Is a channel no longer showing a signal coming through? Or, is it the opposite? Is a channel peaking and therefore clipping distortion is heard?
+Gather enough information from what you hear and see to make a plan. Don’t forget to look at the stage as there are plenty of indicators to what might be the problem, such as a singer holding a wired microphone without a cable running into it - such as if they pulled it from a mic stand when the cable wasn’t fully clipped in.
+As a tip, follow the signal from console to stage to determine where the problem could be. If the house sound for all channels is having a problem, check out the amps and work backward from there. This is where that signal flow diagram is helpful.
+Audio signals flow all over so when you follow the signal, then you find the possible problem. Note I said, “possible problem.”
+##### 3. Plan
+It’s just like mixing, if you know a frequency cut needs to be made in the low end, you reach for the low-end EQ to make the changes. That was a plan, albeit a short one. But if you grab the mid-range EQ knob and start moving it around in hopes of making the channel sound better, that’s not a plan at all. That’s the type of stuff people do when they freak out - they try everything without rhyme or reason to what they are doing.
+Let’s take a problem I experienced one Christmas. The pastor’s microphone started crackling whenever he’d turn his body just a little.
+Note my routine:
+1. I took a breath.
+2. I checked the LED display for his channel on the mixer - it would jump around when the mic crackled. Next, I confirmed all other channels were muted. Then, I checked the transmitter for a signal. The channel signal and receiver signal were both showing the same problem, a spiking signal every time it cracked, but I also noticed the receiver was losing connection with the wireless microphone.
+3. I made a plan that should work with minimal impact to the service. That last point is important and I’ll cover more in a minute.
+4. I executed the plan by having a stagehand take out a different microphone to the pastor as it appeared, in my analysis, that the cable to the pastor’s head-worn mic, had worked loose. Maybe the connection lock was broken. Didn’t matter, I’d figure that out later.
+
+##### 4. Execute
+This is where uncertainty creeps in. What if the plan doesn’t work? What if it makes it worse?
+These are possibilities. However, the more you know the audio system, how everything works together, and the more you think through the plan, the higher the degree of success.
+In my Christmas situation, I communicated to the stage manager they needed to take the backup handheld out to the pastor and not to bother with the ear-worn microphone he had on.
+As the pastor grabbed the handheld mic, I muted his headset microphone and unmuted the backup. Also, in the moments after I conveyed the plan to the stage manager, I set the backup microphone to have the same channel gain and EQ settings as the pastor’s channel.
+What about those times when the first plan doesn’t work? Come up with a new plan and execute that one. You might not have thirty minutes to examine the system for a problem, but you’d be surprised at what can be done in under 30 seconds, sometimes sooner. For those of us who have been doing this long enough, it could easily be under 5 seconds. Regardless, I know it feels like an eternity!
+#### If All Else Fails
+You always need a backup plan. If the first two plans don’t work, the third option has to work. It’s likely not optimal but it will be enough to get through a service. For example, a wireless problem occurs with a microphone so you try another wireless only to find the same problem occurs, so the person gets a wired microphone.
+And remember how I mentioned solutions with minimal impact to the service? I’ve had a time when the best option was to do nothing until after the service because the distraction in fixing the problem would have had a far greater impact on the service. For example, when a backing instrument or singer (their mic) stops sending a signal during the last music set. I don’t want to stop the service and there’s no good way to invisibly go on stage and fix the problem.
+This is why it helps to have plans for when things fail, not if they fail.
+Be proactive by planning for problems and this will decrease the time from Relax to Execute and improve your success rate. A simple fix might only take 3 or 4 seconds from when you notice it until when you fix it. The more difficult problems will take longer. It’s also important to be proactive not only with planning but doing things like performing regular maintenance such as testing cables every month.
+### Make Friends
+It helps to have people within your church and outside of it that you can call or text for help. I’ve experienced a problem or two during a mid-week practice and after walking through every possible solution and coming up empty, I phoned a friend.
+
+Also make sure to make use of the Behind the Mixer Facebook Group. I see people post up problems they have during a service in hopes of getting either immediate help or help in time for their second service.
+### Finally
+Your success as a church audio artist directly relates to how much time is spent learning the craft and learning the gear...and planning for worst-case scenarios.
+Chris Huff
+#### P.S.
+If you’ve got gear purchases to make for your church, but aren’t sure which gear is right, then check out my guide, Equipping Your Church for Audio. While I hate to generalize, there is some truth to the statement, “don’t trust the guy at thelocal music store.” This guide guarantees you’ll get the equipment that meets your needs and budget while lasting a good long time.
