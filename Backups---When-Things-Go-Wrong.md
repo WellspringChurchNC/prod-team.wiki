@@ -135,6 +135,9 @@ quickly to correct it. They also need to know where the spare mic is located.
 
 ### The Next Step
 Work pro-actively to prevent problems, have plans for when predictable problems occur, and when it’s a complete surprise, have the confidence (and the skills) to resolve the problem in the shortest time possible. Check out the below link and discover the production surprises that can come your way.
+
+---
+
 </details>
 
 <details><summary><b>
@@ -248,6 +251,9 @@ Your success as a church audio artist directly relates to how much time is spent
 Chris Huff
 #### P.S.
 If you’ve got gear purchases to make for your church, but aren’t sure which gear is right, then check out my guide, Equipping Your Church for Audio. While I hate to generalize, there is some truth to the statement, “don’t trust the guy at thelocal music store.” This guide guarantees you’ll get the equipment that meets your needs and budget while lasting a good long time.
+
+---
+
 </details>
 
 
@@ -314,4 +320,7 @@ lots of anguish.
 To avoid epic fails, you just need to be diligent and organized. Go over your list, and check
 everything off as you go. Once you get the hang of it, it will become second nature, and epic fails
 will be stories told by members of other bands, not you.
+
+---
+
 </details>
