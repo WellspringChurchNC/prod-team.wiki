@@ -118,3 +118,69 @@ Chris Huff
 #### P.S.
 If you’ve got gear purchases to make for your church, but aren’t sure which gear is right, then check out my guide, Equipping Your Church for Audio. While I hate to generalize, there is some truth to the statement, “don’t trust the guy at thelocal music store.” This guide guarantees you’ll get the equipment that meets your needs and budget while lasting a good long time.
 </details>
+
+
+<details><summary><b>
+Epic Live Show Fails: 5 Tips for Avoiding Them By Nick D'Virgilio
+</b></summary>
+Have you ever heard the term “trial by fire”? Wikipedia defines that phrase like this: “Trial by ordeal, by
+which the guilt or innocence of the accused is determined by subjecting them to a painful task.”
+
+You may be asking yourself, “What does that have to do with music?” If you are the person in the band
+who was responsible for bringing the crate with all of the cables in it to the gig and you forgot, then you
+will be very much subject to the painful task of figuring out how to make a gig happen with no cables.
+That is one of many things that can be described as an “Epic Fail.”
+
+Granted, we are all human, and things just happen sometimes. I have done it; in fact, every musician I
+have ever known has had an epic fail at one time or another in their career. It is part of the maturation
+process that just comes with the territory. But if you are really careful and do a few common things,
+then you can mitigate those epic fails.
+### 1. Make a List of All Your Necessary Gear
+This project can be easy or hard depending on your setup, but no matter how big your setup is,
+making a list of everything you need for a job is a must! Start with all of the big pieces and then
+make sublists
+of the pieces that go with them. Learn how to use a spreadsheet program like
+Excel, and have everything in one place. The more organized you are, the better.
+### 2. Bring Along Spares
+If you are a drummer like me, then you should never leave to go to a gig without extra drumheads
+and sticks. As a guitar player, always have extra strings, cables, and a tuner, and the same goes
+for bass players. A keyboard player should always carry an extra sustain pedal like the MAudio SP1 just
+in case the regular one stops working. A vocalist should always carry a backup
+microphone. All of these things, you may think, are so easy, but you may be surprised how “easy”
+it is to forget something in the heat of the moment when trying to get to your gig on time.
+### 3. Work Out the Kinks at Rehearsal – Not at the Gigs
+If you get a new piece of gear that you can’t wait to show off at your next gig, then make sure you
+take the time to work out all of the kinks before you get to the gig or session. Breaking out the
+manual or looking up instructions on your phone while a club owner, your band, or worst of all, an
+audience waits to hear you play will tank your gig. At the very least, it will set the gig off on a very
+sour note. Go through everything you can think of that could go wrong on the gig and find the
+ways to get around each one. This step will save you so much headache and embarrassment.
+This principle goes for your musicianship too. The gig is most definitely not the place to work out a
+furious and very polyrhythmic drum fill or guitar/keyboard run. Rehearsal is where you practice, and the gig is where you perform.
+### 4. BYOGT (Bring Your Own Gaffer Tape)
+Of all things nonmusical,
+gaffer tape (not duct tape) is one of the most important things to have
+around. It can fix things like a broken drumhead, and here is how I know now to always keep a roll
+of gaffer tape around: I was lucky enough to play with the band Tears For Fears for about 15
+years. On my very first show in Miami, Florida, about halfway through the set, the beater on my
+kick pedal went right through the kick drumhead! At that point in my life, I had been playing drums
+for about 20 years and had never broken a kick drumhead–never ever! You can imagine the
+horror on my face when I looked down. This was the biggest opportunity I had ever had up to that
+point in my music career, and on the very first gig, something like that just had to happen. That
+situation is exactly what the term “trial by fire” means, and that is where the amazing product of
+gaffer tape came to the rescue. I had about a minute in between songs to put gaffer tape all over
+the tear in the drumhead and get on with the gig. I was sweating bullets. Thankfully everyone had
+a laugh about it afterward, the gaffer tape held the drumhead together, I didn’t get fired, and I
+ended up having a very long run with a big band.
+### 5. Don’t Forget Your Tools
+It may be hard to imagine why you’d need a pair of needlenose pliers or a hammer for a music
+gig, but things happen. “Surely the venue would have some.” It’s easy to think that but the truth is
+whether anything goes wrong or not, it’s better to follow your mom’s advice: “It’s better to have it
+and not need it than to need it and not have it.” A cheap toolkit with a few screwdrivers, hammer,
+pliers, tape measure, will go a long way toward solving problems easily and potentially save you
+lots of anguish.
+
+To avoid epic fails, you just need to be diligent and organized. Go over your list, and check
+everything off as you go. Once you get the hang of it, it will become second nature, and epic fails
+will be stories told by members of other bands, not you.
+</details>
