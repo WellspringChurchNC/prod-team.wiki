@@ -36,8 +36,10 @@ These five things will go a long way to aiding you when problems occur. But, bef
 #### Create a Signal Flow Diagram
 This might take a few hours to do but the results are worth every...single...minute. I’m also not talking about an overly technical diagram - this will be something that’s easy to scan.
 Break it down into two diagrams.
+
 **Diagram #1** would be for everything in the sound booth. This means every audio cable that runs between components. Draw simple boxes for rack components and the mixer. Then draw lines between the components as the audio flows and note the cable type.
 For example, draw a line out of the mixer into a CD recorder. Draw the little arrow at the end of the line going into the recorder to indicate which direction audio is flowing. Then, write the cable type on the line, such as RCA, XLR, TRS, or TS. When this diagram is completed, you can see how the audio flows within the booth.
+
 **Diagram #2** is a larger diagram for the “major” components, such as floor monitors, personal monitoring systems, house speakers, and even amplifiers (if the amps aren’t in the sound booth). Also, draw a box for the sound booth and mark everything going in or out.
 For example, draw a line coming out of the sound booth going to the main house speakers. Draw a line from the stage to the sound booth for all inputs. Don’t draw lines for every stage input but draw a line for every type, such as XLR and network cables.
 As a result, the diagrams show how the audio flows through the whole system. I’ve performed this process and discovered that equipment was improperly set up so I re-cabled the whole system - but that’s another story.
