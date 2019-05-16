@@ -119,7 +119,7 @@ We had two broadcast-designed CD decks so it was easy to jump between the two. A
 The NFL feed, on the other hand, that’s when I cheated by buying myself 30 seconds. I played a PSA (public service announcement), cued the feed into the studio speakers, and ran to the patch bay to check the patching and try a second, or third, patch cable until I heard the feed come to life ... all while counting down from 30. Bad cables exist everywhere.
 
 Confidence comes from knowing how equipment works and knowing what to do when it doesn’t.
-### 2. A plan with the pastor
+#### 2. A plan with the pastor
 I’ve heard pastor’s claim from the pulpit, “it’s not my fault,” when it clearly was, and I’ve had them say,
 “There seems to be a tech problem so please be patient until it’s corrected.” I’m sorry if your pastor
 casts blame or belittles you from the pulpit – I’ve heard from techs who’ve had that happen.
