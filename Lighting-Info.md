@@ -91,7 +91,14 @@ https://drive.google.com/open?id=1uhcqGbNZmN-eeqHqWJvO_gCtC3KiKuzMO1N4Bkaurl0
 
 ## Additional Info
 ### Fixtures (types of lights)
-* ADJ mega par profile (six) - set to 4 channel operation (but could be 3)
-* Chauvet COLORrail IRC (two)- set to 4 channel operation (but could be 3)
-* ADJ (or Elation) DP415 "dimmer pack" - not used, a 4 channel (outlet) DMX controlled AC switch or dimmer
-* Cheap DMX LED pars (10) - used for special occasions typically as accent lighting (currently not controlled by DMX)
+* ADJ mega par profile (six)
+   * set to 4 channel operation (but could be 3)
+   * address set to A005 
+* Chauvet COLORrail IRC (two)
+   * set to 4 channel operation (but could be 3)
+   * address set to D004
+* ADJ (or Elation) DP415 "dimmer pack" - **not used**, a 4 channel (outlet) DMX controlled AC switch or dimmer
+* Cheap DMX LED pars (10)
+   * used for special occasions typically as accent lighting (currently not controlled by DMX)
+   * if used in single color (typical mode); address to 004 (switch 3 and 10 ON)
+   * if used in dual color mode; address half to 009 (switch 1, 4, and 10 ON), and the other half to 013 (switch 2, 4, and 10 ON)
