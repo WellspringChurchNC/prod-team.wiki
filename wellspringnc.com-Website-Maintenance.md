@@ -134,6 +134,7 @@ Try contacting the owner of the form if you think this is a mistake.`
 
 ### Some overall change log type of stuff
 
+* 2019 May-30 - changed DNS entry from 104.131.179.199 to 151.101.194.159 (per email from flywheel on 5/30)
 * 2019 Mar - "onboarded" Dave Leonard / Dave@nomadcreative.cc to help primarily with ads (facebook and/or google); he has access to:
    * wordpress admin, godaddy, goflywheel, search console, analytics, my business, (non profits)
    * Dave enabled SSL / HTTPS via flywheel's free LetsEncrypt SSL ... all certs are automatic
