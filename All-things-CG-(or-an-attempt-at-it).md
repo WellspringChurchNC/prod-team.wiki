@@ -8,6 +8,7 @@
 ### Missing stuff
 * MIDI control / LED color scene selection
 * Lobby TV
+* What to do when USB on laptop shuts off
 * What to do if CG goes belly up
 * Backup plans (ie chromecast)
 * spare gear
