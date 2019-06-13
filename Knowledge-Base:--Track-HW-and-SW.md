@@ -8,6 +8,7 @@ We've used multiple types of software in production over time ... each has it's 
 * best run on an iPad (free download on the app store)
 * tracks via https://loopcommunity.com/
 * technically tracks from any source can be used
+* Jim has been using this to train new sound techs at home (using the multi-out capability)
 
 ## Ableton Live
 Basically track automation software ... possible to automate the entire production including lighting cues, CG, etc.  The church has an intro version 10 license.  Jim also has a personal license.  Great intro video at https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=1200
@@ -26,8 +27,8 @@ Basically track automation software ... possible to automate the entire producti
    * with midi controller https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=3080
 
 ## Fly Worship
-We have licenses to use this (Jim is the contact / admin) all-in-one worship software and have used it in various scenarios (pre-launch meetings, pre-launch worship rehearsals, live worship).  https://flyworship.com/UK/
-Typically, we've only used it for the tracks / audio automation aspect (although I have used in the early days of rehearsal to show lyrics while the tracks were running).  We should only consider using this if it became increasingly more difficult to get volunteers (ie we don't have a CG operator).  This will put more work on the worship leader / coordinator / band lead to learn this software / tool and insure that all CG elements are correct, tested, etc. (in addition to all of the song/set/audio requirements).
+We have licenses to use this (Jim is the contact / admin) all-in-one worship software and have used it in various scenarios (pre-launch meetings, pre-launch worship rehearsals, live worship, sound tech / mixer training at home).  https://flyworship.com/UK/
+Typically, we've used it for the tracks / audio automation aspect (although Jim did use in the pre-launch days in band rehearsals to show lyrics while the tracks were running).  We should only consider using this if it became increasingly more difficult to get volunteers (ie we don't have a CG operator).  This will put more work on the worship leader / coordinator / band lead to learn this software / tool and insure that all CG elements are correct, tested, etc. (in addition to all of the song/set/audio requirements).
 
 ## Multi-channel output of tracks
 The "default" setup for all of these applications is basically stereo out (typically the headphone out of the computer or tablet, but the Peavey USB-P could also be used in some cases).  This is fed into a DI box for each channel ... one channel for the "loop" (or instruments from the app/tracks) and the other channel for the click/cues.  A standard diagram of this (and description) is here --> https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=2480
