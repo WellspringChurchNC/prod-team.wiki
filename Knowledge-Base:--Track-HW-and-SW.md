@@ -1,4 +1,4 @@
-# Knowledge Base:  Track Software
+# Knowledge Base:  Track Hardware and Software
 We've used multiple types of software in production over time ... each has it's pros & cons (cost, features, ease of use, etc.):
 * Prime App (iOS / iPad) ... this is our go to setup for ease of use, training, etc
 * Ableton Live (OSX or Windows) ... most flexible, incredible automation power, very difficult to learn (tracks can be more expensive)
@@ -19,10 +19,15 @@ Basically track automation software ... possible to automate the entire producti
    * top left of screen ... set tempo to that of song
    * select all of the tracks, press Warp on bottom ... then you can modify tempo
    * to change key --> select tracks (ie don't  need drums, click, cues), move transpose knob  https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=2360
-
+* grouping tracks (ie all electric guitars) https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=2440
+* routing audio https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=2480
+* controlling tracks
+   * with key commands https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=2860
+   * with midi controller https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=3080
 
 ## Multi-channel output of tracks
-The "default" setup for all of these applications is basically stereo out (typically the headphone out of the computer or tablet, but the Peavey USB-P could also be used in some cases).  This is fed into a DI box for each channel ... one channel for the "loop" (or instruments from the app/tracks) and the other channel for the click/cues.  All of these apps have the capability of connecting to a multi-channel audio interface so that individual tracks can be assigned to their own physical audio channel / output (and sent to the mixer).  It's important to consider that while doing this type of setup can improve the mix considerably; it is more complicated, requires more equipment, and takes more time to setup (and debug if there are problems).
+The "default" setup for all of these applications is basically stereo out (typically the headphone out of the computer or tablet, but the Peavey USB-P could also be used in some cases).  This is fed into a DI box for each channel ... one channel for the "loop" (or instruments from the app/tracks) and the other channel for the click/cues.  A standard diagram of this (and description) is here --> https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=2480
+All of these apps have the capability of connecting to a multi-channel audio interface so that individual tracks can be assigned to their own physical audio channel / output (and sent to the mixer).  It's important to consider that while doing this type of setup can improve the mix considerably; it is more complicated, requires more equipment, and takes more time to setup (and debug if there are problems).
 
 Some of the hardware options are:
 * track rig from loop community has (very pricey $500 IMO) https://loopcommunity.com/en-us/shop/track-rig-13185?mc_cid=3ee8daaa33&mc_eid=b87a60bed3
