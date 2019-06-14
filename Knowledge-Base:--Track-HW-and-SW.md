@@ -25,6 +25,7 @@ Basically track automation software ... possible to automate the entire producti
 * controlling tracks
    * with key commands https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=2860
    * with midi controller https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=3080
+* arrangement view https://www.youtube.com/watch?v=04Lz3aHp_Wg&t=3790 (MORE ADVANCED)
 
 ## Fly Worship
 We have licenses to use this (Jim is the contact / admin) all-in-one worship software and have used it in various scenarios (pre-launch meetings, pre-launch worship rehearsals, live worship, sound tech / mixer training at home).  https://flyworship.com/UK/
