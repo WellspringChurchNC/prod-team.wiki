@@ -35,7 +35,15 @@ The 3 major elements used for our Sunday service are sound, CG, and lighting.  W
    * ThinkPad and LS9 should be hard wired to router in tech bench rack using static IPs
    * all other phones/tablets (remote control devices) connect wirelessly
    * details of wireless network, connections, etc. are found in a jpeg named [Slide4.JPG](https://app.box.com/s/njrh9hb8i7eakf4bvj9bhavgu1dda1nx) 
-   * users also should be created for each person (as it's possible for multiple people to access the same server at the same time)
+   * users also should be created for each person (as it's possible for multiple people to access the same server at the same time) ... there are basically 2 types of users:
+      * trainee or personal monitor mixer ... typically these ONLY have access to a specific mix bus (users mix 8 and mix 15 are examples)
+      * full access / FOH lead ... they have complete access ton control just about anything on the board using a phone or tablet connected wirelessly to the Air Fader server
+* **XLR cable lengths**
+   * typical 50' "yellow" cables for instrument / mic to snake runs
+   * 20' "black connector" cables for shorter runs ... fixing patch issues w/drum mics
+   * various 6' lengths for additions to the drum snakes, short patches on the board / bench rack, wireless mic receivers, subs
+   * 50' thicker / higher quality cables for the mains 
+
 
 ***
 ## Miscellaneous Information
