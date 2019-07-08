@@ -30,7 +30,7 @@ From this [online reference](https://www.socialmediaexaminer.com/social-media-im
 * for **facebook** `posts` the current "standard" is 940x788
 * for **twitter** tweet images the current "standard" is 1024x512
 
-##Tools
+## Tools
 * [free Church Media Graphics](https://www.churchmotiongraphics.com/free-worship-media/) (we also have an account which will give you access to additional content - but not all, given our current subscription level)
    * all graphics can be modified (as well as using our own) with the free CMG editor
 * Use powerpoint, office photo editor (2010 can be downloaded and installed), and paint for common actions (crop, resize)
