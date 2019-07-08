@@ -33,7 +33,9 @@ From this [online reference](https://www.socialmediaexaminer.com/social-media-im
 ## Tools
 * [free Church Media Graphics](https://www.churchmotiongraphics.com/free-worship-media/) (we also have an account which will give you access to additional content - but not all, given our current subscription level)
    * all graphics can be modified (as well as using our own) with the free CMG editor
-* Use powerpoint, office photo editor (2010 can be downloaded and installed), and paint for common actions (crop, resize)
+* create-your-own
+   * Use powerpoint templates to save-as jpg or png at the desired image sizes
+   * Use Office photo editor (2010 can be downloaded and installed for free) or paint for common actions (crop, resize)
 
 
 ### Print media
