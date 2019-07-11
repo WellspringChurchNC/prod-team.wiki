@@ -25,6 +25,22 @@ The 3 major elements used for our Sunday service are sound, CG, and lighting.  W
 * **LED Lighting** - DMX LED lights (bars & pars), DMX controller, splitter, cables, etc.
    * also see [Lighting page](https://github.com/WellspringChurchNC/prod-team/wiki/Lighting-Info)
 
+***
+### Stage Setup Information
+We currently alternate between two types of designs (although the first one is the one we use predominantly).
+1) coroplast cut into horizontal "bars" on wood frames for support - we used to also use the pvc trusses but have removed them as they became damaged and could not be repaired.
+2) wood panels with window screens and wooden crates
+
+
+<details>
+  <summary><b>Legacy / Historical Stage Information</b></summary>
+  <p>
+  
+* The first stage design included "panels" that were made from pvc frames and bubble wrap to diffuse the light - they were very light weight but were not durable and did not hold their shape well.  We also had "trusses" made from pvc pipe and spray painted silver to look like powder coated steel or aluminum.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/bubble1.jpg" width="200">
+* The 2nd stage design kept the pvc trusses but replaced the pvc / bubble wrap panels with wood and screen panels.  These were much more durable and diffused the light well.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/screens1.jpg" width="300">
+
+  </p>
+</details>
 
 ***
 ### Sound Details
