@@ -35,7 +35,7 @@ We currently alternate between two types of designs (although the first one is t
   <summary><b>Legacy / Historical Stage Information</b></summary>
   <p>
   
-* The first stage design included "panels" that were made from pvc frames and bubble wrap to diffuse the light - they were very light weight but were not durable and did not hold their shape well.  We also had "trusses" made from pvc pipe and spray painted silver to look like powder coated steel or aluminum.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/bubble2.jpg" width="700">
+* The first stage design included "panels" that were made from pvc frames and bubble wrap to diffuse the light - they were very light weight but were not durable and did not hold their shape well.  We also had "trusses" made from pvc pipe and spray painted silver to look like powder coated steel or aluminum.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/bubble2.jpg" width="700"><br>Notice in this image that the back projection screen is all the way to the stage floor.  At this time, we did not have pipe & drape to create a "curtain wall" behind the drums and stage elements.
 * The 2nd stage design kept the pvc trusses but replaced the pvc / bubble wrap panels with wood and screen panels.  These were much more durable and diffused the light well.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/Screens1.jpg" width="700"><br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/Screens2.jpg" width="700">
 
   </p>
