@@ -28,15 +28,14 @@ The 3 major elements used for our Sunday service are sound, CG, and lighting.  W
 ***
 ### Stage Setup Information
 We currently alternate between two types of designs (although the first one is the one we use predominantly).
-1) coroplast cut into horizontal "bars" on wood frames for support - we used to also use the pvc trusses but have removed them as they became damaged and could not be repaired.
-2) wood panels with window screens and wooden crates
-
+1) coroplast cut into horizontal "bars" on wood frames for support - we used to also use the pvc trusses but have removed them as they became damaged and could not be repaired.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/h%20bars1.jpg" width="700"><br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/h%20bars2.jpg" width="700">
+2) wood panels with window screens and wooden crates - note that now we mount them higher than this picture shows with hand knobs/bolts and using the same bases as the coroplast horizontal "bars", black painted wood vertical support posts (that have a "ledge" built into them to set the height of the screens).  The screens can be set up as 2 or 3 panels.  All panels and vertical support posts are labeled and numbered to insure proper fit.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/Screens2.jpg" width="700">
 
 <details>
   <summary><b>Legacy / Historical Stage Information</b></summary>
   <p>
   
-* The first stage design included "panels" that were made from pvc frames and bubble wrap to diffuse the light - they were very light weight but were not durable and did not hold their shape well.  We also had "trusses" made from pvc pipe and spray painted silver to look like powder coated steel or aluminum.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/bubble1.jpg" width="700">
+* The first stage design included "panels" that were made from pvc frames and bubble wrap to diffuse the light - they were very light weight but were not durable and did not hold their shape well.  We also had "trusses" made from pvc pipe and spray painted silver to look like powder coated steel or aluminum.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/bubble2.jpg" width="700">
 * The 2nd stage design kept the pvc trusses but replaced the pvc / bubble wrap panels with wood and screen panels.  These were much more durable and diffused the light well.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/Screens1.jpg" width="700"><br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/Screens2.jpg" width="700">
 
   </p>
