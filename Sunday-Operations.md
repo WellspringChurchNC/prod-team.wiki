@@ -18,7 +18,7 @@
 ***
 
 ## Major Equipment Information
-The 3 major elements used for our Sunday service are sound, CG, and lighting.  We provide most of the equipment for all of these elements with the exception of the projection screen(s) and the controls and lighting for the theater ("house"=over the seats, stage spots and overheads; these are all controlled with faders on a wall by the door / where the blue curtains are back stage.  We do provide a small amount of LED lighting to provide color for stage elements.
+The 3 major elements used for our Sunday service are sound, CG, and lighting.  We provide most of the equipment for all of these elements with the exception of the projection screen(s) and the controls and lighting for the theater ("house"=over the seats, stage spots and overheads; these are all controlled with faders on a wall by the door / where the blue curtains are back stage.  We do provide a small amount of LED lighting to provide color for [stage elements](https://github.com/WellspringChurchNC/prod-team/wiki/Sunday-Operations#stage-setup-information).
 * **Sound** - LS9-32 mixer, snake, Avioms (IEMs/personal mixers), cabling, mics, etc.
 * **CG** - MacBook Pro (or iMac), HDMI extenders, HDMI cables, adapters, USB audio, MIDI controllers, etc.
    * also see [CG page](https://github.com/WellspringChurchNC/prod-team/wiki/All-things-CG-(or-an-attempt-at-it)) 
