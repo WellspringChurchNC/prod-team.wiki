@@ -19,7 +19,7 @@
 
 ## Major Equipment Information
 The 3 major elements used for our Sunday service are sound, CG, and lighting.  We provide most of the equipment for all of these elements with the exception of the projection screen(s) and the controls and lighting for the theater ("house"=over the seats, stage spots and overheads; these are all controlled with faders on a wall by the door / where the blue curtains are back stage.  We do provide a small amount of LED lighting to provide color for [stage elements](https://github.com/WellspringChurchNC/prod-team/wiki/Sunday-Operations#stage-setup-information).
-* **Sound** - LS9-32 mixer, snake, Avioms (IEMs/personal mixers), cabling, mics, etc.
+* [**Sound**](https://github.com/WellspringChurchNC/prod-team/wiki/Sunday-Operations#sound-details) - LS9-32 mixer, snake, Avioms (IEMs/personal mixers), cabling, mics, etc.
 * **CG** - MacBook Pro (or iMac), HDMI extenders, HDMI cables, adapters, USB audio, MIDI controllers, etc.
    * also see [CG page](https://github.com/WellspringChurchNC/prod-team/wiki/All-things-CG-(or-an-attempt-at-it)) 
 * **LED Lighting** - DMX LED lights (bars & pars), DMX controller, splitter, cables, etc.
@@ -43,6 +43,13 @@ We currently alternate between two types of designs (although the first one is t
 
 ***
 ### Sound Details
+<details>
+  <summary><b>Volume Level for Sunday Worship</b></summary>
+  <p>
+The FOH lead should try to balance the level between 85-90dB.  In general, quiet songs should be "quieter" and driving songs can push 90, maybe 95dB.  While this is somewhat subjective, it is better to err on the lower side.  A good visual cue (but unfortunately an evaluation after the service) of how well you did is to load the recorded audio in audacity and enable the menu option `View-Show Clipping (on/off)`.  If you see "blocks" of red, then the audio was too loud overall.
+  </p>
+</details>
+
 
 #### Rarely used information
 * **Air Fader** remote control software / server / phone & tablet app for LS9 mixer
