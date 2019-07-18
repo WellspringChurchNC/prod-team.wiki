@@ -50,8 +50,9 @@ The FOH lead should try to balance the level between 85-90dB.  In general, quiet
   </p>
 </details>
 
-
-#### Rarely used information
+<details>
+  <summary><b>Rarely used information</b></summary>
+  <p>
 * **Air Fader** remote control software / server / phone & tablet app for LS9 mixer
    * server operates on ThinkPad next to LS9 mixer
    * ThinkPad and LS9 should be hard wired to router in tech bench rack using static IPs
@@ -65,7 +66,8 @@ The FOH lead should try to balance the level between 85-90dB.  In general, quiet
    * 20' "black connector" cables for shorter runs ... fixing patch issues w/drum mics
    * various 6' lengths for additions to the drum snakes, short patches on the board / bench rack, wireless mic receivers, subs
    * 50' thicker / higher quality cables for the mains 
-
+  </p>
+</details>
 
 ***
 ## Miscellaneous Information
