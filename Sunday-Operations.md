@@ -28,8 +28,22 @@ The 3 major elements used for our Sunday service are sound, CG, and lighting.  W
 ***
 ### Stage Setup Information
 We currently alternate between two types of designs (although the first one is the one we use predominantly).
-1) coroplast cut into horizontal "bars" on wood frames for support - we used to also use the pvc trusses but have removed them as they became damaged and could not be repaired.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/h%20bars1.jpg" width="700"><br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/h%20bars2.jpg" width="700">
-2) wood panels with window screens and wooden crates - note that now we mount them higher than this picture shows with hand knobs/bolts and using the same bases as the coroplast horizontal "bars", black painted wood vertical support posts (that have a "ledge" built into them to set the height of the screens).  The screens can be set up as 2 or 3 panels.  All panels and vertical support posts are labeled and numbered to insure proper fit.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/Screens1.jpg" width="700">
+<details>
+  <summary><b>1) coroplast cut into horizontal "bars" on wood frames for support</b></summary>
+  <p>
+We used to also use the pvc trusses but have removed them as they became damaged and could not be repaired.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/h%20bars1.jpg" width="700"><br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/h%20bars2.jpg" width="700">
+
+  </p>
+</details>
+
+<details>
+  <summary><b>2) wood panels with window screens and wooden crates</b></summary>
+  <p>
+ 
+Note that now we mount them higher than this picture shows with hand knobs/bolts and using the same bases as the coroplast horizontal "bars", black painted wood vertical support posts (that have a "ledge" built into them to set the height of the screens).  The screens can be set up as 2 or 3 panels.  All panels and vertical support posts are labeled and numbered to insure proper fit.<br><img src="https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/stage/Screens1.jpg" width="700">
+
+  </p>
+</details>
 
 <details>
   <summary><b>Legacy / Historical Stage Information</b></summary>
@@ -46,13 +60,16 @@ We currently alternate between two types of designs (although the first one is t
 <details>
   <summary><b>Volume Level for Sunday Worship</b></summary>
   <p>
+
 The FOH lead should try to balance the level between 85-90dB.  In general, quiet songs should be "quieter" and driving songs can push 90, maybe 95dB.  While this is somewhat subjective, it is better to err on the lower side.  A good visual cue (but unfortunately an evaluation after the service) of how well you did is to load the recorded audio in audacity and enable the menu option `View-Show Clipping (on/off)`.  If you see "blocks" of red, then the audio was too loud overall.
+
   </p>
 </details>
 
 <details>
   <summary><b>Rarely used information</b></summary>
   <p>
+
 * **Air Fader** remote control software / server / phone & tablet app for LS9 mixer
    * server operates on ThinkPad next to LS9 mixer
    * ThinkPad and LS9 should be hard wired to router in tech bench rack using static IPs
@@ -66,6 +83,7 @@ The FOH lead should try to balance the level between 85-90dB.  In general, quiet
    * 20' "black connector" cables for shorter runs ... fixing patch issues w/drum mics
    * various 6' lengths for additions to the drum snakes, short patches on the board / bench rack, wireless mic receivers, subs
    * 50' thicker / higher quality cables for the mains 
+
   </p>
 </details>
 
