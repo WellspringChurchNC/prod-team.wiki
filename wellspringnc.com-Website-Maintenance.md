@@ -118,6 +118,8 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 `kidSpring Screening Application`<br>
 `The form kidSpring Screening Application is no longer accepting responses.
 Try contacting the owner of the form if you think this is a mistake.`
+      * changed the button text from `Volunteer Form` to `Contact kidSpring`
+      * changed the URL from the bad google doc at https://docs.google.com/forms/d/e/1FAIpQLSduvwHC2i39Qh8RqVsQm36MLiyTSIovPacjKF34LpPlAAj0vw/closedform to https://churchteams.com/m/MailEntryGroup.asp?GroupID=227116&Subject=Tell%20me%20more%20about%20the%20Ministry%3A%20kidSpring%20group&Instructions=Email%20message%20to%20the%20Ministry:%20kidSpring%20group%20Leader.%20Include%20any%20questions%20about%20the%20group,%20and%20any%20other%20information%20about%20yourself%20that%20might%20be%20helpful.&ReturnPage=GroupBrowseNew.asp?filter=y&Instructions2=The%20Leader%20will%20respond%20to%20this%20email
    * not sure the age categories are up to date ... but maybe it doesn't matter that much
 * LIFEgroups 
    * update photos for groups ... consistency?
