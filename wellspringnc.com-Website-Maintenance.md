@@ -112,9 +112,10 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
    * Discover Wellspring ... is it still an hour long class?
    * validate `sign up now` buttons for discover & baptism ... they have same links when mouse is hovered, but seem to show proper form when clicked ... think the real change is to see if the link can be changed from `serve` to `sign-up`
 * Visit page
-   * **FIXED** - `Your **First Visit**` ... to ... `Your First **Visit**`
+   * **FIXED** - "Your **First Visit**" ... to ... "Your first **Visit**"
 * kidSpring page
-   * use of bolding on word(s) is inconsistent throughout (ie see `kidSpring` on About page versus kidSpring page)
+   * ~~use of bolding on word(s) is inconsistent throughout (ie see `kidSpring` on About page versus kidSpring page)~~
+      * tried to clean this up a bit
    * volunteer pic at bottom of page should be updated (ie real pic w/volunteer t-shirts)
    * ~~google doc link for **Volunteer Form** button is broke ... comes up w/page that says
 `kidSpring Screening Application`<br>
