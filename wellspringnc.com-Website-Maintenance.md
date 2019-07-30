@@ -91,7 +91,7 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
          * i added a trello-notifications channel to slack and now get notified every time a card is moved (ie from in progress to complete)
 * Home page slider
    * ~~want to selectively turn on / off "LIFE IS ..." and "PLAN A VISIT" - they interfere with words that are on slides ![home page](https://github.com/WellspringChurchNC/prod-team/raw/master/images/image.png) ~~ **NOTE THIS IS NOW TURNED OFF** ... [see info below](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#home-page-slider--turning-off-life-is--and-plan-a-visit)
-   * there are different size graphics used on sliders ... causes strange sizing behavior on home page (especially on "portrait" screens) ... set standard as 1920x974
+   * ~~there are different size graphics used on sliders ... causes strange sizing behavior on home page (especially on "portrait" screens) ...~~ **FIXED** - set standard as 1920x974
 * Home & Visit page in Happening Now at Wellspring ... section
    * ~~update sermon series ... now **FIXED** there is a single post for the current series and it should be updated each time there is a new series~~
    * ~~**FIXED** Read More buttons don't line up (when 3 columns are displayed)~~
@@ -111,6 +111,8 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
 * Next Steps
    * Discover Wellspring ... is it still an hour long class?
    * validate `sign up now` buttons for discover & baptism ... they have same links when mouse is hovered, but seem to show proper form when clicked ... think the real change is to see if the link can be changed from `serve` to `sign-up`
+* Visit page
+   * **FIXED** - `Your **First Visit**` ... to ... `Your First **Visit**`
 * kidSpring page
    * use of bolding on word(s) is inconsistent throughout (ie see `kidSpring` on About page versus kidSpring page)
    * volunteer pic at bottom of page should be updated (ie real pic w/volunteer t-shirts)
