@@ -10,7 +10,7 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 </p>
 </details>
 
-# Summaries of Team Roles
+## Summaries of Team Roles
 <details>
   <summary><b>Worship Band Members</b></summary>
   <p>
@@ -72,12 +72,10 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 - Great for both creative people and those experienced using tools/power tools
 </p></details>
 
-<details>
-  <summary><b>Production Team Training Outline</b></summary>
-  <p>
+---
 
+## Production Team Training Outline
 Most team members start out with on stage training (basics of how we set up the stage, placement of key components: set design, lighting, etc).  The next step would be LED lighting setup and stage/house light control.  
 - [ ] **All team members** should learn how to properly wrap cables as a first step.  Encourage them to watch an [online instructional video](https://www.youtube.com/watch?v=pEd7ru24Vx0) and practice at home.
 - [ ] To cover the basics of lighting refer to the [wiki lighting page](https://github.com/WellspringChurchNC/prod-team/wiki/Lighting-Info).
 - [ ] Training programs for CG and FOH / Sound require considerably more time investment.
-</p></details>
