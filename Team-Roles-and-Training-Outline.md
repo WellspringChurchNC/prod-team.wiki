@@ -1,6 +1,7 @@
 <details>
   <summary><b>How we're organized ...</b></summary>
   <p>
+
 At the highest level, we currently have the Senior Pastor (Eric), the Worship Leader (Laura), and the Production Director (Jim) from a reporting hierarchy perspective.  
 * The weekly scheduler (Dustin) will build out the following minimal team (boxes with dotted lines are optional positions that will help the morning setup go more smoothly and quickly) using [planning center online](https://services.planningcenteronline.com/).
 * For each Sunday, the [Producer (Team Lead)](https://docs.google.com/spreadsheets/d/13BfBNRo68NL29b6BVXPYUUhDmp77aK5qftyQwGGr2ic/edit?usp=sharing) will work with the band to handle the roles of Stage/House Lights, LED Lighting Tech, and Stage Hand.  The Sound Lead will also work with the Producer and band and may not have a dedicated Sound Assistant.
@@ -13,6 +14,7 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 <details>
   <summary><b>Worship Band Members</b></summary>
   <p>
+
 ### For Everyone
 - Must be able to play to a click track/metronome
 - Midweek rehearsal commitment
@@ -44,6 +46,7 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 <details>
   <summary><b>All Production Team Members</b></summary>
   <p>
+
 ### For Everyone
 - Sunday 7AM arrival when scheduled - “everyone helps” with setup and pack up
 - Some midweek prep / work in advance of the Sunday service (depends on role)
@@ -72,6 +75,7 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 <details>
   <summary><b>Production Team Training Outline</b></summary>
   <p>
+
 Most team members start out with on stage training (basics of how we set up the stage, placement of key components: set design, lighting, etc).  The next step would be LED lighting setup and stage/house light control.  
 - [ ] **All team members** should learn how to properly wrap cables as a first step.  Encourage them to watch an [online instructional video](https://www.youtube.com/watch?v=pEd7ru24Vx0) and practice at home.
 - [ ] To cover the basics of lighting refer to the [wiki lighting page](https://github.com/WellspringChurchNC/prod-team/wiki/Lighting-Info).
