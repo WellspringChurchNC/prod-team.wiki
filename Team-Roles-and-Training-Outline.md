@@ -44,7 +44,7 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 </p></details>
 
 <details>
-  <summary><b>All Production Team Members</b></summary>
+  <summary><b>Production Team Members</b></summary>
   <p>
 
 ### For Everyone
