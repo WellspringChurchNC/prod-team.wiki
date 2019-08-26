@@ -79,3 +79,9 @@ Most team members start out with on stage training (basics of how we set up the 
 - [ ] **All team members** should learn how to properly wrap cables as a first step.  Encourage them to watch an [online instructional video](https://www.youtube.com/watch?v=pEd7ru24Vx0) and practice at home.
 - [ ] To cover the basics of lighting refer to the [wiki lighting page](https://github.com/WellspringChurchNC/prod-team/wiki/Lighting-Info).
 - [ ] Training programs for CG and FOH / Sound require considerably more time investment.
+
+For all team members we follow this basic approach ("You"=new team member, "I"=experienced team member / trainer):
+1) You watch, I do
+2) You do, I watch
+3) You do (solo in the role)
+In some cases (FOH / Sound), there may be a more formal sign off with many more steps as a Sound Lead typically starts as an assistant and learns those skills, and the progresses to learning the board and mixing.
