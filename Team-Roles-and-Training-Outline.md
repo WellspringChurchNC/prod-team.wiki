@@ -84,4 +84,5 @@ For all team members we follow this basic approach ("You"=new team member, "I"=e
 1) You watch, I do
 2) You do, I watch
 3) You do (solo in the role)
+
 In some cases (FOH / Sound), there may be a more formal sign off with many more steps as a Sound Lead typically starts as an assistant and learns those skills, and the progresses to learning the board and mixing.
