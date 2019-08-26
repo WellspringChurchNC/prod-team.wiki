@@ -2,7 +2,7 @@
 # Welcome to the Worship Production Team wiki!
 
 Investigating whether using a wiki would help communicate / organize info ... thinking about ... organizing it like:
-* [Team Roles](https://github.com/WellspringChurchNC/prod-team/wiki/Team-Roles)
+* [Team Roles and Training Outline](https://github.com/WellspringChurchNC/prod-team/wiki/Team-Roles-and-Training-Outline)
 * [Personal Equipment](https://github.com/WellspringChurchNC/prod-team/wiki/Personal-Equipment)
 * pre-Sunday
 * [Sunday Operations](https://github.com/WellspringChurchNC/prod-team/wiki/Sunday-Operations)
