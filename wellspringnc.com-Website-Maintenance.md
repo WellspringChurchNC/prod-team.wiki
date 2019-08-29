@@ -70,8 +70,8 @@ Before making any change ... it's a good idea to review these prereqs / notes / 
          * [ ] to insure that the posts shows up in the correct order in beaver builder; edit/modify/publish the one you want 
       * downloadable media for the invite page
 ### Announcements (i.e. Church cancelled / no service)
-   * typically, we just add a slider ... need to confirm sizes and layout
-   * noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button ... these are currently "turned off" and was accomplished by doing the following:
+   * typically, we just add a slider ... ~~need to confirm sizes and layout~~ size should be 1980x974
+   * ~~noticed a particularly tricky problem with text on graphics getting overwritten by `life is better together` text and `plan a visit` button ...~~ these are currently "turned off" and was accomplished by doing the following:
       * edit home page with beaver builder, scroll down between slider and `Happening Now ...`, you'll see an "empty" box with a wrench ... click on that to bring up the properties dialog
       * click on the advanced tab, turn it off, set `Visibility` to `Never`, then click `Done` and `Publish`
       * ~~when the slide is removed (announcement is over, etc), easy way is to reverse / revert the revision in the wordpress admin edit page view ... while this may be "easy" probably not the best way to do it~~ **we are leaving it off for now, too many graphics have text and other features that get blocked by the text & button**
