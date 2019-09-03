@@ -138,8 +138,19 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 ***
 ***
 
+### Prep for a major rework of the site ... multiple questions need to get answered:
+
+1) Is the mission being reworded?  From what to what exactly?
+2) Can we reuse the LIFE boxes (ie just change the text content in each box) on the home page or do we need to completely rework that section (ie the layout / interaction)?
+3) What changes need to be made to the about page ... ie the 1st paragraph of the wellspring story
+4) Any changes on the next steps page?  https://www.wellspringnc.com/next-steps/
+5) Any content updates for invite page?
+6) Any content changes for join the team?  dream team?
+7) Does LIFEgroup need to change to Lifegroup throughout?
+
 ### Some overall change log type of stuff
 
+* 2019 Sep-03 - enabled a staging site on flywheel as a prep for a possible complete rework of the main (and other pages) is expected
 * 2019 May-30 - changed DNS entry from 104.131.179.199 to 151.101.194.159 (per email from flywheel on 5/30)
 * 2019 Mar - "onboarded" Dave Leonard / Dave@nomadcreative.cc to help primarily with ads (facebook and/or google); he has access to:
    * wordpress admin, godaddy, goflywheel, search console, analytics, my business, (non profits)
