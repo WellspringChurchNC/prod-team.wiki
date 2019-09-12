@@ -141,12 +141,13 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 ### Prep for a major rework of the site ... multiple questions need to get answered:
 
 1) Is the mission being reworded?  From what to what exactly?
-2) Can we reuse the LIFE boxes (ie just change the text content in each box) on the home page or do we need to completely rework that section (ie the layout / interaction)?
+2) Can we reuse the LIFE boxes (ie just change the text content in each box) on the home page or do we need to completely rework that section (ie the layout / interaction)?  **I was able to use the staging site to show several leaders an advance / draft version of what the changes might look like doing this on 9/11/19; and the impression I got was that it was an acceptable approach.  So that's the current plan.**
+   * note that these changes had some unexpected behavior.  there appears to be extra h2 modules stored in the design that are only editable / visible if you switch the beaver builder viewer to "mobile compatibility mode" ... suggest to proceed with changes slowly.
 3) What changes need to be made to the about page ... ie the 1st paragraph of the wellspring story
 4) Any changes on the next steps page?  https://www.wellspringnc.com/next-steps/
 5) Any content updates for invite page?
 6) Any content changes for join the team?  dream team?
-7) Does LIFEgroup need to change to Lifegroup throughout?
+7) Does LIFEgroup need to change to Lifegroup throughout?  **unclear on direction**
 
 ### Some overall change log type of stuff
 
