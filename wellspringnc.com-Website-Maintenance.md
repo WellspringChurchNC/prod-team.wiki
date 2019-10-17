@@ -201,3 +201,6 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 * is there any way to see unpublished changes (every time I open a page in beaver builder it says `Edited` in the upper right (or is that "normal" behavior) ... ie can i see the "Edits"  **think this is just misleading ... nothing to worry about if ever concerned then click `Done` and `Discard`**
 * Long term suggestion ... at some point may want to move site to convesio.com for web serving (Tom can migrate)
 
+## Tips
+
+* youtube video embed controls https://wpsmackdown.com/embed-youtube-video-wordpress/#using-iframe
