@@ -205,4 +205,4 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 
 * youtube video embed controls https://wpsmackdown.com/embed-youtube-video-wordpress/#using-iframe
    * when embedding youtube videos using iframes make sure to add `?rel=0` to the end of the src url (within the quotes)
-   * for emails, texts, etc ... this example seems to work https://www.youtube-nocookie.com/embed/[video id]?rel=0
+   * for emails, texts, etc ... this example seems to work https://www.youtube-nocookie.com/embed/_videoid_?rel=0
