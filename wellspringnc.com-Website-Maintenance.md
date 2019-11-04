@@ -206,3 +206,19 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 * youtube video embed controls https://wpsmackdown.com/embed-youtube-video-wordpress/#using-iframe
    * when embedding youtube videos using iframes make sure to add `?rel=0` to the end of the src url (within the quotes)
    * for emails, texts, etc ... this example seems to work `https://www.youtube-nocookie.com/embed/videoid?rel=0`
+
+* images should be converted (optimized) to reduce size, load time, page load speed, etc
+   * using https://imagemagick.org/index.php
+   * from google
+      * Follow the [best practices for serving responsive images](https://developers.google.com/web/fundamentals/design-and-ui/media/images)
+      * Follow the [image optimization checklist for individual images](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/image-optimization#image_optimization_checklist)
+      * verify that images are actually made smaller (sometimes they can get larger)
+      * For example, you can use convert binary to optimize your GIF and PNG images with the following command (parameters inside brackets are optional):  `convert INPUT.gif_or_png -strip [-resize WxH] [-alpha Remove] OUTPUT.png`
+      * JPEG is a lossy format. The compression process removes visual details of the image, but the compression ratio can be 10x larger than GIF or PNG.  
+         * Reduce quality to 85 if it was higher. With quality larger than 85, the image becomes larger quickly, while the visual improvement is little.  
+         * Reduce Chroma sampling to 4:2:0, because human visual system is less sensitive to colors as compared to luminance.  
+         * Use progressive format for images over 10k bytes. Progressive JPEG usually has higher compression ratio than baseline JPEG for large image, and has the benefits of progressively rendering.
+         * Use grayscale color space if the image is black and white.
+         * For example, you can use convert binary to optimize your JPEG images with the following command (parameters inside brackets are optional):  `convert INPUT.jpg -sampling-factor 4:2:0 -strip [-resize WxH] [-quality N] [-interlace JPEG] [-colorspace Gray/sRGB] OUTPUT.jpg` - example `convert puzzle.jpg -sampling-factor 4:2:0 -strip -quality 85 -interlace JPEG -colorspace sRGB puzzle_converted.jpg`
+
+
