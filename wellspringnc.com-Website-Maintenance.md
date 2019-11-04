@@ -151,6 +151,7 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 
 ### Some overall change log type of stuff
 
+* 2019 Oct-31 - installed and enabled scriptless social sharing plugin for the posts
 * 2019 Oct-11 - created a webmaster@wellspringnc.com gsuite account, created 2 monitors on uptimerobot.com and a slack webhook URL https://hooks.slack.com/services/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 connected to the website-monitor private channel, need to watch if there are any ill effects from this.
 * 2019 Oct-04 - signed up for and enabled reCAPTHCA v2 (v3 seemed to not fit our use cases as well) as we were seeing a LOT of bot posts on our contact us form (typically only 3 a month to 96 in Aug, 198 in Sep, 19 in the first 4 days of Oct)
 * 2019 Sep-03 - enabled a staging site on flywheel as a prep for a possible complete rework of the main (and other pages) is expected
