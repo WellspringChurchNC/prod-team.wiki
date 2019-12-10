@@ -21,6 +21,10 @@
 
 ## Changes made to churchteams check-in
 
+### updated logo during check-in
+* Old E4 entry `<br><img src="/oimg/12220_logo-wellspring-text-transparent.png">`
+* Now `<br><img src="/oimg/12220_wellspring_church-kidspring-logo-green_background(1280x262).jpg">`
+
 ### To remove the extra ("diaper bag") label
 because of how we use check-in, it's actually the parent label) ... there is a stylesheet section **B6 - Label Stylesheet** for the label ... we just needed to add a couple of lines at the end of the code (use care, some asterisks are not rendered properly) 
 > /* Hide parent labels so they don't print */<br>
