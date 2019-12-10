@@ -5,6 +5,7 @@
 * Fender Passport portable PA for Elementary large group
 * Two HP all-in-one's for check-in, with Dymo LabelWriter 450 printers
 * Use churchteams check-in capability
+* `Fire HD 10 Kids Edition` tablet ... need to doc the setup of these
 
 
 ### Links to google docs created
@@ -18,6 +19,16 @@
 * Modify background, login, lock, etc. images per [Windows customization (check-in kiosks, laptops)](https://github.com/WellspringChurchNC/prod-team/wiki/kidSpring-Tech-Items#windows-customization-check-in-kiosks-laptops) section below 
 
 **Note:**  during testing it was observed that one printer station worked fine, but another did not.  Firefox is used as the `print server` on the all-in-one's / laptops.  The station where printing was not working was significantly back level on it's installed Firefox version.  After updating the version, the labels that were tested / queued earlier immediately started printing; and printing worked fine after that.
+
+### Setting up `Fire HD 10 Kids Edition` Tablet as check-in stations
+* Don't enable any parental controls or freetime (ie, use as an ordinary tablet)
+* Created kidspringtech@wellspringnc.com email / google account & amazon account (for registering / activating the tablet)
+* Silk browser appears to work fine
+* Bookmark this URL `https://www.churchteams.com/m/Login.asp?oID=12220&Page=FamilyCheckIn.asp?CheckInViewID=7690`
+* Created a background image that works well as wallpaper in portrait or landscape mode - see [drive storage folder](https://drive.google.com/drive/folders/1VOgOyNtcR1Tf2R_lntnsYHRLRako9yKi) in above google account
+   * it was added to the amazon photos account above for easy install as wallpaper
+* Emailed remote printer setup PDF (but wound up using URL instead ... URL is in the URLs doc in the above drive storage folder) to `kidspringfire1@kindle.com`
+* Investigating use of Fully Kiosk Browser app from fully-kiosk.com ... apk stored in above drive storage folder, using Fire OS version
 
 ---
 
