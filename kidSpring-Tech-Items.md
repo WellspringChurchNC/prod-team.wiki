@@ -17,11 +17,13 @@
 * Verify [Internet Explorer settings](https://www.churchteams.com/m/CheckinDocs.asp) and [Firefox settings](https://www.churchteams.com/m/CheckInDocsMac.asp) from the churchteams help pages / instructions.
 * Modify background, login, lock, etc. images per [Windows customization (check-in kiosks, laptops)](https://github.com/WellspringChurchNC/prod-team/wiki/kidSpring-Tech-Items#windows-customization-check-in-kiosks-laptops) section below 
 
+**Note:**  during testing it was observed that one printer station worked fine, but another did not.  Firefox is used as the `print server` on the all-in-one's / laptops.  The station where printing was not working was significantly back level on it's installed Firefox version.  After updating the version, the labels that were tested / queued earlier immediately started printing; and printing worked fine after that.
+
 ---
 
 ## Changes made to churchteams check-in
 
-### updated logo during check-in
+### Updated logo during check-in
 * Old E4 entry `<br><img src="/oimg/12220_logo-wellspring-text-transparent.png">`
 * Now `<br><img src="/oimg/12220_wellspring_church-kidspring-logo-green_background(1280x262).jpg">`
 
