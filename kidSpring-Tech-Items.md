@@ -11,6 +11,7 @@
 ### Links to google docs created
 * [kidSpring Remote Printer Setup](https://drive.google.com/open?id=1-L46V5b3_EWux8Ugfjth07i3XBrqF1Y9gYzGq2bHCDk)
 * [Preschool large group laptop / TV Setup](https://drive.google.com/open?id=15pjWiyotr3KOfhIPZsQmggZOqeH6YJvuLQYcgP4BUcQ)
+* [google drive folder](https://drive.google.com/drive/folders/1VOgOyNtcR1Tf2R_lntnsYHRLRako9yKi) where key items for setting up check-in tablet are stored
 
 ### Setting up computers as check-in stations
 * After loading OS, load Firefox browser, Adobe Acrobat reader, Dymo Connect software (drivers)
