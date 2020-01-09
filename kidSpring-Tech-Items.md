@@ -5,7 +5,7 @@
 * Fender Passport portable PA for Elementary large group
 * Two HP all-in-one's for check-in, with Dymo LabelWriter 450 printers
 * Use churchteams check-in capability
-* `Fire HD 10 Kids Edition` tablet ... need to doc the setup of these
+* `Fire HD 10 Kids Edition` tablet - [additional info on setup](https://github.com/WellspringChurchNC/prod-team/wiki/kidSpring-Tech-Items#setting-up-fire-hd-10-kids-edition-tablet-as-check-in-stations) below
 
 
 ### Links to google docs created
@@ -22,13 +22,16 @@
 
 ### Setting up `Fire HD 10 Kids Edition` Tablet as check-in stations
 * Don't enable any parental controls or freetime (ie, use as an ordinary tablet)
-* Created kidspringtech@wellspringnc.com email / google account & amazon account (for registering / activating the tablet)
+* Created kidspringtech@wellspringnc.com email / google account & amazon account (for registering / activating the tablet) ... credentials stored in Jim's personal keepass db
 * Silk browser appears to work fine
+   * **installed [Fully Kiosk Browser](https://www.ozerov.de/fully-kiosk-browser/) app** (which has an embedded browser) and it seems to work great.  **Need to document the settings for the app**.
+   * apk stored in above drive storage folder, using Fire OS version
 * Bookmark this URL `https://www.churchteams.com/m/Login.asp?oID=12220&Page=FamilyCheckIn.asp?CheckInViewID=7690`
+   * Made this URL the default / home page for the kiosk app.
 * Created a background image that works well as wallpaper in portrait or landscape mode - see [drive storage folder](https://drive.google.com/drive/folders/1VOgOyNtcR1Tf2R_lntnsYHRLRako9yKi) in above google account
    * it was added to the amazon photos account above for easy install as wallpaper
 * Emailed remote printer setup PDF (but wound up using URL instead ... URL is in the URLs doc in the above drive storage folder) to `kidspringfire1@kindle.com`
-* Investigating use of Fully Kiosk Browser app from fully-kiosk.com ... apk stored in above drive storage folder, using Fire OS version
+
 
 ---
 
