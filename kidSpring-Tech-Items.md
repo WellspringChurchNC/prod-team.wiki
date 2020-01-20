@@ -3,7 +3,7 @@
 * 32" (720p) "HD" TV for Preschool large group
 * non-HD Projector for Elementary large group
 * Fender Passport portable PA for Elementary large group
-* Two HP all-in-one's for check-in, with Dymo LabelWriter 450 printers
+* Two ~~HP all-in-one's~~ Dell Latitude E6430 laptops for check-in, with Dymo LabelWriter 450 printers
 * Use churchteams check-in capability
 * `Fire HD 10 Kids Edition` tablet - [additional info on setup](https://github.com/WellspringChurchNC/prod-team/wiki/kidSpring-Tech-Items#setting-up-fire-hd-10-kids-edition-tablet-as-check-in-stations) below
 
