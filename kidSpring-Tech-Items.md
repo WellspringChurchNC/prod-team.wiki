@@ -1,5 +1,7 @@
 # Overview
-* Two windows 10 laptops with Pro Presenter (one for Preschool, one for Elementary)
+* Two windows 10 ThinkPad laptops with Pro Presenter (one for Preschool, one for Elementary)
+   * a T430 (Preschool) which is able to run Pro Presenter V6
+   * a T420s (Elementary) only able to run Pro Presenter V5 (recommend "upgrading" to a spare T430 we have)
 * 32" (720p) "HD" TV for Preschool large group
 * non-HD Projector for Elementary large group
 * Fender Passport portable PA for Elementary large group
@@ -7,10 +9,12 @@
 * `Fire HD 10 Kids Edition` tablet - [additional info on setup](https://github.com/WellspringChurchNC/prod-team/wiki/kidSpring-Tech-Items#setting-up-fire-hd-10-kids-edition-tablet-as-check-in-stations) below
 * Two ~~HP all-in-one's~~ Dell Latitude E6430 laptops for check-in, with [Dymo LabelWriter 450 printers](https://www.amazon.com/gp/product/B0146SDE0Y/)
 ![laptop ports](https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/kidSpring/Dell%20Latitude%20E6430%20Info.jpg)
+   * the laptops are business / engineering class systems with i7 CPUs, 8GB RAM, 256GB SSDs, HDMI ports
    * [logitech wireless keyboard/mouse](https://www.amazon.com/gp/product/B079JLY5M5/)
    * Use USB 2.0 ports for printer and wireless keyboard/mouse dongle
    * USB 3.0 ports can be used for windows system image / backup / restore
    * Sometimes the Dymo printer power supply will fail - this [replacement](https://www.amazon.com/gp/product/B00CJ278SE/) works fine
+   * also loaded with Pro Presenter (as a potential backup to ThinkPads)
 
 
 ### Links to google docs created
