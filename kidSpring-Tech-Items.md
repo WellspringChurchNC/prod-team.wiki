@@ -9,6 +9,7 @@
 ![laptop ports](https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/kidSpring/Dell%20Latitude%20E6430%20Info.jpg)
    * [logitech wireless keyboard/mouse](https://www.amazon.com/gp/product/B079JLY5M5/)
    * Use USB 2.0 ports for printer and wireless keyboard/mouse dongle
+   * USB 3.0 ports can be used for windows system image / backup / restore
    * Sometimes the Dymo printer power supply will fail - this [replacement](https://www.amazon.com/gp/product/B00CJ278SE/) works fine
 
 
