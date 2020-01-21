@@ -3,9 +3,13 @@
 * 32" (720p) "HD" TV for Preschool large group
 * non-HD Projector for Elementary large group
 * Fender Passport portable PA for Elementary large group
-* Two ~~HP all-in-one's~~ Dell Latitude E6430 laptops for check-in, with Dymo LabelWriter 450 printers
 * Use churchteams check-in capability
 * `Fire HD 10 Kids Edition` tablet - [additional info on setup](https://github.com/WellspringChurchNC/prod-team/wiki/kidSpring-Tech-Items#setting-up-fire-hd-10-kids-edition-tablet-as-check-in-stations) below
+* Two ~~HP all-in-one's~~ Dell Latitude E6430 laptops for check-in, with [Dymo LabelWriter 450 printers](https://www.amazon.com/gp/product/B0146SDE0Y/)
+![laptop ports](https://github.com/WellspringChurchNC/prod-team/blob/master/images/wiki/kidSpring/Dell%20Latitude%20E6430%20Info.jpg)
+   * [logitech wireless keyboard/mouse](https://www.amazon.com/gp/product/B079JLY5M5/)
+   * Use USB 2.0 ports for printer and wireless keyboard/mouse dongle
+   * Sometimes the Dymo printer power supply will fail - this [replacement](https://www.amazon.com/gp/product/B00CJ278SE/) works fine
 
 
 ### Links to google docs created
