@@ -21,6 +21,7 @@
 * [kidSpring Remote Printer Setup](https://drive.google.com/open?id=1-L46V5b3_EWux8Ugfjth07i3XBrqF1Y9gYzGq2bHCDk)
 * [Preschool large group laptop / TV Setup](https://drive.google.com/open?id=15pjWiyotr3KOfhIPZsQmggZOqeH6YJvuLQYcgP4BUcQ)
 * [google drive folder](https://drive.google.com/drive/folders/1VOgOyNtcR1Tf2R_lntnsYHRLRako9yKi) where key items for setting up check-in tablet are stored
+* [How to reprint check-in labels](https://docs.google.com/document/d/1WzSYO_rcJ7uLQ9-CjDM8YoT6dZ6nNSLtrs5kvORnzMI/edit?usp=sharing)
 
 ### Setting up computers as check-in stations
 * After loading OS, load Firefox browser, Adobe Acrobat reader, Dymo Connect software (drivers)
@@ -144,3 +145,21 @@ There is also an option to have name tags (they don't print the child security c
    * or Path 2 - %AppData%\Microsoft\Windows\Themes\TranscodedWallpaper
 * Lock screen (in settings-->personalization)
 * Login screen 
+* Power profile - Balanced (High Performance may be needed to run Pro Presenter, depending on system specs)
+   * set timers so they don't turn off display or hard drive
+   * turn sleep off
+   * turn hibernate and fast boot off
+   * set lid close to do nothing
+   * set power and sleep button to power off
+* Optional SSD tweaks / verifications
+   * run winsat formal
+   * confirm hibernate is off = powercfg -h off
+   * verify TRIM --> run “fsutil behavior query DisableDeleteNotify” - return should be “0”
+   * disable disk indexing (questionable)
+   * disable superfetch (services.msc) and windows search services
+   * disable prefetch & superfetch in registry --> `HKEY_LOCAL_MACHINE\Current\ControlSet\Control\Session Manager\Memory Management\PrefetchParameters`
+      * two values: “EnablePrefetcher” and “EnableSuperfetch.” Set both to 0
+   * also set LargeSystemCache & ClearPageFileAtShutdown to 0 at `HKEY_LOCAL_MACHINE\Current\ControlSet\Control\Session Manager\Memory Management`
+   * adjust pagefile size or turn off (questionable)
+   * verify write caching device mgr->SSD properties->policies->better performance
+   * verify HD in balanced power plan doesn't turn off & fast startup is off (choose what power buttons do, change setting that are currently unavailable, uncheck fast startup)
