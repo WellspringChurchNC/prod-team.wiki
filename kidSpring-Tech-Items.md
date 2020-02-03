@@ -35,7 +35,8 @@
 * Don't enable any parental controls or freetime (ie, use as an ordinary tablet)
 * Created kidspringtech@wellspringnc.com email / google account & amazon account (for registering / activating the tablet) ... credentials stored in Jim's personal keepass db
 * Silk browser appears to work fine
-   * **installed [Fully Kiosk Browser](https://www.ozerov.de/fully-kiosk-browser/) app** (which has an embedded browser) and it seems to work great.  **Need to document the settings for the app**.
+   * **installed [Fully Kiosk Browser](https://www.ozerov.de/fully-kiosk-browser/) app** (which has an embedded browser) and it seems to work great.  
+      * **<div style="text-align: right">Need to document the settings for the app.</div>**
    * apk stored in above drive storage folder, using Fire OS version
 * Bookmark this URL `https://www.churchteams.com/m/Login.asp?oID=12220&Page=FamilyCheckIn.asp?CheckInViewID=7690`
    * Made this URL the default / home page for the kiosk app.
