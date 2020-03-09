@@ -44,18 +44,19 @@ Most of the main pages and content is done using wordpress with a tool called **
 ***
 
 ## Routine Changes / Updates
-Before making any change ... it's a good idea to review these prereqs / notes / checklist / good practices:
+To help with managing requests for changes / updates, a (trello board)[https://trello.com/b/BB56KZPZ/wellspring-website-and-marketing} was created and has templates for the most common things asked for.  Going forward (and to document the work), all changes should be requested using this board.  Before making any change ... it's a good idea to review these prereqs / notes / checklist / good practices:
 * [ ] familiarize yourself with the general layout, menu structure, re-used components of the actual published site
 * [ ] review from above where the changes may need to be made (page, post, form) within wordpress
-* [ ] make a backup copy before performing the change (this can be done using the new draft option) ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option).  if there is no immediately / easily recognizable way to back out the changes then make sure you have a way to restore using getflywheel.com (we have an account)
+* [ ] make a backup copy before performing the change (this can be done using the new draft option) ... have a plan to reverse the change / restore it back to the way it was (this can be done on many elements with the revision review option).  if there is no immediately / easily recognizable way to back out the changes then make sure you have a way to restore using getflywheel.com (we have an account) - this may be the safest / easiest way to restore a change as backups are done daily and if you try to make no more than a single request / update per day, you can reduce rework if you need to do a restore (clearly not practical if working on a major site rework / redesign).
 * [ ] test the change on multiple platforms (laptop, tablet, phone)
 * [ ] have one or more peers also test the change (preferably on multiple platforms)
 * [ ] watch out for (page) 301 redirects (they can be found, created, edited by going to the plugins / redirect plugin / settings navigator options within the wordpress admin console)
 
-### Sermon series ... need to change / update the following:
-   * Home page slider (add a graphic / slide in the slider) ... pay attention to slide order & size of graphic
+### Sermon series ... need to change / update the following (url is current-series1)[wellspringnc.com\current-series1]:
+   * if requested, Home page slider (add a graphic / slide in the slider) ... pay attention to slide order & size of graphic
    * column(s) on "Happening Now ..." - should update automatically when you add / edit the posts:
-      * [ ] in general, keep `Current Series` `group link` and `join the team` posts (**ie, don't delete them**) ... only the current series post should be edited / updated / kept current; the other 2 may only need minor modifications over time
+      * [ ] in general, keep `Current Series` `group link` and `join the team` posts (**ie, don't delete them**) ... only the current series post should be edited / updated / kept current; the other 2 may only need minor modifications over time.  Note we also added a `you're invited`generic post so that at a minimum we will always have 3 "default" posts
+         * might be useful to clone the "current series" post (making a copy) ... the clone is set to draft ... change the url to something other than `current-series1` and then it can be republished if you want the history available
          * pay attention to the details above starting at the overview bullet above that begins with `3 column content (_Happening Now_ ... section)` for adding / creating new posts ~~... change the visibility of the post you don't want show up when adding a new one.~~
       * [ ] review the entry in the slug field using wordpress (not beaver builder), it shouldn't need to be changed for the current series post
       * [ ] change the text in the Excerpt field (scroll down to bottom, when editing Post in wordpress (not beaver bulder)
