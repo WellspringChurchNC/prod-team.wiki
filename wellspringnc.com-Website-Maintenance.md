@@ -88,7 +88,7 @@ To help with managing requests for changes / updates, a [trello board](https://t
 * Communications & Timing
    * what is the expectation on how soon changes need to me made ... think this should be written down
       * ie for new sermon series / when events complete ... Jim can currently update the Sunday evening after the series or event ends
-   * How does the "webmaster" get notified of new things that need to be posted ... currently Eric emails & texts
+   * How does the "webmaster" get notified of new things that need to be posted ... ~~currently Eric emails & texts~~ we're now using a [trello board](https://trello.com/b/BB56KZPZ/wellspring-website-and-marketing) - typically Bruce fills out the cards for updates and changes.
       * an example of how this did NOT work well, no service graphic ... 
          *dave slacked me that he was waiting for a graphic, but no follow up
          * i happened to watch trello for it (but what if i didn't have access or watch it ... ie lost power, no internet access, had a storm issue to deal with, not available / on vacation) ... probably need a backup / plan b as this could be a real problem
@@ -111,9 +111,9 @@ To help with managing requests for changes / updates, a [trello board](https://t
       * ~~fix `self- ruled` hyphenation in Salvation and don't capitalize Spiritual~~
    * ~~Rework the meet the team page ... get real pics done~~
    * ~~Eric ... should married to Laura be since 199x or we have to update `18 years` every year~~
-   * Family pic at bottom should be updated ... very old
+   * ~~Family pic at bottom should be updated ... very old~~
 * Next Steps
-   * Discover Wellspring ... is it still an hour long class?
+   * ~~Discover Wellspring ... is it still an hour long class?~~ SHOULD BE CHANGED TO GROWTH TRACK
    * validate `sign up now` buttons for discover & baptism ... they have same links when mouse is hovered, but seem to show proper form when clicked ... think the real change is to see if the link can be changed from `serve` to `sign-up`
 * Visit page
    * **FIXED** - "Your **First Visit**" ... to ... "Your first **Visit**"
@@ -136,6 +136,7 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 * Invite
    * `Use these tools to ...` - what **tools**?
    * `Download` buttons show graphics ... what's the intent?
+   * in the absence of further direction, put up some "common" brochure / mailer types of "invite" materials
 * All `contact us` or `sign up` "forms" should be reviewed for content / completeness
 * All `buttons` need to be verified that they link / work as expected
 
