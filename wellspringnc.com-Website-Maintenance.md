@@ -150,7 +150,8 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 7) Does LIFEgroup need to change to Lifegroup throughout?  **unclear on direction**
 
 ### Some overall change log type of stuff
-
+* 2020 Feb - Investigated the possibility of using google drive to update graphics for "happening now" section of the students page.  
+* 2019 Dec to 2020 Jan - Created Students page
 * 2019 Nov-6 - running https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Fwww.wellspringnc.com%2F
    * mobile = 38, desktop = 81 (got poorer scores in the office earlier)
    * setting up smush plugin to improve a few things (primarily serve images in next gen formats and lazy load (page insights also suggested amp plugin ... will wait).
