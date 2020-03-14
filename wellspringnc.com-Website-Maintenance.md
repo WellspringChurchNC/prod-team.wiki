@@ -201,8 +201,8 @@ Try contacting the owner of the form if you think this is a mistake.`~~
         <a href="#content">
 <img src="/wp-content/uploads/2017/08/mouse.png"/></a>
     </div>
-    </div>```
-
+    </div>
+```
 * what should a slider graphic be sized as?  current sliders are:  1920x974 (2), 1024x768 (unchained), 1800x1189 (storm trooper), 1800x1200 (kidspring block party) ... 
    * any differences for mobile vs PC?  **designed around wc3 standard**
    * any other graphic (size) standards that should be observed?  **probably 1920x974**
