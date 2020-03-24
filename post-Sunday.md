@@ -25,7 +25,7 @@
       * youtube -
          * https://www.youtube-nocookie.com/embed/Tr-TGZvDN70?t=344 (doesn't work)
          * https://www.youtube.com/watch?v=Tr-TGZvDN70&t=344&rel=0 (works for time ... not for rel=0)
-      * facebook - 
+      * facebook - https://www.facebook.com/wellspringnc/videos/522811971997004/?t=344 (works for PC but not for mobile)
    * challenge 2 - showing related videos (vs youtube gen'ed vids at the end) ... &rel=0 or ?rel=0 doesn't' seem to work
       * youtube - https://www.youtube-nocookie.com/embed/Tr-TGZvDN70?rel=0&t=344 (works for related, but not for time)
-      * facebook - 
+      * facebook - not aware of any option for this
