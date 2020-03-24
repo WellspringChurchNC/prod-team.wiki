@@ -19,3 +19,13 @@
    * an account is required to manage content (Bryan Lange, Jeff Boettler), Jim & worshipatwellspring@gmail.com are admins, Sondra is an admin and billing manager
    * subsplash stores and hosts the content and provides an embed that we use on our website
    * subsplash also provides capability to link the content into apple's podcast connect
+* **new challenges w/covid-19 ... figuring out how to post video**
+   * changing constantly ... but looking at posting youtube and facebook links to the videos
+   * challenge 1 - skipping over the countdown &t= or ?t= doesn't seem to work
+      * youtube -
+         * https://www.youtube-nocookie.com/embed/Tr-TGZvDN70?t=344 (doesn't work)
+         * https://www.youtube.com/watch?v=Tr-TGZvDN70&t=344&rel=0 (works for time ... not for rel=0)
+      * facebook - 
+   * challenge 2 - showing related videos (vs youtube gen'ed vids at the end) ... &rel=0 or ?rel=0 doesn't' seem to work
+      * youtube - https://www.youtube-nocookie.com/embed/Tr-TGZvDN70?rel=0&t=344 (works for related, but not for time)
+      * facebook - 
