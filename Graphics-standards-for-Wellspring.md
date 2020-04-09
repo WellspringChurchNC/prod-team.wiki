@@ -9,7 +9,7 @@ The intent of this page is to do the following:
 ### **For each sermon series** 
 we need the following (image / file attributes in _italics_ are desirable, but not required):
 * for the web site ...
-   * `slides` on home page - 1920x974, _minimize "text", avoid putting key elements re: the graphic example shown here:<br> ![slider or banner graphic](https://github.com/WellspringChurchNC/prod-team/blob/master/images/website/Web%20Graphic%20Slider%20Banner%20Template%20(1920x974).jpg)
+   * `slides` on home page (or any "top graphic" for a happening now post/page) - 1920x974, _minimize "text", avoid putting key elements re: the graphic example shown here:<br> ![slider or banner graphic](https://github.com/WellspringChurchNC/prod-team/blob/master/images/website/Web%20Graphic%20Slider%20Banner%20Template%20(1920x974).jpg)
    * `happening now` post - 353x239, _minimize "text", avoid putting key elements on bottom 60 pixels of graphic, as shown here:<br> ![example graphic](https://github.com/WellspringChurchNC/prod-team/blob/master/images/website/Web%20Graphic%20Template%20(353x239).jpg)
    * `invite` page - 1920x1080 _downloadable image_ ... should be something that an individual can post, share, print, email   (**Eric, this needs some review / discussion ... I'm not sure what the intent is ... when I look at what Piedmont Chapel had done it looks like they did 1200x1200 instagram-like, very simple graphics**)
    * if any video is to be embedded, it can't be any larger than 300MB, in MP4 format (and WebM), and should have a 1920x1080 still to accompany it.
