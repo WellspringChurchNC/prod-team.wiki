@@ -155,6 +155,12 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 7) Does LIFEgroup need to change to Lifegroup throughout?  **unclear on direction**
 
 ### Some overall change log type of stuff
+* 2020 Mar - Lots of changes with reacting to COVID19.  See [trello board](https://trello.com/b/BB56KZPZ/wellspring-website-and-marketing) for history.  A high level summary ...
+   * created a 2nd redirection for lifegroups (ie similar to what we do for students)
+   * updated students page ... new elements, removed elements, backed up (copied) original
+   * added a post for students page (to be in main page happening now) that then does a redirection to student page 
+   * re-enabled slider button for "watch online"
+   * added a prayer page/form (request from Vic via email ... not in trello)
 * 2020 Feb - Investigated the possibility of using google drive to update graphics for "happening now" section of the students page.  
 * 2019 Dec to 2020 Jan - Created Students page
 * 2019 Nov-6 - running https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Fwww.wellspringnc.com%2F
