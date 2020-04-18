@@ -43,6 +43,9 @@ As lighting tech, you are responsible for:
 
 ### Light Control Board Basic Setup 
 * A single, 100' DMX thin cable is run from the stage (either 1st lighting fixture or the DMX splitter on the stage rack)
+   * use the DMX splitter whenever possible ... it is intended to prevent damage to the controller and other lighting fixtures in the event of a malfunction
+   * [ordering info for the DMX splitter](https://www.amazon.com/gp/product/B00DH5N1X8/)
+   * [reference / schematics for the DMX splitter]()
 * Power and the USB MIDI controller should already be wired within the tech bench rack
 * The other end of the 100' DMX thin cable is plugged into back of control board 
 * A rubber safety mat is used to prevent tripping over the DMX and other cables going to the tech bench
