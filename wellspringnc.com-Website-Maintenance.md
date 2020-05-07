@@ -155,6 +155,27 @@ Try contacting the owner of the form if you think this is a mistake.`~~
 7) Does LIFEgroup need to change to Lifegroup throughout?  **unclear on direction**
 
 ### Some overall change log type of stuff
+* 2020 May 7th - prepping for turning over maintenance to Gabe
+   * updated / refreshed staging site - to test all updates for plugins, etc
+      * meant to test plugin updates on staging, but it looks like I accidentally did it on prod (and killed the site w/a critical error) - was able to restore it w/today's backup so back to where it was
+      * tried again to update plugins ... 
+         * selected all EXCEPT the two beaver builder ones - OK
+         * beaver builder (probably can't update because it's tied to normal site) ... licensed
+         * UABB updated ok
+      * probably can't update forms on staging either (new version available) ... licensed
+      * popup maker indicator was just ad for other extensions ... just viewed them all and it went away
+      * yoast seo update, worked fine
+      * theme updates ... all but beaver builder updated
+      * site health report - looks like most of the issues are associated with this being a staging site
+         * verify SSL insecure content filter plugin ... delete it?  it isn't active ... will validate on the prod site
+      * browsed all main pages ... everything seems fine
+   * on to prod site ... if there's a problem, we can restore with backup from May 7th **(assuming nothing new added to the site)**
+      * updated all plugins except beaver builder
+      * cleared popup maker indicator "ads" for other extensions 
+      * yoast seo update, worked fine
+      * problems
+         * can't update beaver builder (looks like the plugin is an agency version) ... can't update theme either
+         * gravity forms license key invalid or expired
 * 2020 Mar - Lots of changes with reacting to COVID19.  See [trello board](https://trello.com/b/BB56KZPZ/wellspring-website-and-marketing) for history.  A high level summary ...
    * created a 2nd redirection for lifegroups (ie similar to what we do for students)
    * updated students page ... new elements, removed elements, backed up (copied) original
