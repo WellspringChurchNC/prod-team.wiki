@@ -182,7 +182,7 @@ Try contacting the owner of the form if you think this is a mistake.`~~
    * added a post for students page (to be in main page happening now) that then does a redirection to student page 
    * re-enabled slider button for "watch online" re: notes that it's OFF in above sections:
       * ["Home page slider" bullet](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#broken-stuff) in broken stuff section
-      *[bullet]()
+      *["announcements / church cancelled"](https://github.com/WellspringChurchNC/prod-team/wiki/wellspringnc.com-Website-Maintenance#announcements-ie-church-cancelled--no-service) section
    * added a prayer page/form (request from Vic via email ... not in trello)
 * 2020 Feb - Investigated the possibility of using google drive to update graphics for "happening now" section of the students page.  
 * 2019 Dec to 2020 Jan - Created Students page
