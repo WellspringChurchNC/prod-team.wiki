@@ -111,7 +111,7 @@ Musicians that are part of the Wellspring community are expected to arrive at th
 ***
 <a name="PM50s"></a>
 ### (Optional) Using Personal Montiors (ie headphone amps)
-We currently only have 8 avioms (so only 8 people on stage can use an aviom unless they "share").  In October 2017 we did an open air service, and used rented audio equipment (and sound engineers).  For monitors we used Rolls PM50s headphone amps.  It is possible to have more than 8 people on stage if the extra people utilize these amps and the following configuration:
+We currently only have 8 avioms (so only 8 people on stage can use an aviom unless they "share").  In October 2017 we did an open air service, and used rented audio equipment (and sound engineers).  For monitors we used [Rolls PM50s headphone amps](https://github.com/WellspringChurchNC/prod-team/blob/master/files/wiki/knowledge-base/Rolls%20PM50s%20Personal%20Monitor.PDF).  It is possible to have more than 8 people on stage if the extra people utilize these amps and the following configuration:
 1. on the LS9 a mix bus is assigned to a band member (currently 8 and 15 are "open") and connected to the snake
 2. ideally an XLR to TRS ¼” cable to go from snake to the PM50s (theoretically you could use the mic input on the PM50s; **however, you would need to be careful about the line level coming from the mix bus**).  A regular XLR cable can be used as each personal monitor "kit" contains an AC adapter, PM50s, and an XLR to ¼” adapter.
 3. a smartphone or tablet with the air fader loaded and configured and logged into the appropriate mix8 or mix15 id
