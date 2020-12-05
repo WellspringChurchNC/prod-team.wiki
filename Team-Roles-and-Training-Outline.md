@@ -55,7 +55,7 @@ At the highest level, we currently have the Senior Pastor (Eric), the Worship Le
 - Makes sure everyone is on the same page, that transitions happen smoothly, etc
 ### Audio
 - _Lead_ is the person in charge of all things “sound” in the theater and running the soundboard on Sunday
-- _Tech/Assistant_ helps the Lead troubleshoot issues, sets up all cables, and assists with any other audio needs while the Lead is at the sound board
+- _Tech/Assistant_ helps the Lead troubleshoot issues, sets up all cables, and assists with any other audio needs while the Lead is at the sound board. 
 ### Stage/LED Lights
 - Ensures all colored lighting is set-up properly and working prior to the service
 ### House/Theater Lights
@@ -79,6 +79,7 @@ Most team members start out with on stage training (basics of how we set up the 
 - [ ] **All team members** should learn how to properly wrap cables as a first step.  Encourage them to watch an [online instructional video](https://www.youtube.com/watch?v=pEd7ru24Vx0) and practice at home.
 - [ ] To cover the basics of lighting refer to the [wiki lighting page](https://github.com/WellspringChurchNC/prod-team/wiki/Lighting-Info).
 - [ ] Training programs for CG and FOH / Sound require considerably more time investment.
+- - [ ] [Front Of House Assistant Overview and Training Outline](https://docs.google.com/document/d/e/2PACX-1vT-sK41i4Gzzcc2-AibLyvZ_FbU6-M9nv-xXQN9SlYD0jw4UhCiniPxmMnJHkLxm_xQ5PIyFQEpwLjh/pub)
 
 For all team members we follow this basic approach ("You"=new team member, "I"=experienced team member / trainer):
 1) You watch, I do
